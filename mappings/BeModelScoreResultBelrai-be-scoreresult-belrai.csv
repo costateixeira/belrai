@@ -1,0 +1,19 @@
+sourceCode,sourceDisplay,relationship,targetCode,targetDisplay,comment
+identifier,Identifier,equivalent,identifier,identifier,1..* as in the CareSet. The API's contained scores carry no identifier.
+patient,Patient,equivalent,subject,subject,
+evaluator,Evaluator,equivalent,performer,performer,"0..*. Business rule: the recorder is the same person as the performer."
+recorder,Recorder,equivalent,extension:recorder,recorder,"BeExtRecorder 1..1 in the draft (chosen 25/11/2026, for WG review). OPEN: the CareSet allows the software itself, BeExtRecorder does not. The API sends no recorder."
+recordedDate,Recorded Date,equivalent,extension:recordedDate,recordedDate,"BeExtRecordedDate 1..1 in the draft (chosen 25/11/2026, for WG review). The API sends the upload date in issued."
+observationDate,Observation Date,equivalent,effective[x],effective[x],"effectivePeriod.end, because the profile derives from BeScoreResult, which requires a period (chosen 01/12/2026, TODO). The CareSet and the API use a dateTime."
+instrumentType,Instrumenttype,unmatched,,,"OPEN: category in the CareSet; code and method of the parent in the API, and not on the score."
+hasMember,hasMember,equivalent,hasMember,hasMember,"OPEN: the CareSet groups regular evaluations with a FHIR document, the API with a parent Observation (BeBelraiAssessment)."
+belraiCategory,BelRAI Category,equivalent,category:belrai,category,"Fixed BelRAI. The API sends survey, without a system."
+code,"Code van de Zorgschaal, CAP, BelRAI Screener of evaluatieschaal",equivalent,code,code,"Required binding to BeVSBelraiScore, because BeScoreResult binds code required. OPEN: the code of the screener total is a placeholder in the CareSet."
+minMax,Min-Max,equivalent,referenceRange,referenceRange,0..1. The API does not send it.
+value[x],Value/Score,equivalent,value[x],value[x],"The CareSet says Observation.ValueCode, which does not exist. Number for a CAP, with the coded result in interpretation (chosen 25/11/2026, for WG review). All data types stay open."
+status,Status,equivalent,status,status,"ASSUMED: required binding to final and entered-in-error."
+domain,Domein,equivalent,category:capDomain,category,"ASSUMED: required binding on the slice. OPEN: neither source says which domain a CAP belongs to."
+method,Method,equivalent,method,method,"Not bound: the CareSet gives no content for VS_ClinicalAssessmentScales_method. The API puts the instrument here."
+codeDisplay,Observation.Code.Display,unmatched,,,"display is 0..1 and describes the code. The description of a value goes in interpretation. A change of the CareSet is needed."
+interpretation,Observation.Interpretation,equivalent,interpretation,interpretation,"ASSUMED: extensible binding to BeVSBelraiResult, replacing the base value set."
+note,Note,equivalent,note,note,
