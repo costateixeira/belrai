@@ -80,7 +80,7 @@ Rules that keep examples valid:
 2. With the HL7 validator (Java 17+, `validator_cli.jar` from https://github.com/hapifhir/org.hl7.fhir.core/releases):
    ```bash
    node tools/pack.mjs
-   java -jar validator_cli.jar fsh-generated/resources/Observation-belrai-155-cFALLS.json -version 4.0.1 -ig output/hl7.fhir.be.belrai-sandbox-0.1.0.tgz -tx n/a
+   java -jar validator_cli.jar fsh-generated/resources/Observation-belrai-155-cFALLS.json -version 4.0.1 -ig dist/hl7.fhir.be.belrai-sandbox-0.1.0.tgz -tx n/a
    ```
    `-tx n/a` skips the terminology server: SNOMED and UCUM codes are then only warned about.
 

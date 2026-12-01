@@ -1,7 +1,11 @@
-# build output
+# build output (SUSHI, IG Publisher, tools/pack.mjs)
 fsh-generated/
 output/
 temp/
+template/
+dist/
 # Bruno CLI scratch
 bruno/vm.js
 node_modules/
+input-cache/
+Requirements-fromNarrative.json

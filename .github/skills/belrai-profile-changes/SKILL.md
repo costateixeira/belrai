@@ -53,7 +53,7 @@ Value set filters on a code system property need a quoted string: `* include cod
 sushi .                                   # 0 Errors
 node tools/pack.mjs                       # package for the validator
 java -jar validator_cli.jar fsh-generated/resources/Observation-*.json api-proposed/*.json \
-     -version 4.0.1 -ig output/hl7.fhir.be.belrai-sandbox-0.1.0.tgz -tx n/a       # 0 errors
+     -version 4.0.1 -ig dist/hl7.fhir.be.belrai-sandbox-0.1.0.tgz -tx n/a       # 0 errors
 node tools/upload.mjs                     # server: conformance, examples, API samples
 cd bruno && npx -y @usebruno/cli@2 run --env local     # all tests pass
 ```

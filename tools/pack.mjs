@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Build a FHIR NPM package (.tgz) from the SUSHI output, for the FHIR validator, a HAPI server or another IG.
 //   sushi . && node tools/pack.mjs
-// Output: output/<id>-<version>.tgz with
+// Output: dist/<id>-<version>.tgz with
 //   package/package.json, package/.index.json     package metadata and index
 //   package/<Type>-<id>.json                      profiles, extensions, code systems, value sets, concept maps
 //   package/example/<Type>-<id>.json              the SUSHI examples and the proposed API samples
@@ -26,7 +26,7 @@ for (const line of depBlock.split("\n")) {
 const src = join(root, "fsh-generated", "resources");
 if (!existsSync(src)) { console.error("No fsh-generated/resources: run 'sushi .' first."); process.exit(1); }
 
-const work = join(root, "output", "pack");
+const work = join(root, "dist", "pack");
 rmSync(work, { recursive: true, force: true });
 const pkg = join(work, "package");
 mkdirSync(join(pkg, "example"), { recursive: true });
@@ -61,7 +61,7 @@ writeFileSync(join(pkg, "package.json"), JSON.stringify({
 }, null, 2));
 writeFileSync(join(pkg, ".index.json"), JSON.stringify({ "index-version": 1, files: index }, null, 2));
 
-const out = join(root, "output", `${id}-${version}.tgz`);
+const out = join(root, "dist", `${id}-${version}.tgz`);
 // Relative paths only: GNU tar (Git Bash) reads "E:\..." as a remote host.
 execFileSync("tar", ["-czf", `../${id}-${version}.tgz`, "package"], { cwd: work, stdio: "inherit" });
 rmSync(work, { recursive: true, force: true });

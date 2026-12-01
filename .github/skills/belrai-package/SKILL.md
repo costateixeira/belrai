@@ -15,7 +15,7 @@ A FHIR package is a `.tgz` with a `package/` folder: `package.json`, an `.index.
    ```bash
    sushi .
    node tools/capture.mjs        # optional: request/response pairs, needs the server (belrai-sandbox-server)
-   node tools/pack.mjs           # output/<id>-<version>.tgz
+   node tools/pack.mjs           # dist/<id>-<version>.tgz
    ```
 
 Contents of the package:
@@ -45,8 +45,8 @@ Note: the sandbox uses `subject-identifier` (HAPI limitation). In a specificatio
 
 ## Use the package
 
-- **HL7 validator**: `java -jar validator_cli.jar my.json -version 4.0.1 -ig output/<id>-<version>.tgz -tx n/a` (be-core is fetched automatically as a dependency).
-- **HAPI at startup**: add to `docker/hapi/belrai.yaml`, mount `output/` in the compose file (`- ../output:/packages:ro`), then `down -v` and `up -d`:
+- **HL7 validator**: `java -jar validator_cli.jar my.json -version 4.0.1 -ig dist/<id>-<version>.tgz -tx n/a` (be-core is fetched automatically as a dependency).
+- **HAPI at startup**: add to `docker/hapi/belrai.yaml`, mount `dist/` in the compose file (`- ../dist:/packages:ro`), then `down -v` and `up -d`:
   ```yaml
   hapi:
     fhir:

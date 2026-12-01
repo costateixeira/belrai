@@ -1,0 +1,23 @@
+# Build the IG and publish it on GitHub Pages, as the HL7 Belgium IGs do (pss, terminology, medication):
+#   main            -> https://<owner>.github.io/<repo>/
+#   other branches  -> https://<owner>.github.io/<repo>/branches/<branch>/
+# Uses the WHO SMART reusable workflow at v1, before the DAK preprocessing. Needs a gh-pages branch.
+
+name: GitHub Pages build
+
+on:
+  push:
+    branches-ignore:
+      - 'gh-pages'
+  pull_request:
+  workflow_dispatch:
+
+# The called job asks for these; the repository's default token is read-only.
+permissions:
+  contents: write
+  pages: write
+  pull-requests: write
+
+jobs:
+  call_build:
+    uses: WorldHealthOrganization/smart-base/.github/workflows/ghbuild.yml@v1
