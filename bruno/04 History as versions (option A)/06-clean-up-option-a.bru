@@ -1,0 +1,23 @@
+meta {
+  name: Clean up option A
+  type: http
+  seq: 6
+}
+
+delete {
+  url: {{baseUrl}}/Observation/patient-85010112345-cADL
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+}
+
+docs {
+  Remove the option A resource.
+}

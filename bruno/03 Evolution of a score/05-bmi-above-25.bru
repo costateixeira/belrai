@@ -1,0 +1,24 @@
+meta {
+  name: BMI above 25
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|sBMI&value-quantity=gt25
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total at least 1", function () { expect(res.getBody().total).to.be.at.least(1); });
+}
+
+docs {
+  Search on the number itself: possible because the score is in `value[x]` and its meaning in `interpretation`.
+}

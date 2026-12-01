@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "BelRAI FHIR sandbox",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

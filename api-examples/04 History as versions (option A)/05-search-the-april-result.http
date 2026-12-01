@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/Observation?_id=patient-85010112345-cADL&date=le2026-04-30
+Accept: application/fhir+json

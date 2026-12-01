@@ -1,0 +1,29 @@
+POST http://localhost:8080/fhir/Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai
+Accept: application/fhir+json
+Content-Type: application/fhir+json
+
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "code": "cADL",
+        "display": "Activities of Daily Living"
+      }
+    ]
+  },
+  "valueInteger": 2,
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+          "code": "cADL_2",
+          "display": "Activated: possibility of improvement"
+        }
+      ]
+    }
+  ]
+}

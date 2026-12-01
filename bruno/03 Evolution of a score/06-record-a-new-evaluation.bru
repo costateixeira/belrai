@@ -1,0 +1,207 @@
+meta {
+  name: Record a new evaluation
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}
+  body: json
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+  Content-Type: application/fhir+json
+}
+
+body:json {
+  {
+    "resourceType": "Bundle",
+    "type": "transaction",
+    "entry": [
+      {
+        "fullUrl": "Observation/455",
+        "resource": {
+          "resourceType": "Observation",
+          "id": "455",
+          "language": "nl",
+          "extension": [
+            {
+              "url": "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorder",
+              "valueReference": {
+                "identifier": {
+                  "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/nihdi-professional",
+                  "value": "41234567890"
+                },
+                "display": "Jan Janssens"
+              }
+            },
+            {
+              "url": "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorded-date",
+              "valueDateTime": "2026-11-20T16:00:00+01:00"
+            }
+          ],
+          "identifier": [
+            {
+              "system": "https://api.ehealth.fgov.be/belrai/v1/fhir/evaluations",
+              "value": "455"
+            }
+          ],
+          "status": "final",
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                  "code": "BelRAI",
+                  "display": "BelRAI"
+                }
+              ]
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                "code": "HC",
+                "display": "Home Care"
+              }
+            ]
+          },
+          "subject": {
+            "identifier": {
+              "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin",
+              "value": "85010112345"
+            }
+          },
+          "effectivePeriod": {
+            "start": "2026-11-20T10:00:00+01:00",
+            "end": "2026-11-20T10:00:00+01:00"
+          },
+          "issued": "2026-11-20T16:00:00+01:00",
+          "performer": [
+            {
+              "identifier": {
+                "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/nihdi-professional",
+                "value": "41234567890"
+              },
+              "display": "Jan Janssens"
+            }
+          ],
+          "hasMember": [
+            {
+              "reference": "Observation/455-cADL"
+            }
+          ]
+        },
+        "request": {
+          "method": "PUT",
+          "url": "Observation/455"
+        }
+      },
+      {
+        "fullUrl": "Observation/455-cADL",
+        "resource": {
+          "resourceType": "Observation",
+          "id": "455-cADL",
+          "language": "nl",
+          "extension": [
+            {
+              "url": "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorder",
+              "valueReference": {
+                "identifier": {
+                  "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/nihdi-professional",
+                  "value": "41234567890"
+                },
+                "display": "Jan Janssens"
+              }
+            },
+            {
+              "url": "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorded-date",
+              "valueDateTime": "2026-11-20T16:00:00+01:00"
+            }
+          ],
+          "identifier": [
+            {
+              "system": "https://api.ehealth.fgov.be/belrai/v1/fhir/scores",
+              "value": "455-cADL"
+            }
+          ],
+          "status": "final",
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                  "code": "BelRAI",
+                  "display": "BelRAI"
+                }
+              ]
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                "code": "cADL",
+                "display": "Activiteiten van het dagelijks leven (ADL)"
+              }
+            ]
+          },
+          "subject": {
+            "identifier": {
+              "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin",
+              "value": "85010112345"
+            }
+          },
+          "effectivePeriod": {
+            "start": "2026-11-20T10:00:00+01:00",
+            "end": "2026-11-20T10:00:00+01:00"
+          },
+          "issued": "2026-11-20T16:00:00+01:00",
+          "performer": [
+            {
+              "identifier": {
+                "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/nihdi-professional",
+                "value": "41234567890"
+              },
+              "display": "Jan Janssens"
+            }
+          ],
+          "valueInteger": 1,
+          "interpretation": [
+            {
+              "coding": [
+                {
+                  "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                  "code": "cADL_1",
+                  "display": "Geactiveerd om achteruitgang te voorkomen."
+                }
+              ]
+            }
+          ],
+          "derivedFrom": [
+            {
+              "reference": "Observation/455",
+              "display": "Home Care"
+            }
+          ]
+        },
+        "request": {
+          "method": "PUT",
+          "url": "Observation/455-cADL"
+        }
+      }
+    ]
+  }
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("2 resources written", function () { expect(res.getBody().entry.length).to.equal(2); });
+}
+
+docs {
+  A new Home Care evaluation (455, 20 November 2026) with its cADL result, in one transaction. cADL goes back up to 1: activated to prevent decline.
+}

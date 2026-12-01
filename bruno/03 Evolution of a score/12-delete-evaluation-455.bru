@@ -1,0 +1,23 @@
+meta {
+  name: Delete evaluation 455
+  type: http
+  seq: 12
+}
+
+delete {
+  url: {{baseUrl}}/Observation/455
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+}
+
+docs {
+  Clean up: delete evaluation 455.
+}

@@ -1,0 +1,14 @@
+docs {
+  # BelRAI FHIR sandbox
+
+  Requests for the BelRAI profiles on a FHIR server (HAPI in docker/). Run them in order per folder.
+
+  - Start the server: `docker compose -f docker/docker-compose.yml up -d`
+  - Load profiles, terminology and data: `node tools/upload.mjs --wait 300`
+  - Select the environment `local`.
+
+  Patient SSIN 85010112345 has three Home Care / Acute Care evaluations (292, 348, 401) with cADL results 2, 1, 0.
+
+  HAPI does not support the standard `subject:identifier` modifier, so these requests use the sandbox
+  search parameter `subject-identifier` (same meaning). On a server that supports it, write `subject:identifier`.
+}

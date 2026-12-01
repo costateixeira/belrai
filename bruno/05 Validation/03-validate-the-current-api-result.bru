@@ -1,0 +1,52 @@
+meta {
+  name: Validate the current API result
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/Observation/$validate?profile={{profiles}}/be-scoreresult-belrai
+  body: json
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+  Content-Type: application/fhir+json
+}
+
+body:json {
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+          "code": "cADL",
+          "display": "Activities of Daily Living"
+        }
+      ]
+    },
+    "valueInteger": 2,
+    "interpretation": [
+      {
+        "coding": [
+          {
+            "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+            "code": "cADL_2",
+            "display": "Activated: possibility of improvement"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+tests {
+  test("errors found", function () { expect(res.getBody().issue.filter(i => i.severity === "error").length).to.be.above(0); });
+}
+
+docs {
+  The cADL result as the CARE-01 GET response sends it today (contained). Expected: errors (no identifier, subject, date, recorder, recorded date; English display).
+}

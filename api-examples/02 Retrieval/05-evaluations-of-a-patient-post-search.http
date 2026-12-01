@@ -1,0 +1,6 @@
+POST http://localhost:8080/fhir/Observation/_search?code:in=https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-instrument
+Accept: application/fhir+json
+content-type: application/x-www-form-urlencoded
+
+subject-identifier=https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin|85010112345
+&_sort=-date

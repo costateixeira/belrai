@@ -1,0 +1,17 @@
+POST http://localhost:8080/fhir/Observation/$expunge
+Accept: application/fhir+json
+Content-Type: application/fhir+json
+
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "expungeDeletedResources",
+      "valueBoolean": true
+    },
+    {
+      "name": "expungePreviousVersions",
+      "valueBoolean": true
+    }
+  ]
+}

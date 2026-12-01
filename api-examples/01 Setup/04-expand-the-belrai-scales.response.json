@@ -1,0 +1,243 @@
+{
+  "resourceType": "ValueSet",
+  "id": "be-vs-belrai-scale",
+  "meta": {
+    "extension": [
+      {
+        "url": "http://hapifhir.io/fhir/StructureDefinition/valueset-expansion-message",
+        "valueString": "ValueSet was expanded using an expansion that was pre-calculated at 2026-12-01T14:46:44.299+00:00"
+      }
+    ],
+    "versionId": "1"
+  },
+  "url": "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-scale",
+  "status": "active",
+  "compose": {
+    "include": [
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "filter": [
+          {
+            "property": "kind",
+            "op": "=",
+            "value": "scale"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "1699b89c-8262-4228-a027-eb486b502702",
+    "timestamp": "2026-12-01T14:53:27+00:00",
+    "total": 44,
+    "offset": 0,
+    "parameter": [
+      {
+        "name": "offset",
+        "valueInteger": 0
+      },
+      {
+        "name": "count",
+        "valueInteger": 10
+      }
+    ],
+    "contains": [
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "aHSDELIRIUM",
+        "display": "Delirium Screener (aHSDELIRIUM)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Delirium Screener (aHSDELIRIUM)"
+          },
+          {
+            "language": "de",
+            "value": "Delirium Screener (aHSDELIRIUM)"
+          },
+          {
+            "language": "en",
+            "value": "Delirium Screener (aHSDELIRIUM)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "aHSDEMENTIA",
+        "display": "Dementia Screener (aHSDEMENTIA)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Dementia Screener (aHSDEMENTIA)"
+          },
+          {
+            "language": "de",
+            "value": "Dementia Screener (aHSDEMENTIA)"
+          },
+          {
+            "language": "en",
+            "value": "Dementia Screener (aHSDEMENTIA)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "aHSDEPRESSION",
+        "display": "Depression Screener (aHSDEPRESSION)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Depression Screener (aHSDEPRESSION)"
+          },
+          {
+            "language": "de",
+            "value": "Depression Screener (aHSDEPRESSION)"
+          },
+          {
+            "language": "en",
+            "value": "Depression Screener (aHSDEPRESSION)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "aHSNUTRITION",
+        "display": "Nutrition Screener (aHSNUTRITION)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Nutrition Screener (aHSNUTRITION)"
+          },
+          {
+            "language": "de",
+            "value": "Nutrition Screener (aHSNUTRITION)"
+          },
+          {
+            "language": "en",
+            "value": "Nutrition Screener (aHSNUTRITION)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "aMAPLE",
+        "display": "Method for Assigning Priority Levels (aMAPLe)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Method for Assigning Priority Levels (aMAPLe)"
+          },
+          {
+            "language": "de",
+            "value": "Method for Assigning Priority Levels (aMAPLe)"
+          },
+          {
+            "language": "en",
+            "value": "Method for Assigning Priority Levels (aMAPLe)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "rHSADL",
+        "display": "Risk of Adverse Outcomes in the Form of ADL Decline in Hospital (rHSADL)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Risk of Adverse Outcomes in the Form of ADL Decline in Hospital (rHSADL)"
+          },
+          {
+            "language": "de",
+            "value": "Risk of Adverse Outcomes in the Form of ADL Decline in Hospital (rHSADL)"
+          },
+          {
+            "language": "en",
+            "value": "Risk of Adverse Outcomes in the Form of ADL Decline in Hospital (rHSADL)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "rHSDELIRIUM",
+        "display": "Risk of Delirium in Hospital (rHSDELIRIUM)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Risk of Delirium in Hospital (rHSDELIRIUM)"
+          },
+          {
+            "language": "de",
+            "value": "Risk of Delirium in Hospital (rHSDELIRIUM)"
+          },
+          {
+            "language": "en",
+            "value": "Risk of Delirium in Hospital (rHSDELIRIUM)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "rHSFALLS",
+        "display": "Falls Risk in Hospital (rHSFALLS)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Falls Risk in Hospital (rHSFALLS)"
+          },
+          {
+            "language": "de",
+            "value": "Falls Risk in Hospital (rHSFALLS)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "rHSPULCER",
+        "display": "Pressure Ulcer Risk Scale in Hospital (rHSPULCER)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Pressure Ulcer Risk Scale in Hospital (rHSPULCER)"
+          },
+          {
+            "language": "de",
+            "value": "Pressure Ulcer Risk Scale in Hospital (rHSPULCER)"
+          },
+          {
+            "language": "en",
+            "value": "Pressure Ulcer Risk Scale in Hospital (rHSPULCER)"
+          }
+        ]
+      },
+      {
+        "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+        "version": "0.1.0",
+        "code": "rHSREADMISSION",
+        "display": "Risk of Readmission in Hospital (rHSREADMISSION)",
+        "designation": [
+          {
+            "language": "fr",
+            "value": "Risk of Readmission in Hospital (rHSREADMISSION)"
+          },
+          {
+            "language": "de",
+            "value": "Risk of Readmission in Hospital (rHSREADMISSION)"
+          },
+          {
+            "language": "en",
+            "value": "Risk of Readmission in Hospital (rHSREADMISSION)"
+          }
+        ]
+      }
+    ]
+  }
+}

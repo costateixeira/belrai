@@ -1,0 +1,67 @@
+{
+  "resourceType": "Bundle",
+  "id": "257d742b-8ce3-4133-bfc8-e67193cf5cf2",
+  "type": "transaction-response",
+  "link": [
+    {
+      "relation": "self",
+      "url": "http://localhost:8080/fhir"
+    }
+  ],
+  "entry": [
+    {
+      "response": {
+        "status": "201 Created",
+        "location": "Observation/455/_history/1",
+        "etag": "1",
+        "lastModified": "2026-12-01T14:53:29.712+00:00",
+        "outcome": {
+          "resourceType": "OperationOutcome",
+          "issue": [
+            {
+              "severity": "information",
+              "code": "informational",
+              "details": {
+                "coding": [
+                  {
+                    "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                    "code": "SUCCESSFUL_UPDATE_AS_CREATE",
+                    "display": "Update as create succeeded."
+                  }
+                ]
+              },
+              "diagnostics": "Successfully created resource \"Observation/455/_history/1\" using update as create (ie. create with client assigned ID). Took 1ms."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "response": {
+        "status": "201 Created",
+        "location": "Observation/455-cADL/_history/1",
+        "etag": "1",
+        "lastModified": "2026-12-01T14:53:29.712+00:00",
+        "outcome": {
+          "resourceType": "OperationOutcome",
+          "issue": [
+            {
+              "severity": "information",
+              "code": "informational",
+              "details": {
+                "coding": [
+                  {
+                    "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                    "code": "SUCCESSFUL_UPDATE_AS_CREATE",
+                    "display": "Update as create succeeded."
+                  }
+                ]
+              },
+              "diagnostics": "Successfully created resource \"Observation/455-cADL/_history/1\" using update as create (ie. create with client assigned ID). Took 1ms."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

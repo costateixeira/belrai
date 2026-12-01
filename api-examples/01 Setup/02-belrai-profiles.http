@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/StructureDefinition?url:below=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-&_elements=url,name,status
+Accept: application/fhir+json

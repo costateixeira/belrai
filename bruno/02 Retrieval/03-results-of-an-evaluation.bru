@@ -1,0 +1,24 @@
+meta {
+  name: Results of an evaluation
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Observation?derived-from=Observation/292
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 2", function () { expect(res.getBody().total).to.equal(2); });
+}
+
+docs {
+  From the other side: the results that point to evaluation 292 with `derivedFrom`.
+}

@@ -1,0 +1,24 @@
+meta {
+  name: Search the April result
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Observation?_id=patient-85010112345-cADL&date=le2026-04-30
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 0", function () { expect(res.getBody().total).to.equal(0); });
+}
+
+docs {
+  Search only sees the current version (August), so the April result is not found. With option B (folder 03, request 4) it is.
+}

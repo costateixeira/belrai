@@ -1,0 +1,23 @@
+meta {
+  name: Delete result 455-cADL
+  type: http
+  seq: 11
+}
+
+delete {
+  url: {{baseUrl}}/Observation/455-cADL
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+}
+
+docs {
+  Clean up: delete the result of evaluation 455 (one request per resource: HAPI refuses both in one transaction).
+}

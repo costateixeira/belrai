@@ -1,0 +1,105 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "name",
+      "valueString": "BeCSBelraiScore"
+    },
+    {
+      "name": "version",
+      "valueString": "0.1.0"
+    },
+    {
+      "name": "display",
+      "valueString": "Geactiveerd op de mogelijkheid tot verbetering."
+    },
+    {
+      "name": "abstract",
+      "valueBoolean": false
+    },
+    {
+      "name": "property",
+      "part": [
+        {
+          "name": "code",
+          "valueCode": "kind"
+        },
+        {
+          "name": "value",
+          "valueCode": "result"
+        }
+      ]
+    },
+    {
+      "name": "property",
+      "part": [
+        {
+          "name": "code",
+          "valueCode": "score"
+        },
+        {
+          "name": "value",
+          "valueCode": "cADL"
+        }
+      ]
+    },
+    {
+      "name": "property",
+      "part": [
+        {
+          "name": "code",
+          "valueCode": "low"
+        },
+        {
+          "name": "value",
+          "valueDecimal": 2
+        }
+      ]
+    },
+    {
+      "name": "property",
+      "part": [
+        {
+          "name": "code",
+          "valueCode": "high"
+        },
+        {
+          "name": "value",
+          "valueDecimal": 2
+        }
+      ]
+    },
+    {
+      "name": "designation",
+      "part": [
+        {
+          "name": "language",
+          "valueCode": "fr"
+        },
+        {
+          "name": "use"
+        },
+        {
+          "name": "value",
+          "valueString": "Activé : possibilité d'amélioration."
+        }
+      ]
+    },
+    {
+      "name": "designation",
+      "part": [
+        {
+          "name": "language",
+          "valueCode": "de"
+        },
+        {
+          "name": "use"
+        },
+        {
+          "name": "value",
+          "valueString": "Aktiviert: Möglichkeit der Verbesserung."
+        }
+      ]
+    }
+  ]
+}

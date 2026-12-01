@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/Observation?identifier=https://api.ehealth.fgov.be/belrai/v1/fhir/scores|292-cADL
+Accept: application/fhir+json

@@ -1,0 +1,25 @@
+meta {
+  name: Evaluations of a patient
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code:in={{terminology}}/be-vs-belrai-instrument&_sort=-date
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["401", "348", "292"]); });
+}
+
+docs {
+  All BelRAI evaluations of the patient, newest first. `code:in` keeps only Observations whose code is an instrument (HC, AC-AA, ...), not the results.
+}

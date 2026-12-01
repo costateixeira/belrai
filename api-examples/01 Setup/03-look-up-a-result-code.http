@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/CodeSystem/$lookup?system=https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score&code=cADL_2&property=kind&property=score&property=low&property=high
+Accept: application/fhir+json

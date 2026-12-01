@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/Observation?derived-from=Observation/292
+Accept: application/fhir+json

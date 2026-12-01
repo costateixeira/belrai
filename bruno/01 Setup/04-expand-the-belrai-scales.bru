@@ -1,0 +1,24 @@
+meta {
+  name: Expand the BelRAI scales
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/ValueSet/be-vs-belrai-scale/$expand?count=10
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("44 scales", function () { expect(res.getBody().expansion.total).to.equal(44); });
+}
+
+docs {
+  The value set of scales, selected from the one code system by the property `kind` = scale.
+}

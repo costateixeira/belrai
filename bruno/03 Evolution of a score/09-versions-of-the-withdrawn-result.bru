@@ -1,0 +1,25 @@
+meta {
+  name: Versions of the withdrawn result
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseUrl}}/Observation/455-cADL/_history
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 2", function () { expect(res.getBody().total).to.equal(2); });
+  test("newest version withdrawn", function () { expect(res.getBody().entry[0].resource.status).to.equal("entered-in-error"); });
+}
+
+docs {
+  In FHIR, versions are corrections of the same result: version 1 final, version 2 entered-in-error.
+}

@@ -1,0 +1,24 @@
+meta {
+  name: History of the cADL resource
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Observation/patient-85010112345-cADL/_history
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+}
+
+docs {
+  The three evaluations as three versions. `_history` can only page and filter on the update time (`_since`, `_at`), not on the effective date or the value.
+}

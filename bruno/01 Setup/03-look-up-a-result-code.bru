@@ -1,0 +1,24 @@
+meta {
+  name: Look up a result code
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/CodeSystem/$lookup?system={{belraiCS}}&code=cADL_2&property=kind&property=score&property=low&property=high
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("belongs to cADL", function () { const p = res.getBody().parameter.filter(x => x.name === "property"); const score = p.find(x => x.part.some(y => y.valueCode === "score")); expect(score.part.find(y => y.name === "value").valueCode).to.equal("cADL"); });
+}
+
+docs {
+  What `cADL_2` means: its label (nl, with fr and de designations), `kind` = result, the score it belongs to (`score` = cADL) and the range of values it stands for (`low`, `high`).
+}

@@ -1,0 +1,24 @@
+meta {
+  name: Latest cADL
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&_sort=-date&_count=1
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["401-cADL"]); });
+}
+
+docs {
+  Only the most recent result. `total` still counts all of them; the `next` link pages to the older ones.
+}

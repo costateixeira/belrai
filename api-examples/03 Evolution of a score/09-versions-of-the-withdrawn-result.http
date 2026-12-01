@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/Observation/455-cADL/_history
+Accept: application/fhir+json

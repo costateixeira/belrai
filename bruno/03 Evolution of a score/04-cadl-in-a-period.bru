@@ -1,0 +1,25 @@
+meta {
+  name: cADL in a period
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&date=ge2026-04-15&date=le2026-12-31&_sort=date
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 2", function () { expect(res.getBody().total).to.equal(2); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["348-cADL", "401-cADL"]); });
+}
+
+docs {
+  Results whose effective date (`effectivePeriod.end`) is in the period, oldest first.
+}

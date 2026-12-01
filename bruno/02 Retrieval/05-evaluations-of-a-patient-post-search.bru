@@ -1,0 +1,31 @@
+meta {
+  name: Evaluations of a patient (POST _search)
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/Observation/_search?code:in={{terminology}}/be-vs-belrai-instrument
+  body: formUrlEncoded
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+body:form-urlencoded {
+  subject-identifier: {{ssinSystem}}|{{ssin}}
+  _sort: -date
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["401", "348", "292"]); });
+}
+
+docs {
+  The same search with the SSIN in a form-encoded body, so it is not in the URL. FHIR allows parameters in both the URL and the body.
+  `code:in` stays in the URL because Bruno cannot send a form field whose name contains a colon.
+}

@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/Observation?_id=292&_include=Observation:has-member
+Accept: application/fhir+json

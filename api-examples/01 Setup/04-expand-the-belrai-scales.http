@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/ValueSet/be-vs-belrai-scale/$expand?count=10
+Accept: application/fhir+json

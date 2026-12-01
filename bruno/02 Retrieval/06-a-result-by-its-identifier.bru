@@ -1,0 +1,24 @@
+meta {
+  name: A result by its identifier
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Observation?identifier=https://api.ehealth.fgov.be/belrai/v1/fhir/scores|292-cADL
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 1", function () { expect(res.getBody().total).to.equal(1); });
+}
+
+docs {
+  Every result has a stable business identifier, the same in every environment.
+}

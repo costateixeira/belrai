@@ -1,0 +1,25 @@
+meta {
+  name: cADL over time
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&_sort=-date
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["401-cADL", "348-cADL", "292-cADL"]); });
+}
+
+docs {
+  The evolution of one CAP: one Observation per evaluation, newest first. Value 2, 1, 0 with their coded meaning in `interpretation`.
+}

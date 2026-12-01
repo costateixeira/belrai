@@ -1,0 +1,25 @@
+meta {
+  name: cADL over time, valid results only
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&status=final&_sort=-date
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["401-cADL", "348-cADL", "292-cADL"]); });
+}
+
+docs {
+  Leave out withdrawn results with `status=final`.
+}

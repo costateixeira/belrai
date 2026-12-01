@@ -1,0 +1,2 @@
+DELETE http://localhost:8080/fhir/Observation/455-cADL
+Accept: application/fhir+json

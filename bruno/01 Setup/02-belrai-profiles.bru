@@ -1,0 +1,24 @@
+meta {
+  name: BelRAI profiles
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/StructureDefinition?url:below={{profiles}}/be-&_elements=url,name,status
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("BelRAI profiles present", function () { const u = res.getBody().entry.map(e => e.resource.url); expect(u.some(x => x.endsWith("be-scoreresult-belrai"))).to.be.true; expect(u.some(x => x.endsWith("be-belrai-assessment"))).to.be.true; });
+}
+
+docs {
+  The core-clinical profiles loaded from the sandbox: be-scoreresult-belrai, be-belrai-assessment, be-scoreresult.
+}

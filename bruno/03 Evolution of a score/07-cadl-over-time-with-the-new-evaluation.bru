@@ -1,0 +1,25 @@
+meta {
+  name: cADL over time, with the new evaluation
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&_sort=-date
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 4", function () { expect(res.getBody().total).to.equal(4); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["455-cADL", "401-cADL", "348-cADL", "292-cADL"]); });
+}
+
+docs {
+  Four results now: 1, 0, 1, 2 from newest to oldest.
+}

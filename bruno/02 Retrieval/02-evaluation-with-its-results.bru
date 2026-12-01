@@ -1,0 +1,26 @@
+meta {
+  name: Evaluation with its results
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Observation?_id=292&_include=Observation:has-member
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 1", function () { expect(res.getBody().total).to.equal(1); });
+  test("2 results included", function () { expect(res.getBody().entry.filter(e => e.search.mode === "include").length).to.equal(2); });
+}
+
+docs {
+  The evaluation and its results in one call. The evaluation has `search.mode` = match, the results `include`.
+  This replaces the contained results of the CARE-01 GET response.
+}
