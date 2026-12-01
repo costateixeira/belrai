@@ -10,7 +10,14 @@ description: Test the key BelRAI FHIR workflows on the sandbox server with the B
 ## Run
 
 1. Server up and loaded: see `belrai-sandbox-server` (`docker compose ... up -d`, `sushi .`, `node tools/upload.mjs --wait 300`).
-2. Desktop app: install Bruno, "Open Collection", choose the `bruno/` folder, select environment `local`, run a folder or a single request. The Docs tab of each request explains it.
+2. Desktop app:
+   1. Install Bruno from https://www.usebruno.com/downloads (Windows: `winget install Bruno.Bruno`; macOS: `brew install bruno`).
+   2. In Bruno, **Open Collection** (welcome screen, or the `…` menu next to Collections) and choose the `bruno/` folder of this repository.
+   3. In the environment dropdown at the top right ("No Environment"), choose **local**.
+   4. Run **01 Setup** first, then the other folders in order:
+      - a whole folder or the collection: right-click it, **Run**, then **Run Collection** / **Run Folder**. The runner lists each request with its tests; click one to see the request and the response.
+      - one request: open it and press **Ctrl+Enter** (macOS: Cmd+Enter). The **Tests** tab shows what passed, the **Docs** tab explains the request.
+   After a server reload (`upload.mjs`), run 01 Setup again before the rest.
 3. Command line (no install, Node 18+):
    ```bash
    cd bruno
