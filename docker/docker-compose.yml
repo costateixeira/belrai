@@ -1,0 +1,22 @@
+# BelRAI sandbox: a HAPI FHIR R4 server with HL7 Belgium be-core loaded.
+#   docker compose -f docker/docker-compose.yml up -d
+#   then: node tools/upload.mjs        (BelRAI profiles, terminology and examples)
+# FHIR base: http://localhost:8080/fhir   Web UI: http://localhost:8080/
+# Data is kept in the named volume hapi-data; "docker compose down -v" starts from scratch.
+name: belrai-sandbox
+
+services:
+  hapi:
+    image: hapiproject/hapi:v8.12.0-2
+    # The image runs as "nonroot", which cannot write to a fresh named volume. Root is fine for a local sandbox.
+    user: "0:0"
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_CONFIG_ADDITIONAL_LOCATION: "file:///configs/belrai.yaml"
+    volumes:
+      - ./hapi:/configs:ro
+      - hapi-data:/data/hapi
+
+volumes:
+  hapi-data:

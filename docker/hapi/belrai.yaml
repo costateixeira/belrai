@@ -1,0 +1,51 @@
+# Overrides for the HAPI FHIR JPA starter (hapiproject/hapi), loaded on top of its own application.yaml.
+spring:
+  datasource:
+    # H2 on disk, in the hapi-data volume. Fine for a sandbox; use PostgreSQL for anything shared.
+    url: jdbc:h2:file:/data/hapi/h2
+    username: sa
+    password: null
+    driverClassName: org.h2.Driver
+  jpa:
+    properties:
+      hibernate.dialect: ca.uhn.fhir.jpa.model.dialect.HapiFhirH2Dialect
+      # Lucene: needed for ValueSet $expand with filters (kind = "scale") and for code:in searches.
+      hibernate.search.enabled: true
+      hibernate.search.backend.type: lucene
+      hibernate.search.backend.analysis.configurer: ca.uhn.fhir.jpa.search.HapiHSearchAnalysisConfigurers$HapiLuceneAnalysisConfigurer
+      hibernate.search.backend.directory.type: local-filesystem
+      hibernate.search.backend.directory.root: /data/hapi/lucenefiles
+      hibernate.search.backend.lucene_version: lucene_current
+
+hapi:
+  fhir:
+    fhir_version: R4
+    server_address: http://localhost:8080/fhir
+    # The BelRAI API uses numeric ids (Observation/292): allow clients to assign them.
+    client_id_strategy: ANY
+    # No reuse of cached search results: a search right after a write must see it.
+    reuse_cached_search_results_millis: 0
+    # The BelRAI API identifies patients and practitioners by identifier, without serving them.
+    allow_external_references: true
+    enforce_referential_integrity_on_write: false
+    enforce_referential_integrity_on_delete: false
+    # Keep versions, so PUT on a result shows up in /Observation/{id}/_history.
+    allow_multiple_delete: true
+    delete_expunge_enabled: true
+    expunge_enabled: true
+    cors:
+      allow_Credentials: true
+      allowed_origin:
+        - "*"
+    # Validation on request: off, so incomplete API samples can be stored and compared.
+    # Validate explicitly with POST /Observation/$validate?profile=...
+    validation:
+      requests_enabled: false
+      responses_enabled: false
+    # be-core 2.2.0 from packages.fhir.org: BePatient, BePractitioner, BeExtRecorder, BeExtRecordedDate, ...
+    implementationguides:
+      becore:
+        name: hl7.fhir.be.core
+        version: 2.2.0
+        installMode: STORE_AND_INSTALL
+        reloadExisting: false
