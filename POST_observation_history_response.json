@@ -1,26 +1,139 @@
 {
-  "scoreCode": "cADL",
-  "total": 2,
+  "resourceType": "Bundle",
+  "type": "collection",
+  "total": 3,
   "link": [
     {
       "relation": "self",
-      "url": "/Observation/history"
+      "url": "https://api.example.be/fhir/Observation/history"
     }
   ],
-  "results": [
+  "entry": [
     {
-      "assessmentId": "292",
-      "effectiveDateTime": "2026-01-15T09:00:00+01:00",
-      "issued": "2026-01-16T10:15:00+01:00",
-      "valueInteger": 2,
-      "interpretation": "Activated: possibility of improvement"
+      "resource": {
+        "resourceType": "Observation",
+        "language": "en",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+              "code": "cADL",
+              "display": "Activities of Daily Living"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin,
+            "value": "85010112345"
+          }
+        },
+        "effectiveDateTime": "2025-03-15T09:00:00+01:00",
+        "issued": "2025-03-16T10:15:00+01:00",
+        "valueInteger": 2,
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                "code": "cADL_2",
+                "display": "Activated: possibility of improvement"
+              }
+            ]
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "Observation/292",
+            "display": "Home Care Assessment"
+          }
+        ]
+      }
     },
     {
-      "assessmentId": "348",
-      "effectiveDateTime": "2026-04-20T14:30:00+02:00",
-      "issued": "2026-04-21T08:45:00+02:00",
-      "valueInteger": 1,
-      "interpretation": "Activated to prevent decline"
+      "resource": {
+        "resourceType": "Observation",
+        "language": "en",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+              "code": "cADL",
+              "display": "Activities of Daily Living"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin,
+            "value": "85010112345"
+          }
+        },
+        "effectiveDateTime": "2026-04-20T14:30:00+02:00",
+        "issued": "2026-04-21T08:45:00+02:00",
+        "valueInteger": 1,
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                "code": "cADL_1",
+                "display": "Activated to prevent decline"
+              }
+            ]
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "Observation/348",
+            "display": "Home Care Assessment"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "language": "en",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+              "code": "cADL",
+              "display": "Activities of Daily Living"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin,
+            "value": "85010112345"
+          }
+        },
+        "effectiveDateTime": "2026-08-10T10:00:00+02:00",
+        "issued": "2026-08-11T09:30:00+02:00",
+        "valueInteger": 0,
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+                "code": "cADL_0",
+                "display": "Not activated"
+              }
+            ]
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "Observation/401",
+            "display": "Home Care Assessment"
+          }
+        ]
+      }
     }
   ]
 }
