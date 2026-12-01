@@ -4,7 +4,7 @@ patient,Patient,equivalent,subject,subject,
 evaluator,Evaluator,equivalent,performer,performer,"0..*. Business rule: the recorder is the same person as the performer."
 recorder,Recorder,equivalent,extension:recorder,recorder,"BeExtRecorder 1..1 in the draft (chosen 25/11/2026, for WG review). OPEN: the CareSet allows the software itself, BeExtRecorder does not. The API sends no recorder."
 recordedDate,Recorded Date,equivalent,extension:recordedDate,recordedDate,"BeExtRecordedDate 1..1 in the draft (chosen 25/11/2026, for WG review). The API sends the upload date in issued."
-observationDate,Observation Date,equivalent,effective[x],effective[x],"effectivePeriod.end, because the profile derives from BeScoreResult, which requires a period (chosen 01/12/2026, TODO). The CareSet and the API use a dateTime."
+observationDate,Observation Date,equivalent,effective[x],effective[x],"effectivePeriod with start = end, because the profile derives from BeScoreResult, which requires a period (chosen 01/12/2026, TODO); an open start breaks date search. The CareSet and the API use a dateTime."
 instrumentType,Instrumenttype,unmatched,,,"OPEN: category in the CareSet; code and method of the parent in the API, and not on the score."
 hasMember,hasMember,equivalent,hasMember,hasMember,"OPEN: the CareSet groups regular evaluations with a FHIR document, the API with a parent Observation (BeBelraiAssessment)."
 belraiCategory,BelRAI Category,equivalent,category:belrai,category,"Fixed BelRAI. The API sends survey, without a system."
