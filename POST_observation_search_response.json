@@ -1,0 +1,55 @@
+{
+  "resourceType": "Bundle",
+  "type": "searchset",
+  "total": 25,
+  "link": [
+    {
+      "relation": "self",
+      "url": "/Observation/_search?_count=20"
+    },
+    {
+      "relation": "previous",
+      "url": "/Observation?_page=1&_count=20"
+    },
+    {
+      "relation": "next",
+      "url": "/Observation?_page=3&_count=20"
+    }
+  ],
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "292",
+        "status": "final",
+        "effectiveDateTime": "2026-04-01T09:00:00+01:00",
+        "issued": "2026-04-02T10:15:00+01:00",
+        "code": {
+          "coding": [
+            {
+              "code": "HC",
+              "display": "Home Care"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "348",
+        "status": "final",
+        "effectiveDateTime": "2026-06-15T14:30:00+01:00",
+        "issued": "2026-06-16T08:45:00+01:00",
+        "code": {
+          "coding": [
+            {
+              "code": "AC-AA",
+              "display": "Acute Care - Admission Assessment"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

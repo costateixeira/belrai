@@ -1,0 +1,173 @@
+{
+  "resourceType": "Observation",
+  "id": "292",
+  "language": "en",
+  "identifier": [
+    {
+      "system": "https://api-acpt.ehealth.fgov.be//belrai/v1/evaluations",
+      "value": "292"
+    }
+  ],
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "code": "survey",
+          "display": "BelRAI-Assessment"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "code": "HC",
+        "display": "Home Care Assessment"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "#patient-1",
+    "display": "John Smith"
+  },
+  "effectiveDateTime": "2026-04-01T09:00:00+02:00",
+  "issued": "2026-04-02T10:15:00+02:00",
+  "performer": [
+    {
+      "reference": "#practitioner-role-1",
+      "display": "Jan Janssens, Nurse - Sint-Maria Hospital"
+    }
+  ],
+  "method": {
+    "coding": [
+      {
+        "code": "HC",
+        "display": "Home Care Assessment"
+      }
+    ],
+    "text": "Home Care Assessment"
+  },
+  "contained": [
+    {
+      "resourceType": "Patient",
+      "id": "patient-1",
+      "identifier": [
+        {
+          "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin",
+          "value": "85010112345"
+        }
+      ],
+      "name": [
+        {
+          "family": "Smith",
+          "given": [
+            "John"
+          ]
+        }
+      ]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "practitioner-1",
+      "name": [
+        {
+          "family": "Janssens",
+          "given": [
+            "Jan"
+          ]
+        }
+      ],
+      "qualification": [
+        {
+          "code": {
+            "text": "Nurse"
+          }
+        }
+      ]
+    },
+    {
+      "resourceType": "Organization",
+      "id": "organization-1",
+      "active": true,
+      "identifier": [
+        {
+          "system": "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/cbe",
+          "value": "0123456789"
+        }
+      ],
+      "name": "Sint-Maria Hospital"
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "practitioner-role-1",
+      "practitioner": {
+        "reference": "#practitioner-1",
+        "display": "Jan Janssens"
+      },
+      "organization": {
+        "reference": "#organization-1",
+        "display": "Sint-Maria Hospital"
+      }
+    },
+    {
+      "resourceType": "Observation",
+      "id": "sBMI",
+      "status": "final",
+      "code": {
+        "coding": [
+          {
+            "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+            "code": "sBMI",
+            "display": "Body Mass Index"
+          }
+        ],
+        "text": "Body Mass Index"
+      },
+      "valueQuantity": {
+        "value": 28.5
+      },
+      "interpretation": [
+        {
+          "text": "Overweight"
+        }
+      ]
+    },
+    {
+      "resourceType": "Observation",
+      "id": "cADL",
+      "status": "final",
+      "code": {
+        "coding": [
+          {
+            "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+            "code": "cADL",
+            "display": "Activities of Daily Living"
+          }
+        ]
+      },
+      "valueInteger": 2,
+      "interpretation": [
+        {
+          "coding": [
+            {
+              "system": "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+              "code": "cADL_2",
+              "display": "Activated: possibility of improvement"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hasMember": [
+    {
+      "reference": "#sBMI",
+      "display": "Body Mass Index"
+    },
+    {
+      "reference": "#cADL",
+      "display": "Activities of Daily Living"
+    }
+  ]
+}
