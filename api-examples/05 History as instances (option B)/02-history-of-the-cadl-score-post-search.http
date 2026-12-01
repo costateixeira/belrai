@@ -1,0 +1,7 @@
+POST http://localhost:8080/fhir/Observation/_search
+Accept: application/fhir+json
+content-type: application/x-www-form-urlencoded
+
+subject-identifier=https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin|85010112345
+&code=https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score|cADL
+&_sort=-date

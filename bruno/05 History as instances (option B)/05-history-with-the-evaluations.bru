@@ -1,0 +1,25 @@
+meta {
+  name: History with the evaluations
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&_sort=-date&_include=Observation:derived-from
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+  test("3 evaluations included", function () { expect(res.getBody().entry.filter(e => e.search.mode === "include").map(e => e.resource.id).sort()).to.deep.equal(["292", "348", "401"]); });
+}
+
+docs {
+  Each result still points to the evaluation it came from (`derivedFrom`), so the evaluations come along in the same call. With option A only the latest evaluation is referenced.
+}

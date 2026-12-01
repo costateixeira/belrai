@@ -1,0 +1,2 @@
+GET http://localhost:8080/fhir/Observation?subject-identifier=https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin|85010112345&code=https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score|cADL&date=le2026-05-01&_sort=-date&_count=1
+Accept: application/fhir+json

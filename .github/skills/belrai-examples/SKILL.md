@@ -76,7 +76,7 @@ Rules that keep examples valid:
 ## Validate
 
 1. On the server (after `node tools/upload.mjs --only conformance`):
-   `POST http://localhost:8080/fhir/Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai` with the JSON from `fsh-generated/resources/` as body (Bruno folder `05 Validation` has ready requests).
+   `POST http://localhost:8080/fhir/Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai` with the JSON from `fsh-generated/resources/` as body (Bruno folder `06 Validation` has ready requests).
 2. With the HL7 validator (Java 17+, `validator_cli.jar` from https://github.com/hapifhir/org.hl7.fhir.core/releases):
    ```bash
    node tools/pack.mjs

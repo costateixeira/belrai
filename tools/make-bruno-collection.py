@@ -186,7 +186,7 @@ bru(F, 13, "Expunge evaluation 455", "post", "{{baseUrl}}/Observation/$expunge",
 
 # ---------- 04 History options ----------
 F = "04 History as versions (option A)"
-folder(F, 4, """The open question: is the history of a score a list of versions of one resource (A) or a list of resources (B, folder 03)?
+folder(F, 4, """The open question: is the history of a score a list of versions of one resource (A) or a list of resources (B, folder 05)?
 This folder tries A: one Observation "cADL of the patient", updated at every evaluation. Compare what a client can still do.""")
 def a_version(v, ev, eff, rec, rc, rd):
     r = cadl("patient-85010112345-cADL", ev, eff, rec, v, rc, rd)
@@ -205,7 +205,7 @@ bru(F, 4, "History of the cADL resource", "get", "{{baseUrl}}/Observation/patien
     "The three evaluations as three versions. `_history` can only page and filter on the update time (`_since`, `_at`), not on the effective date or the value.",
     total(3))
 bru(F, 5, "Search the April result", "get", "{{baseUrl}}/Observation?_id=patient-85010112345-cADL&date=le2026-04-30",
-    "Search only sees the current version (August), so the April result is not found. With option B (folder 03, request 4) it is.",
+    "Search only sees the current version (August), so the April result is not found. With option B (folder 05, request 3) it is.",
     total(0))
 bru(F, 6, "Clean up option A", "delete", "{{baseUrl}}/Observation/patient-85010112345-cADL",
     "Remove the option A resource.", OK)
@@ -213,9 +213,33 @@ bru(F, 7, "Expunge option A", "post", "{{baseUrl}}/Observation/$expunge",
     "HAPI only: remove the deleted resource and its versions for good, so the folder can be run again from version 1.",
     OK, body=EXPUNGE)
 
-# ---------- 05 Validation ----------
-F = "05 Validation"
-folder(F, 5, "Check resources against the BelRAI profiles with `$validate`. The response is an OperationOutcome; errors have severity `error`.")
+# ---------- 05 History as instances (option B) ----------
+F = "05 History as instances (option B)"
+folder(F, 5, """The other answer to the open question: one Observation per evaluation (as loaded: 292-cADL, 348-cADL, 401-cADL).
+The history of a score is a search; versions of a resource are kept for corrections of that one result (folder 03, requests 8-9).
+Same questions as option A (folder 04), read-only: nothing to clean up.""")
+bru(F, 1, "History of the cADL score", "get", "{{baseUrl}}/Observation?" + PATIENT + "&" + CADL + "&_sort=-date",
+    "The history is a search: every cADL result of the patient, newest first. Compare option A, request 4 (`_history`).",
+    total(3) + ids(["401-cADL", "348-cADL", "292-cADL"]))
+bru(F, 2, "History of the cADL score (POST _search)", "post", "{{baseUrl}}/Observation/_search",
+    "The FHIR form of the CARE-01 `POST /Observation/history`: the same search with the criteria in a form-encoded body (`code` for `scoreCode`, the subject identifier for `patient.identifier`).",
+    total(3) + ids(["401-cADL", "348-cADL", "292-cADL"]), form=[("subject-identifier", "{{ssinSystem}}|{{ssin}}"), ("code", "{{belraiCS}}|cADL"), ("_sort", "-date")])
+bru(F, 3, "Search the April results", "get", "{{baseUrl}}/Observation?" + PATIENT + "&" + CADL + "&date=ge2026-04-01&date=le2026-04-30&_sort=date",
+    "Every result keeps its own effective date, so a date search finds the April results. With option A (folder 04, request 5) it finds nothing.",
+    total(2) + ids(["292-cADL", "348-cADL"]))
+bru(F, 4, "cADL on 1 May", "get", "{{baseUrl}}/Observation?" + PATIENT + "&" + CADL + "&date=le2026-05-01&_sort=-date&_count=1",
+    "The score as it was on a given day: the newest result on or before that date.",
+    OK + ids(["348-cADL"]))
+bru(F, 5, "History with the evaluations", "get", "{{baseUrl}}/Observation?" + PATIENT + "&" + CADL + "&_sort=-date&_include=Observation:derived-from",
+    "Each result still points to the evaluation it came from (`derivedFrom`), so the evaluations come along in the same call. With option A only the latest evaluation is referenced.",
+    total(3) + '\ntest("3 evaluations included", function () { expect(res.getBody().entry.filter(e => e.search.mode === "include").map(e => e.resource.id).sort()).to.deep.equal(["292", "348", "401"]); });')
+bru(F, 6, "Versions of one result", "get", "{{baseUrl}}/Observation/292-cADL/_history",
+    "With option B, `_history` of a result lists its corrections only, not other evaluations: every version is about evaluation 292.",
+    OK + '\ntest("all versions from evaluation 292", function () { expect(res.getBody().entry.every(e => e.resource.derivedFrom[0].reference === "Observation/292")).to.be.true; });')
+
+# ---------- 06 Validation ----------
+F = "06 Validation"
+folder(F, 6, "Check resources against the BelRAI profiles with `$validate`. The response is an OperationOutcome; errors have severity `error`.")
 VTEST = 'test("no errors", function () { expect(res.getBody().issue.filter(i => i.severity === "error" || i.severity === "fatal").map(i => i.diagnostics)).to.deep.equal([]); });'
 ETEST = 'test("errors found", function () { expect(res.getBody().issue.filter(i => i.severity === "error").length).to.be.above(0); });'
 prop = json.load(open(pathlib.Path(sys.argv[1]) / "api-proposed" / "get-include-after.json", encoding="utf-8"))

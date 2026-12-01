@@ -12,7 +12,7 @@ Needs Docker, Node.js 18+ and SUSHI (`npm install -g fsh-sushi`).
 docker compose -f docker/docker-compose.yml up -d    # HAPI FHIR R4 on http://localhost:8080/fhir (web UI on :8080)
 sushi .                                               # FSH -> fsh-generated/resources
 node tools/upload.mjs --wait 300                      # profiles, terminology, examples, API samples
-cd bruno && npx -y @usebruno/cli@2 run --env local    # 33 requests, 68 tests
+cd bruno && npx -y @usebruno/cli@2 run --env local    # 39 requests, 84 tests
 ```
 
 ## What is here

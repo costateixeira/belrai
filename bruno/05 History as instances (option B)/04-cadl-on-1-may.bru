@@ -1,0 +1,24 @@
+meta {
+  name: cADL on 1 May
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&date=le2026-05-01&_sort=-date&_count=1
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["348-cADL"]); });
+}
+
+docs {
+  The score as it was on a given day: the newest result on or before that date.
+}

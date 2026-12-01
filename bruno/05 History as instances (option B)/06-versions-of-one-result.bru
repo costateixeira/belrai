@@ -1,0 +1,24 @@
+meta {
+  name: Versions of one result
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Observation/292-cADL/_history
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("all versions from evaluation 292", function () { expect(res.getBody().entry.every(e => e.resource.derivedFrom[0].reference === "Observation/292")).to.be.true; });
+}
+
+docs {
+  With option B, `_history` of a result lists its corrections only, not other evaluations: every version is about evaluation 292.
+}

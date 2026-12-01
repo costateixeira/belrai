@@ -1,0 +1,25 @@
+meta {
+  name: History of the cADL score
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&_sort=-date
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["401-cADL", "348-cADL", "292-cADL"]); });
+}
+
+docs {
+  The history is a search: every cADL result of the patient, newest first. Compare option A, request 4 (`_history`).
+}

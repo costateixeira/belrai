@@ -26,7 +26,7 @@
           }
         ]
       },
-      "diagnostics": "Code validation occurred using a ValueSet expansion that was pre-calculated at 2026-12-01T14:46:44.330+00:00",
+      "diagnostics": "Code validation occurred using a ValueSet expansion that was pre-calculated at 2026-12-01T15:04:56.081+00:00",
       "location": [
         "Observation.status",
         "Line[27] Col[20]"

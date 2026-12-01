@@ -53,10 +53,21 @@ Captured 2026-12-01 from the Bruno collection, environment `local`.
 | [Clean up option A](04%20History%20as%20versions%20(option%20A)/06-clean-up-option-a.http): `DELETE /Observation/patient-85010112345-cADL` | [200](04%20History%20as%20versions%20(option%20A)/06-clean-up-option-a.response.json) | 1/1 |
 | [Expunge option A](04%20History%20as%20versions%20(option%20A)/07-expunge-option-a.http): `POST /Observation/$expunge` | [200](04%20History%20as%20versions%20(option%20A)/07-expunge-option-a.response.json) | 1/1 |
 
-## 05 Validation
+## 05 History as instances (option B)
 
 | Request | Status | Tests |
 |---|---|---|
-| [Validate a result](05%20Validation/01-validate-a-result.http): `POST /Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai` | [200](05%20Validation/01-validate-a-result.response.json) | 2/2 |
-| [Validate an evaluation](05%20Validation/02-validate-an-evaluation.http): `POST /Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-belrai-assessment` | [200](05%20Validation/02-validate-an-evaluation.response.json) | 2/2 |
-| [Validate the current API result](05%20Validation/03-validate-the-current-api-result.http): `POST /Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai` | [200](05%20Validation/03-validate-the-current-api-result.response.json) | 1/1 |
+| [History of the cADL score](05%20History%20as%20instances%20(option%20B)/01-history-of-the-cadl-score.http): `GET /Observation?subject-identifier=https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin\|85010112345&code=https://www.ehealth.fgov.be/standards/fhi` | [200](05%20History%20as%20instances%20(option%20B)/01-history-of-the-cadl-score.response.json) | 3/3 |
+| [History of the cADL score (POST _search)](05%20History%20as%20instances%20(option%20B)/02-history-of-the-cadl-score-post-search.http): `POST /Observation/_search` | [200](05%20History%20as%20instances%20(option%20B)/02-history-of-the-cadl-score-post-search.response.json) | 3/3 |
+| [Search the April results](05%20History%20as%20instances%20(option%20B)/03-search-the-april-results.http): `GET /Observation?subject-identifier=https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin\|85010112345&code=https://www.ehealth.fgov.be/standards/fhi` | [200](05%20History%20as%20instances%20(option%20B)/03-search-the-april-results.response.json) | 3/3 |
+| [cADL on 1 May](05%20History%20as%20instances%20(option%20B)/04-cadl-on-1-may.http): `GET /Observation?subject-identifier=https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin\|85010112345&code=https://www.ehealth.fgov.be/standards/fhi` | [200](05%20History%20as%20instances%20(option%20B)/04-cadl-on-1-may.response.json) | 2/2 |
+| [History with the evaluations](05%20History%20as%20instances%20(option%20B)/05-history-with-the-evaluations.http): `GET /Observation?subject-identifier=https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin\|85010112345&code=https://www.ehealth.fgov.be/standards/fhi` | [200](05%20History%20as%20instances%20(option%20B)/05-history-with-the-evaluations.response.json) | 3/3 |
+| [Versions of one result](05%20History%20as%20instances%20(option%20B)/06-versions-of-one-result.http): `GET /Observation/292-cADL/_history` | [200](05%20History%20as%20instances%20(option%20B)/06-versions-of-one-result.response.json) | 2/2 |
+
+## 06 Validation
+
+| Request | Status | Tests |
+|---|---|---|
+| [Validate a result](06%20Validation/01-validate-a-result.http): `POST /Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai` | [200](06%20Validation/01-validate-a-result.response.json) | 2/2 |
+| [Validate an evaluation](06%20Validation/02-validate-an-evaluation.http): `POST /Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-belrai-assessment` | [200](06%20Validation/02-validate-an-evaluation.response.json) | 2/2 |
+| [Validate the current API result](06%20Validation/03-validate-the-current-api-result.http): `POST /Observation/$validate?profile=https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai` | [200](06%20Validation/03-validate-the-current-api-result.response.json) | 1/1 |

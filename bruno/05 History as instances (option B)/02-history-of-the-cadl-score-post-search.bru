@@ -1,0 +1,31 @@
+meta {
+  name: History of the cADL score (POST _search)
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/Observation/_search
+  body: formUrlEncoded
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+body:form-urlencoded {
+  subject-identifier: {{ssinSystem}}|{{ssin}}
+  code: {{belraiCS}}|cADL
+  _sort: -date
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 3", function () { expect(res.getBody().total).to.equal(3); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["401-cADL", "348-cADL", "292-cADL"]); });
+}
+
+docs {
+  The FHIR form of the CARE-01 `POST /Observation/history`: the same search with the criteria in a form-encoded body (`code` for `scoreCode`, the subject identifier for `patient.identifier`).
+}

@@ -1,0 +1,25 @@
+meta {
+  name: Search the April results
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Observation?subject-identifier={{ssinSystem}}|{{ssin}}&code={{belraiCS}}|cADL&date=ge2026-04-01&date=le2026-04-30&_sort=date
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/fhir+json
+}
+
+tests {
+  test("200 OK", function () { expect(res.getStatus()).to.equal(200); });
+  test("total 2", function () { expect(res.getBody().total).to.equal(2); });
+  test("ids", function () { expect(res.getBody().entry.map(e => e.resource.id)).to.deep.equal(["292-cADL", "348-cADL"]); });
+}
+
+docs {
+  Every result keeps its own effective date, so a date search finds the April results. With option A (folder 04, request 5) it finds nothing.
+}
