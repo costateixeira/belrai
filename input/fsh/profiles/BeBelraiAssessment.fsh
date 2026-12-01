@@ -20,10 +20,11 @@ Description: "A final BelRAI evaluation of a patient, grouping the results of it
 * category[belrai] ^short = "BelRAI evaluation"
 // *TODO* not bound yet: the API puts the instrument here (HC).
 * code MS
+* code 1..1
 * subject 1..1 MS
 * subject only Reference(BePatient)
 * effective[x] 1..1 MS
-* effective[x] only dateTime
+* effective[x] only Period
 * effective[x] ^short = "End of the observation or reference period"
 * performer MS
 * performer only Reference(BePractitioner or BePractitionerRole or BeOrganization)

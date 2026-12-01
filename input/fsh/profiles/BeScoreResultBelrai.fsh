@@ -21,6 +21,8 @@ Description: "The result of one BelRAI scale, CAP or screener module for a patie
 // Observation Date - 1..1
 // *TODO* the CareSet and the CARE-01 API use a dateTime (effectiveDateTime); BeScoreResult requires a period.
 // For now the date is effectivePeriod.end. Ask at the meeting: change the API, or change BeScoreResult.
+// Send effectivePeriod.start with the same value: with an open start, date searches (date=le...) match every result
+// and _sort=date has nothing to sort on (tested on HAPI FHIR).
 * effectivePeriod.end 1..1 MS
 * effectivePeriod.end ^short = "Observation Date: the end of the observation or reference period"
 // Instrumenttype - 0..1

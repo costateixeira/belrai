@@ -1,0 +1,19 @@
+# BelRAI sandbox: the BelRAI artifacts of HL7 Belgium core-clinical, as a standalone SUSHI project.
+# Canonical = core-clinical, so every URL is the one the artifacts will have once published there.
+# See .github/skills/belrai-spec/SKILL.md.
+id: hl7.fhir.be.belrai-sandbox
+canonical: https://www.ehealth.fgov.be/standards/fhir/core-clinical
+name: BelRAISandbox
+title: "BelRAI sandbox (core-clinical BelRAI artifacts)"
+description: "Draft BelRAI profiles, terminology and examples for core-clinical, for testing on a FHIR server."
+status: draft
+version: 0.1.0
+fhirVersion: 4.0.1
+license: CC0-1.0
+publisher:
+  name: HL7 Belgium
+  url: https://www.hl7belgium.org
+jurisdiction: urn:iso:std:iso:3166#BE "Belgium"
+dependencies:
+  hl7.fhir.be.core: 2.2.0
+FSHOnly: true
