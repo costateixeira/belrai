@@ -11,7 +11,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[0].code = #kind
-* ^property[0].type = #code
+* ^property[0].type = #string
 * ^property[0].description = "What the code is: scale, cap, screener, result, instrument, cap-domain or category."
 * ^property[1].code = #score
 * ^property[1].type = #code
@@ -27,7 +27,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
 * ^property[4].description = "Whether the CareSet BeScoreResultBelRai lists the code. Not given for results, which the CareSet does not list."
 * #aHSDELIRIUM "Delirium Screener (aHSDELIRIUM)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -42,7 +42,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Delirium Screener (aHSDELIRIUM)"
 * #aHSDEMENTIA "Dementia Screener (aHSDEMENTIA)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -57,7 +57,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Dementia Screener (aHSDEMENTIA)"
 * #aHSDEPRESSION "Depression Screener (aHSDEPRESSION)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -72,7 +72,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Depression Screener (aHSDEPRESSION)"
 * #aHSNUTRITION "Nutrition Screener (aHSNUTRITION)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -87,7 +87,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Nutrition Screener (aHSNUTRITION)"
 * #aMAPLE "Method for Assigning Priority Levels (aMAPLe)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 1
   * ^property[2].code = #high
@@ -102,7 +102,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Method for Assigning Priority Levels (aMAPLe)"
 * #rHSADL "Risk of Adverse Outcomes in the Form of ADL Decline in Hospital (rHSADL)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -117,7 +117,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Risk of Adverse Outcomes in the Form of ADL Decline in Hospital (rHSADL)"
 * #rHSDELIRIUM "Risk of Delirium in Hospital (rHSDELIRIUM)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -132,7 +132,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Risk of Delirium in Hospital (rHSDELIRIUM)"
 * #rHSFALLS "Falls Risk in Hospital (rHSFALLS)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = false
   * ^designation[0].language = #fr
@@ -141,7 +141,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Falls Risk in Hospital (rHSFALLS)"
 * #rHSPULCER "Pressure Ulcer Risk Scale in Hospital (rHSPULCER)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -156,7 +156,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pressure Ulcer Risk Scale in Hospital (rHSPULCER)"
 * #rHSREADMISSION "Risk of Readmission in Hospital (rHSREADMISSION)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -171,7 +171,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Risk of Readmission in Hospital (rHSREADMISSION)"
 * #sABS "Aggressive Behaviour Scale (sABS)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -186,7 +186,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Aggressive Behaviour Scale (sABS)"
 * #sADLH "ADL Hierarchy Scale (sADLH)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -201,7 +201,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL Hierarchy Scale (sADLH)"
 * #sADLLF "ADL Long Form Scale (sADLLF)" "Hogere scores (op een schaal van 0 tot 28) duiden op meer moeilijkheden bij het uitvoeren van activiteiten, een grotere afhankelijkheid of hulpbehoevendheid."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -216,7 +216,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL Long Form Scale (sADLLF)"
 * #sADLSF "ADL Short Form Scale (sADLSF)" "Hogere scores (op een schaal van 0 tot 16) duiden op meer moeilijkheden bij het uitvoeren van activiteiten, een grotere afhankelijkheid of hulpbehoevendheid."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -231,7 +231,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL Short Form Scale (sADLSF)"
 * #sAGE "Age Scale (sAGE)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -242,7 +242,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Age Scale (sAGE)"
 * #sBMI "Body Mass Index (sBMI)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -251,7 +251,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Body Mass Index (sBMI)"
 * #sCAGE "Addictions and Substance Use Scale (sCAGE)" "Scores van 2 of meer (op een schaal van 0 tot 4) duiden op een potentieel probleem met betrekking tot middelengebruik."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -266,7 +266,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Addictions and Substance Use Scale (sCAGE)"
 * #sCHESS "Changes in Health, End-stage Disease and Symptoms and Signs Scale (sCHESS)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -281,7 +281,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Changes in Health, End-stage Disease and Symptoms and Signs Scale (sCHESS)"
 * #sCOMM "Communication Scale (sCOMM)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -296,7 +296,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Communication Scale (sCOMM)"
 * #sCPS "Cognitive Performance Scale (sCPS)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -311,7 +311,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Cognitive Performance Scale (sCPS)"
 * #sCPS2 "Cognitive Performance Scale 2 (sCPS2)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -326,7 +326,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Cognitive Performance Scale 2 (sCPS2)"
 * #sDIVERT "Detection of Indicators and Vulnerabilities for Emergency Room Trips Scale (sDIVERT)" "Hoe hoger de score (op een schaal van 1-6), hoe groter het risico op een ongeplande opname in een spoeddienst binnen 6 maanden na beoordeling."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 1
   * ^property[2].code = #high
@@ -341,7 +341,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Detection of Indicators and Vulnerabilities for Emergency Room Trips Scale (sDIVERT)"
 * #sDRS "Depression Rating Scale (sDRS)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -356,7 +356,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Depression Rating Scale (sDRS)"
 * #sDSI "Depressive Severity Index (sDSI)" "Hoe hoger de score (op een schaal van 0-15), hoe meer en hoe frequenter de persoon depressieve symptomen vertoont."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -371,7 +371,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Depressive Severity Index (sDSI)"
 * #sDbSI "Deafblind Severity Index (sDbSI)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -386,7 +386,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Deafblind Severity Index (sDbSI)"
 * #sFRAILTY "Frailty Scale (sFrailty)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -397,7 +397,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Frailty Scale (sFrailty)"
 * #sFUNH "ADL-IADL Functional Hierarchy Scale (sFUNH)" "Hoe hoger de score (op een schaal van 0-11), hoe meer problemen om ADL- en IADL-taken uit te voeren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -412,7 +412,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL-IADL Functional Hierarchy Scale (sFUNH)"
 * #sHSADLH "ADL Hierarchy Scale – Hospital (sHSADLH)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -427,7 +427,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL Hierarchy Scale – Hospital (sHSADLH)"
 * #sHSADLSF "ADL Scale Short Form – Hospital (sHSADLSF)" "Hogere scores (op een schaal van 0-16) duiden op meer moeilijkheden bij het uitvoeren van ADL."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -442,7 +442,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL Scale Short Form – Hospital (sHSADLSF)"
 * #sHSDRSSF "Depression Rating Scale Short Form (sHSDRSSF)" "Hogere scores (op een schaal van 0-6) duiden op de aanwezigheid van meer depressieve symptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -457,7 +457,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Depression Rating Scale Short Form (sHSDRSSF)"
 * #sHSPAIN "Pain Scale - Hospital (sHSPAIN)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -472,7 +472,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pain Scale - Hospital (sHSPAIN)"
 * #sHSPURS "Pressure Ulcer Risk Scale - Hospital (sHSPURS)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -487,7 +487,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pressure Ulcer Risk Scale - Hospital (sHSPURS)"
 * #sIADLCH "IADL Capacity Hierarchy Scale (sIADLCH)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -502,7 +502,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "IADL Capacity Hierarchy Scale (sIADLCH)"
 * #sMANIA "Mania Scale (sMANIA)" "Hogere scores (op een schaal van 0-20) duiden op meer symptomen die gerelateerd zijn aan manie."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -517,7 +517,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Mania Scale (sMANIA)"
 * #sPAIN "Pain Scale (sPAIN)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -532,7 +532,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pain Scale (sPAIN)"
 * #sPSSL "Positive Symptoms Scale Long (sPSSL)" "Hogere scores (op een schaal van 0-24) duiden op hogere niveaus van positieve symptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -547,7 +547,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Positive Symptoms Scale Long (sPSSL)"
 * #sPSSS "Positive Symptoms Scale Short (sPSSS)" "Hogere scores (op een schaal van 0-12) duiden op hogere niveaus van positieve symptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -562,7 +562,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Positive Symptoms Scale Short (sPSSS)"
 * #sPURS "Pressure Ulcer Risk Scale (sPURS)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -577,7 +577,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pressure Ulcer Risk Scale (sPURS)"
 * #sRHO "Risk of Harm to Others Scale (sRHO)" "Hogere scores (op een schaal van 0-6) duiden op een hoger risico op het toebrengen van schade aan andere personen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -592,7 +592,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Risk of Harm to Others Scale (sRHO)"
 * #sRISE "Revised Index of Social Engagement (sRISE)" "Hogere scores (op een schaal van 0-6) duiden op een hoger niveau van sociale betrokkenheid."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -607,7 +607,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Revised Index of Social Engagement (sRISE)"
 * #sSCI "Self-care Index (sSCI)" "Hogere scores (op een schaal van 0-6) duiden op een verminderde capaciteit om voor zichzelf te zorgen door psychiatrische symptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -622,7 +622,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Self-care Index (sSCI)"
 * #sSOCWD "Social Withdrawal Scale (sSOCWD)" "Hogere scores (op een schaal van 0-12) duiden op een ernstigere sociale terugtrekking van de persoon."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -637,7 +637,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Social Withdrawal Scale (sSOCWD)"
 * #sSOS "Severity of Self-harm Scale (sSOS)" "Hogere scores (op een schaal van 0-6) duiden op een verhoogd risico op zelfverwonding."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #low
   * ^property[1].valueDecimal = 0
   * ^property[2].code = #high
@@ -652,7 +652,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Severity of Self-harm Scale (sSOS)"
 * #sSRMOOD "Self-reported Mood Scale"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #scale
+  * ^property[0].valueString = "scale"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = false
   * ^designation[0].language = #fr
@@ -663,7 +663,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Self-reported Mood Scale (sSRMOOD)"
 * #cABUSE "Mishandeling/Verwaarlozing"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -674,7 +674,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Abusive Relationship"
 * #cACTIV "Activiteiten"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -685,7 +685,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Activities"
 * #cADD "Tabak- en alcoholgebruik"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -696,7 +696,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Tobacco and Alcohol Use (Smoking and Drinking) - SR"
 * #cADL "Activiteiten van het dagelijks leven (ADL)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -707,7 +707,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Activities of Daily Living"
 * #cBEHAV "Gedrag"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -718,7 +718,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Behavior"
 * #cBOWEL "Darmproblemen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -729,7 +729,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Bowel Conditions"
 * #cBRITSU "Mantelzorg"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -740,7 +740,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Informal Support"
 * #cCARDIO "Hart en ademhaling"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -751,7 +751,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Cardiorespiratory Conditions"
 * #cCOGNIT "Cognitieverlies"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -762,7 +762,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Cognitive Loss"
 * #cCOMMUN "Communicatie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -773,7 +773,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Communication"
 * #cDEHYD "Dehydratatie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -784,7 +784,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Dehydration"
 * #cDELIR "Delirium"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -795,7 +795,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Delirium"
 * #cDENTISTREFER "Doorverwijzing naar de tandarts"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -806,7 +806,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "CAP Referral to a dentist"
 * #cDRUG "Juist en verantwoord medicatiegebruik"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -817,7 +817,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Appropriate Medications"
 * #cENVIR "Thuisomgeving"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -828,7 +828,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Home Environment Optimization"
 * #cFALLS "Valincidenten"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -839,7 +839,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Falls"
 * #cFEEDTB "Sondevoeding"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -850,7 +850,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Feeding Tube"
 * #cHSBEHAV "Gedrag - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -861,7 +861,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Behaviour - HS"
 * #cHSCOGNIT "Cognitieverlies - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -872,7 +872,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Cognitive - HS"
 * #cHSCOMMUN "Communicatie - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -883,7 +883,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Communication - HS"
 * #cHSDEPRESS "Depressie - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -894,7 +894,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Depression - HS"
 * #cHSFALLS "Valincidenten - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -905,7 +905,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Falls - HS"
 * #cHSINSTITUTION "Kans op opname in een voorziening - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -916,7 +916,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Institutional Risk - HS"
 * #cHSPAIN "Pijn - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -927,7 +927,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pain - HS"
 * #cHSREADMISSION "Kans op heropname"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -938,7 +938,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Readmission - HS"
 * #cHSUNDERNUTRITION "Ondervoeding - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -949,7 +949,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Undernutrition - HS"
 * #cIADL "Instrumentele activiteiten van het dagelijks leven (IADL)"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -960,7 +960,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Instrumental Activities of Daily Living"
 * #cMHCRIM "Criminele activiteiten"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -971,7 +971,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Criminal Activity - (C)MH"
 * #cMHCTRLINT "Vrijheidsbeperkende maatregelen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -982,7 +982,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Control Interventions - (C)MH"
 * #cMHEDEMP "Opleiding en werk"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -993,7 +993,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Education and Employment - (C)MH"
 * #cMHEXER "Beweging"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1004,7 +1004,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Exercise - (C)MH"
 * #cMHFINAN "Persoonlijke financiën"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1015,7 +1015,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Personal Finances - (C)MH"
 * #cMHHARMOTH "Schade aan anderen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1026,7 +1026,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Harm to Others - (C)MH"
 * #cMHINFSUPP "Mantelzorg - Mentale gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1037,7 +1037,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Informal Support - (C)MH"
 * #cMHIPCON "Intermenselijke conflicten"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1048,7 +1048,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Interpersonal Conflict - (C)MH"
 * #cMHMEDMGT "Geneesmiddelenbeheer en therapietrouw"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1059,7 +1059,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Medication Management and Adherence - (C)MH"
 * #cMHPAIN "Pijn - Mentale gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1070,7 +1070,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pain - (C)MH"
 * #cMHREHOSP "Heropname"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1081,7 +1081,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Rehospitalization - (C)MH"
 * #cMHSELFCR "Zelfzorg"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1092,7 +1092,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Self-Care - (C)MH"
 * #cMHSELFHA "Zelfmoordgedrag en opzettelijke zelfverwonding"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1103,7 +1103,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Purposeful Self-Harm - ESP"
 * #cMHSLEEP "Slaapstoornissen - Mentale gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1114,7 +1114,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Sleep Disturbances - (C)MH"
 * #cMHSMOKE "Roken"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1125,7 +1125,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Smoking - (C)MH"
 * #cMHSOCREL "Sociale relaties - Mentale gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1136,7 +1136,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Social Relationships - (C)MH"
 * #cMHSSDIS "Ondersteuningskader bij ontslag"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1147,7 +1147,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Support Systems for Discharge - (C)MH"
 * #cMHSUBUSE "Middelengebruik"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1158,7 +1158,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Substance Use - (C)MH"
 * #cMHTRAUMA "Traumatische levensgebeurtenissen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1169,7 +1169,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Traumatic Life Events - (C)MH"
 * #cMHWTMGT "Gewichtsmanagement"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1180,7 +1180,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Weight Management - (C)MH"
 * #cMOOD "Stemming"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1191,7 +1191,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Mood"
 * #cNUTR "Ondervoeding"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1202,7 +1202,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Nutrition - PC"
 * #cORALHYG "Mondhygiëne"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1213,7 +1213,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "CAP Oral hygiene"
 * #cPACTIV "Bevordering van de lichaamsbeweging"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1224,7 +1224,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Physical Activity Promotion"
 * #cPAIN "Pijn"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1235,7 +1235,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pain"
 * #cPCDYS "Dyspneu"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1246,7 +1246,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Dyspnea - PC"
 * #cPCFATIG "Vermoeidheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1257,7 +1257,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Fatigue - PC"
 * #cPCMOOD "Stemming-Palliative Care"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1268,7 +1268,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Mood - PC"
 * #cPCNUTR "Voeding - Palliatieve zorg"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1279,7 +1279,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Nutrition - PC"
 * #cPCPAIN "Pijn - Palliatieve zorg"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1290,7 +1290,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pain - PC"
 * #cPCSLEEP "Slaapstoornis - Palliatieve zorg"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1301,7 +1301,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Sleep - PC"
 * #cPULCER "Decubitus"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1312,7 +1312,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pressure Ulcer"
 * #cRESTR "Fysieke fixatie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1323,7 +1323,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Physical Restraint"
 * #cRISK "Kans op opname in een voorziening"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1334,7 +1334,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Institutional Risk"
 * #cSOCFUNC "Sociale omgang"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1345,7 +1345,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Social Relationships"
 * #cURIN "Urine-incontinentie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1356,7 +1356,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Urinary Incontinence"
 * #cpHSADL "Activiteiten van het dagelijks leven (ADL)- Preventie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1367,7 +1367,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL Prevention - HS"
 * #cpHSDELIRIUM "Delirium - Preventie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1378,7 +1378,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Delirium Prevention - HS"
 * #cpHSPULCER "Decubitus - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1389,7 +1389,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pressure Ulcer Prevention - HS"
 * #cpcPUIMP "Decubitus - Palliatieve zorg"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1400,7 +1400,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pressure Ulcer Improvement - PC"
 * #ctHSADL "Activiteiten van het dagelijks leven (ADL)- Behandeling"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1411,7 +1411,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "ADL Treatment - HS"
 * #ctHSDELIRIUM "Delirium - Behandeling"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = false
   * ^designation[0].language = #fr
@@ -1420,7 +1420,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Delir - Behandlung"
 * #ctHSPULCER "Decubitus - Behandeling - Ziekenhuis"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap
+  * ^property[0].valueString = "cap"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1431,7 +1431,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Pressure Ulcer Treatment - HS"
 * #bisEPA "Risico op een ernstige psychiatrische aandoening"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = false
   * ^designation[0].language = #fr
@@ -1440,7 +1440,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Risiko einer schweren psychischen Erkrankung"
 * #bisPallzorg "Aanwijzingen voor palliatieve zorgnoden’"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = false
   * ^designation[0].language = #fr
@@ -1449,7 +1449,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hinweis auf einen palliativen Versorgunsbedarf"
 * #bisPict1 "PICT-1 of BelRAI Palliative Screener"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = false
   * ^designation[0].language = #fr
@@ -1458,7 +1458,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "PICT-1 of BelRAI Palliative Screener"
 * #section_02 "MODULE 1: IADL - Uitvoering en mogelijkheden"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1469,7 +1469,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "MODULE 1: IADL – Performance and capabilities"
 * #section_03 "MODULE 2: ADL - Functioneren"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1480,7 +1480,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "MODULE 2: ADL – Functioning"
 * #section_04 "MODULE 3: Cognitieve problemen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1491,7 +1491,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "MODULE 3: Cognitive problems"
 * #section_05 "MODULE 4: Psychische problemen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1502,7 +1502,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "MODULE 4: Psychological problems"
 * #section_06 "MODULE 5: Gedragsproblemen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #screener
+  * ^property[0].valueString = "screener"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -1513,21 +1513,21 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "MODULE 5: Behavioural problems"
 * #scr_fulleval "Het is aan te raden dat voor deze persoon een volledige BelRAI-beoordeling wordt opgestart. Deze persoon heeft immers complexe problemen die best multidisciplinair worden aangepakt."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^designation[0].language = #fr
   * ^designation[0].value = "Il est conseillé de commencer une évaluation BelRAI complète pour la personne car la complexité des difficultés qu’elle présente doit être abordée par une équipe multidisciplinaire."
   * ^designation[1].language = #de
   * ^designation[1].value = "Es ist ratsam, dass eine vollständige BelRAI-Bewertung für diese Person begonnen wird. Schließlich hat diese Person komplexe Probleme, die am besten multidisziplinär behandelt werden."
 * #scr_no_fulleval "Voor deze persoon hoeft u in principe op dit moment geen volledige BelRAI-beoordeling op te starten. Het staat u uiteraard vrij dat wel te doen op basis van uw eigen professioneel en klinisch oordeel of dat van uw collega’s."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^designation[0].language = #fr
   * ^designation[0].value = "Une évaluation complète n’est pas nécessaire. Cependant, vous pouvez toujours réaliser une évaluation sur base de votre jugement professionnel ou sur base du jugement de vos collègues."
   * ^designation[1].language = #de
   * ^designation[1].value = "Für diese Person ist es im Prinzip nicht erforderlich, eine vollständige BelRAI-Bewertung durchzuführen. Natürlich können/dürfen Sie eine vollständige BelRAI-Bewertung beginnen auf der Grundlage Ihrer eigenen fachlichen und klinischen Beurteilung oder der Ihrer Kollegen."
 * #pscr_fulleval "Als palliatieve patiënt geïdentificeerd. Vul een volledig BelRAI Palliative Care instrument in. Definieer, samen met de patiënt en in interdisciplinair overleg, een zorgplan en een vroegtijdige zorgplanning."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #"Palliative Screener"
   * ^designation[0].language = #fr
@@ -1536,7 +1536,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Als Palliativpatient identifiziert. Füllen Sie ein komplettes BelRAI Palliative Care Instrument aus. Definieren Sie gemeinsam mit Ihrem Patienten/Ihrer Patientin und in multidisziplinärer Absprache einen Pflegeplan und eine frühzeitige Pflegeplanung."
 * #pscr_no_fulleval "Niet als palliatieve patiënt geïdentificeerd."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #"Palliative Screener"
   * ^designation[0].language = #fr
@@ -1545,7 +1545,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht als Palliativpatient identifiziert."
 * #aHSDELIRIUM_0 "Negatief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSDELIRIUM
   * ^property[2].code = #low
@@ -1558,7 +1558,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Negativ"
 * #aHSDELIRIUM_1 "Positief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSDELIRIUM
   * ^property[2].code = #low
@@ -1571,7 +1571,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Positiv"
 * #aHSDEMENTIA_0 "Negatief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSDEMENTIA
   * ^property[2].code = #low
@@ -1584,7 +1584,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Negativ"
 * #aHSDEMENTIA_1 "Positief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSDEMENTIA
   * ^property[2].code = #low
@@ -1597,7 +1597,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Positiv"
 * #aHSDEPRESSION_0 "Negatief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSDEPRESSION
   * ^property[2].code = #low
@@ -1610,7 +1610,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Negativ"
 * #aHSDEPRESSION_1 "Positief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSDEPRESSION
   * ^property[2].code = #low
@@ -1623,7 +1623,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Positiv"
 * #aHSNUTRITION_0 "Negatief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSNUTRITION
   * ^property[2].code = #low
@@ -1636,7 +1636,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Negativ"
 * #aHSNUTRITION_1 "Positief"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aHSNUTRITION
   * ^property[2].code = #low
@@ -1649,7 +1649,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Positiv"
 * #aMAPLE_1 "Lage prioriteit"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aMAPLE
   * ^property[2].code = #low
@@ -1662,7 +1662,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Geringe Priorität"
 * #aMAPLE_2 "Milde prioriteit"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aMAPLE
   * ^property[2].code = #low
@@ -1675,7 +1675,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Leichte Priorität"
 * #aMAPLE_3 "Matige prioriteit"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aMAPLE
   * ^property[2].code = #low
@@ -1688,7 +1688,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderate Priorität"
 * #aMAPLE_4 "Hoge prioriteit"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aMAPLE
   * ^property[2].code = #low
@@ -1701,7 +1701,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohe Priorität"
 * #aMAPLE_5 "Zeer hoge prioriteit"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #aMAPLE
   * ^property[2].code = #low
@@ -1714,7 +1714,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr hohe Priorität"
 * #scr_BIS_EPA_1 "Resultaat submodule ‘Risico op een EPA’: Risico op een ernstige psychiatrische aandoening is onwaarschijnlijk. Invulling van het BelRAI Community Mental Health instrument is niet aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisEPA
   * ^property[2].code = #low
@@ -1727,7 +1727,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Risiko für eine schwere psychische Erkrankung‘: Das Risiko einer schweren psychischen Erkrankung ist wenig wahrscheinlich. Es wird nicht empfohlen, das BelRAI Community Mental Health Instrument zu verwenden."
 * #scr_BIS_EPA_2 "Resultaat submodule ‘Risico op een EPA’: Risico op een ernstige psychiatrische aandoening is aanwezig. Invulling van het BelRAI Community Mental Health instrument is te overwegen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisEPA
   * ^property[2].code = #low
@@ -1740,7 +1740,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Risiko für eine schwere psychische Erkrankung‘: Das Risiko einer schweren psychischen Erkrankung ist vorhanden. Der Einsatz des BelRAI Community Mental Health Instruments ist in Erwägung zu ziehen."
 * #scr_BIS_EPA_3 "Resultaat submodule ‘Risico op een EPA’: Risico op een ernstige psychiatrische aandoening is waarschijnlijk. Invulling van het BelRAI Community Mental Health instrument is sterk aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisEPA
   * ^property[2].code = #low
@@ -1753,7 +1753,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Risiko für eine schwere psychische Erkrankung‘: Das Risiko einer schweren psychischen Erkrankung ist wahrscheinlich. Der Einsatz des BelRAI Community Mental Health Instruments wird nachdrücklich empfohlen."
 * #scr_BIS_EPA_NA "Resultaat submodule ‘Risico op een EPA’: Risico op een ernstige psychiatrische aandoening kan niet ingeschat worden omdat (een deel van) de items uit deze submodule niet werden ingevuld."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisEPA
   * ^designation[0].language = #fr
@@ -1762,7 +1762,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Risiko für eine schwere psychische Erkrankung‘ : Das Risiko für eine schwere psychische Erkrankung kann nicht eingeschätzt werden, da (ein Teil der) Items dieses Submoduls nicht ausgefüllt wurden."
 * #scr_BIS_EPA_NO "Resultaat submodule ‘Risico op een EPA’: Deze submodule diende niet ingevuld te worden aangezien bij de openingsvragen van de module ‘psychische kwetsbaarheid’ werd aangegeven dat er geen psychische problematiek of psychiatrische aandoening gekend is bij het begeleidende/behandelende team en er geen bezorgdheid is over een mogelijke psychische kwetsbaarheid bij deze persoon."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisEPA
   * ^designation[0].language = #fr
@@ -1771,7 +1771,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Risiko für eine schwere psychische Erkrankung‘: Dieses Submodul musste nicht ausgefüllt werden, da bei den Eingangsfragen des Moduls ‚Psychische Verletzlichkeit‘ angegeben wurde, dass beim begleitenden/behandelnden Team keine psychischen Problematiken oder psychiatrischen Erkrankungen bekannt sind und keine Besorgnis über eine mögliche psychische Verletzlichkeit bei dieser Person besteht."
 * #scr_BIS_pallzorg_1 "Resultaat submodule ‘Aanwijzingen van palliatieve zorgnoden’: Er zijn geen aanwijzingen van palliatieve zorgnoden. Invulling van het BelRAI Palliative Care instrument is niet aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPallzorg
   * ^property[2].code = #low
@@ -1784,7 +1784,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Hinweise zu palliativem Versorgungsbedarf‘: Es gibt keinen Hinweis auf einen palliativen Versorgunsbedarf. Die Verwendung des BelRAI Palliative Care Instruments wird nicht empfohlen."
 * #scr_BIS_pallzorg_2 "Resultaat submodule ‘Aanwijzingen van palliatieve zorgnoden’: Er zijn aanwijzingen van palliatieve zorgnoden. Vul submodule 2 ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)' in."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPallzorg
   * ^property[2].code = #low
@@ -1797,7 +1797,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Hinweise zu palliativem Versorgungsbedarf‘: Es liegen Hinweise auf einen palliativen Versorgungsbedarf vor. Füllen Sie das Untermodul 2 ‚PICT-1 oder BelRAI Palliative Screener (mit Ausnahme der Surprise Question)‘ aus."
 * #scr_BIS_pallzorg_3 "Resultaat submodule ‘Aanwijzingen van palliatieve zorgnoden’: Er zijn aanwijzingen van palliatieve zorgnoden. Vul submodule 2 ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)‘ in. Invulling van het BelRAI Palliative Care instrument is aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPallzorg
   * ^property[2].code = #low
@@ -1810,7 +1810,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Hinweise zu palliativem Versorgungsbedarf‘: Es liegen Hinweise auf einen palliativen Versorgungsbedarf vor. Füllen Sie das Untermodul 2 ‘PICT-1 oder BelRAI Palliative Screener (mit Ausnahme der Surprise Question)’ aus. Die Verwendung des BelRAI Palliative Care Instruments wird empfohlen."
 * #scr_BIS_pallzorg_4 "Resultaat submodule ‘Aanwijzingen van palliatieve zorgnoden’: Er zijn aanwijzingen van palliatieve zorgnoden. Vul submodule 2 ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’ in. Invulling van het BelRAI Palliative Care instrument is aan te raden. Een gesprek rond vroegtijdige zorgplanning is aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPallzorg
   * ^property[2].code = #low
@@ -1823,7 +1823,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Hinweise zu palliativem Versorgungsbedarf‘: Es liegen Hinweise auf einen palliativen Versorgungsbedarf vor. Füllen Sie das Untermodul 2 ‘PICT-1 oder BelRAI Palliative Screener (mit Ausnahme der Surprise Question)’ aus. Die Anwendung des BelRAI Palliative Care Instruments wird empfohlen. Ein Gespräch über frühzeitige Versorgungsplanung ist ebenfalls anzuraten."
 * #scr_BIS_pallzorg_5 "Resultaat submodule ‘Aanwijzingen van palliatieve zorgnoden’: Er zijn aanwijzingen van palliatieve zorgnoden. Vul submodule 2 ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’ in. Invulling van het BelRAI Palliative Care instrument is sterk aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPallzorg
   * ^property[2].code = #low
@@ -1836,7 +1836,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Hinweise zu palliativem Versorgungsbedarf‘: Es liegen Hinweise auf einen palliativen Versorgungsbedarf vor. Füllen Sie das Untermodul 2 ‘PICT-1 oder BelRAI Palliative Screener (mit Ausnahme der Surprise Question)’ aus. Die Anwendung des BelRAI Palliative Care Instruments wird nachdrücklich empfohlen."
 * #scr_BIS_pallzorg_6 "Resultaat submodule ‘Aanwijzingen van palliatieve zorgnoden’: Er zijn aanwijzingen van palliatieve zorgnoden. Vul submodule 2 ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’in. Invulling van het BelRAI Palliative Care instrument is sterk aan te raden. Een gesprek rond vroegtijdige zorgplanning is sterk aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPallzorg
   * ^property[2].code = #low
@@ -1849,7 +1849,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚Hinweise zu palliativem Versorgungsbedarf‘: Es liegen Hinweise auf einen palliativen Versorgungsbedarf vor. Füllen Sie das Untermodul 2 ‘PICT-1 oder BelRAI Palliative Screener (mit Ausnahme der Surprise Question)’ aus. Die Anwendung des BelRAI Palliative Care Instruments wird nachdrücklich empfohlen. Ein Gespräch über eine frühzeitige Versorgungsplanung wird ebenfalls nachdrücklich empfohlen."
 * #scr_BIS_PICT1_1 "Resultaat submodule ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’: Er zijn aanwijzingen van palliatieve zorgnoden maar de persoon blijkt niet palliatief te zijn. Invulling van het BelRAI Palliative Care instrument is aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPict1
   * ^property[2].code = #low
@@ -1862,7 +1862,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚PICT-1 oder BelRAI Palliative Screener (außer Surprise Question)‘: Es liegen Hinweise auf einen palliativen Versorgungsbedarf vor, jedoch gilt die Person nicht als palliativ. Die Anwendung des BelRAI Palliative Care Instruments wird empfohlen."
 * #scr_BIS_PICT1_2 "Resultaat submodule ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’: Er zijn aanwijzingen van palliatieve zorgnoden maar de persoon blijkt niet palliatief te zijn. Invulling van het BelRAI Palliative Care instrument is aan te raden. Een gesprek rond vroegtijdige zorgplanning is aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPict1
   * ^property[2].code = #low
@@ -1875,7 +1875,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚PICT-1 oder BelRAI Palliative Screener (außer Surprise Question)‘: Es liegen Hinweise auf einen palliativen Versorgungsbedarf vor, doch die Person gilt nicht als palliativ. Die Anwendung des BelRAI Palliative Care Instruments wird empfohlen. Ein Gespräch über frühzeitige Versorgungsplanung wird ebenfalls empfohlen."
 * #scr_BIS_PICT1_3 "Resultaat submodule ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’: Persoon is palliatief. Invulling van het BelRAI Palliative Care instrument is sterk aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPict1
   * ^property[2].code = #low
@@ -1888,7 +1888,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚PICT-1 oder BelRAI Palliative Screener (außer Surprise Question)‘: Die Person ist palliativ. Die Anwendung des BelRAI Palliative Care Instruments wird nachdrücklich empfohlen."
 * #scr_BIS_PICT1_4 "Resultaat submodule ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’: Persoon is palliatief. Invulling van het BelRAI Palliative Care instrument is sterk aan te raden. Een gesprek rond vroegtijdige zorgplanning is sterk aan te raden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPict1
   * ^property[2].code = #low
@@ -1901,7 +1901,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚PICT-1 oder BelRAI Palliative Screener (außer Surprise Question)‘: Die Person ist palliativ. Die Anwendung des BelRAI Palliative Care Instruments wird nachdrücklich empfohlen. Ein Gespräch über frühzeitige Versorgungsplanung wird ebenfalls nachdrücklich empfohlen."
 * #scr_BIS_PICT1_NA "Resultaat submodule ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’: Of de persoon palliatief is en invulling van het BelRAI Palliative Care instrument aan te raden is, kan niet ingeschat worden omdat (een deel van) de items uit deze submodule niet werden ingevuld."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPict1
   * ^designation[0].language = #fr
@@ -1910,7 +1910,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚PICT-1 oder BelRAI Palliative Screener (außer Surprise Question)‘: Ob die Person palliativ ist und das Ausfüllen des BelRAI Palliative Care Instruments empfehlenswert ist, kann nicht eingeschätzt werden, da (ein Teil der) Items dieses Submoduls nicht ausgefüllt wurden."
 * #scr_BIS_PICT1_NO "Resultaat submodule ‘PICT-1 of BelRAI Palliative Screener (m.u.v. surprise question)’: Deze submodule diende niet ingevuld te worden aangezien uit de voorgaande submodule ‘Aanwijzingen van palliatieve zorgnoden’ bleek dat dergelijke aanwijzingen niet aanwezig zijn."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #bisPict1
   * ^designation[0].language = #fr
@@ -1919,7 +1919,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ergebnis des Submoduls ‚PICT-1 oder BelRAI Palliative Screener (außer Surprise Question)‘: Dieses Submodul musste nicht ausgefüllt werden, da aus dem vorhergehenden Submodul ‚Hinweise zu palliativem Versorgungsbedarf‘ hervorging, dass derartige Hinweise nicht vorhanden sind."
 * #cABUSE_0 "Niet geactiveerd: geen directe indicatoren van mishandeling en stressveroorzakende factoren aanwezig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cABUSE
   * ^property[2].code = #low
@@ -1932,7 +1932,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine direkten Indikatoren von Misshandlungen und Stressfaktoren."
 * #cABUSE_1 "Geactiveerd wegens matig risico: alleen directe indicatoren van mishandeling."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cABUSE
   * ^property[2].code = #low
@@ -1945,7 +1945,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: wegen mittlerem Risiko von direkten Indikatoren für Misshandlungen."
 * #cABUSE_2 "Geactiveerd wegens hoogste risico: directe indicatoren van mishandeling en stressveroorzakende factoren aanwezig (in laatste dertig dagen)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cABUSE
   * ^property[2].code = #low
@@ -1958,7 +1958,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: wegen sehr hohem Risiko von direkten Indikatoren für Misshandlungen und Stressfaktoren (innerhalb der letzten 30 Tage)."
 * #cACTIV_0 "Niet geactiveerd: sociaal actief en betrokken of niet in staat om aan dagelijkse besluitvorming te doen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cACTIV
   * ^property[2].code = #low
@@ -1971,7 +1971,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: sozialaktiv und in alltägliche Entscheidungen eingebunden bzw. nicht in der Lage diese zu treffen."
 * #cACTIV_1 "Geactiveerd wegens meestal niet betrokken bij sociale of andere activiteiten niettegenstaande enige cognitieve reserve om aan dagelijkse besluitvorming te doen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cACTIV
   * ^property[2].code = #low
@@ -1984,7 +1984,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: nicht sozialaktiv und aufgrund von kognitiven Einschränkungen nicht in alltägliche Entscheidungen eingebunden."
 * #cADD_0 "Niet geactiveerd: geen aanleiding tot stoppen met roken of reduceren van alcoholgebruik."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cADD
   * ^property[2].code = #low
@@ -1997,7 +1997,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: kein Grund das Rauchen zu beenden oder den Alkoholkonsum zu reduzieren."
 * #cADD_1 "Geactiveerd wegens dagelijks roken en/of alcoholbehoefte."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cADD
   * ^property[2].code = #low
@@ -2010,7 +2010,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: raucht und trinkt regelmäßig Alkohol."
 * #cADL_0 "Niet geactiveerd: het herstellen of het behouden van de functionele status om een ADL-terugval te voorkomen is geen prioriteit."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cADL
   * ^property[2].code = #low
@@ -2023,7 +2023,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Es ist nicht prioritär; die Funktionen wiederherzustellen oder zu erhalten um einen Rückfall vorzubeugen (insbesondere in Bezug auf die ADLs)."
 * #cADL_1 "Geactiveerd om achteruitgang te voorkomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cADL
   * ^property[2].code = #low
@@ -2036,7 +2036,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um einen Rückfall vorzubeugen."
 * #cADL_2 "Geactiveerd op de mogelijkheid tot verbetering."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cADL
   * ^property[2].code = #low
@@ -2049,7 +2049,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Möglichkeit der Verbesserung."
 * #cBEHAV_0 "Niet geactiveerd: geen gedragsproblemen (op gebied van ronddwalen, verbaal en fysiek geweld, sociaal storend gedrag, ongepast seksueel gedrag en weigeren van zorg) tijdens de laatste drie dagen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBEHAV
   * ^property[2].code = #low
@@ -2062,7 +2062,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Verhaltensauffälligkeiten innerhalb der letzten drei Tage (verbale, physische Aggressionen, sozialunangepasstes Verhalten, sexuell unangepasstes Verhalten, Pflegeverweigerung)."
 * #cBEHAV_1 "Geactiveerd om te voorkomen dat gedragsproblemen (op gebied van ronddwalen, verbaal en fysiek geweld, sociaal storend gedrag, ongepast seksueel gedrag en weigeren van zorg) dagelijks gaan optreden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBEHAV
   * ^property[2].code = #low
@@ -2075,7 +2075,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: vermeiden von täglich auftretenden Verhaltensauffälligkeiten (verbale, physische Aggressionen, sozialunangepasstes Verhalten, sexuell unangepasstes Verhalten, Pflegeverweigerung)."
 * #cBEHAV_2 "Geactiveerd om dagelijkse gedragsproblemen (op gebied van ronddwalen, verbaal en fysiek geweld, sociaal storend gedrag, ongepast seksueel gedrag en weigeren van zorg te reduceren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBEHAV
   * ^property[2].code = #low
@@ -2088,7 +2088,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Reduzierung von alltäglich auftretenden Verhaltensauffälligkeiten (verbale, physische Aggressionen, sozialunangepasstes Verhalten, sexuell unangepasstes Verhalten, Pflegeverweigerung)."
 * #cBOWEL_0 "Niet geactiveerd: eventueel behandelde darmproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBOWEL
   * ^property[2].code = #low
@@ -2101,7 +2101,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: mögliche Behandlung eines Darmproblems."
 * #cBOWEL_1 "Geactiveerd om achteruitgang te voorkomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBOWEL
   * ^property[2].code = #low
@@ -2114,7 +2114,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um einen Rückfall vorzubeugen."
 * #cBOWEL_2 "Geactiveerd op potentiële vooruitgang."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBOWEL
   * ^property[2].code = #low
@@ -2127,7 +2127,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert zur Vorbeugung eines Rückfalls."
 * #cBRITSU_0 "Niet geactiveerd: afhankelijk op minstens één IADL-gebied gecombineerd met een ‘breekbaar’ informeel hulpverleningssysteem is niet van toepassing."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBRITSU
   * ^property[2].code = #low
@@ -2140,7 +2140,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Abhängigkeit in mindestens einem IADL-Bereich kombiniert mit einem ‘fragilen’ informellen Betreuungssystem ist nicht anwendbar."
 * #cBRITSU_1 "Geactiveerd wegens het afhankelijk zijn op minstens één IADL-gebied gecombineerd met een ‘breekbaar’ informeel hulpverleningssysteem."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cBRITSU
   * ^property[2].code = #low
@@ -2153,7 +2153,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Abhängigkeit in einem IADL-Bereich kombiniert mit einem Problem der informellen Betreuungssystem."
 * #cCARDIO_0 "Niet geactiveerd: er komen geen cardiorespiratoire symptomen voor."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCARDIO
   * ^property[2].code = #low
@@ -2166,7 +2166,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine kardio-pulmonalen Symptome."
 * #cCARDIO_1 "Geactiveerd wegens één of meerdere cardiorespiratoire symptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCARDIO
   * ^property[2].code = #low
@@ -2179,7 +2179,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund einem oder von mehreren kardio-pulmonalen Symptomen."
 * #cCOGNIT_0 "Niet geactiveerd."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCOGNIT
   * ^property[2].code = #low
@@ -2192,7 +2192,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert."
 * #cCOGNIT_1 "Geactiveerd om het risico op cognitieve achteruitgang te controleren/op te volgen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCOGNIT
   * ^property[2].code = #low
@@ -2205,7 +2205,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um das Risiko eines kognitiven Rückfalls zu begleiten oder zu kontrollieren."
 * #cCOGNIT_2 "Geactiveerd om achteruitgang te voorkomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCOGNIT
   * ^property[2].code = #low
@@ -2218,7 +2218,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um das Risiko eines Rückfalls vorzubeugen."
 * #cCOMMUN_0 "Niet geactiveerd: functioneel herstel ter preventie van achteruitgang is klinisch gezien geen geschikt zorgdoel."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCOMMUN
   * ^property[2].code = #low
@@ -2231,7 +2231,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Die Wiederherstellung oder der Erhalt der Funktionen zur Vorbeugung eines Rückfalls ist kein angepasstes Pflegeziel."
 * #cCOMMUN_1 "Geactiveerd op potentiële vooruitgang."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCOMMUN
   * ^property[2].code = #low
@@ -2244,7 +2244,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Möglichkeit der Verbesserung."
 * #cCOMMUN_2 "Geactiveerd om achteruitgang te voorkomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cCOMMUN
   * ^property[2].code = #low
@@ -2257,7 +2257,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um einen Rückfall vorzubeugen."
 * #cDEHYD_0 "Niet geactiveerd: geen verstoorde vochtbalans en/of dehydratatie."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDEHYD
   * ^property[2].code = #low
@@ -2270,7 +2270,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: kein beeinträchtigter Flüssigkeitshaushalt und oder Dehydratation."
 * #cDEHYD_1 "Geactiveerd wegens laag niveau: geen complicaties van dehydratatie."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDEHYD
   * ^property[2].code = #low
@@ -2283,7 +2283,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von leichtem Risiko: keine Probleme mit Dehydratation."
 * #cDEHYD_2 "Geactiveerd wegens hoog niveau: met oorzaken of complicaties van dehydratatie."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDEHYD
   * ^property[2].code = #low
@@ -2296,7 +2296,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von hohem Risiko: Komplikationen mit Dehydratation."
 * #cDELIR_0 "Niet geactiveerd: geen actieve deliriumsymptomen aanwezig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDELIR
   * ^property[2].code = #low
@@ -2309,7 +2309,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine aktiven Deliriumsymptome."
 * #cDELIR_1 "Geactiveerd wegens actieve deliriumsymptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDELIR
   * ^property[2].code = #low
@@ -2322,7 +2322,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von Deliriumsymptomen."
 * #cDENTISTREFER_0 "Niet geactiveerd, doorverwijzing naar een tandarts is momenteel geen prioriteit."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDENTISTREFER
   * ^property[2].code = #low
@@ -2335,7 +2335,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert,der Besuch eines Zahnarztes hat deerzeit keine Priorität"
 * #cDENTISTREFER_1 "Geactiveerd, doorverwijzing naar een tandarts is aangewezen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDENTISTREFER
   * ^property[2].code = #low
@@ -2348,7 +2348,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert, Zahnarztbesuch wird empfohlen"
 * #cDRUG_0 "Niet geactiveerd: medicatiereview is op dit moment geen prioriteit."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDRUG
   * ^property[2].code = #low
@@ -2361,7 +2361,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: die Überprüfung der Medikation hat im Moment keine Priorität."
 * #cDRUG_1 "Geactiveerd wegens hoge prioriteit: meer dan negen verschillende geneesmiddelen gecombineerd met een onstabiele gezondheid."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cDRUG
   * ^property[2].code = #low
@@ -2374,7 +2374,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von hohem Risiko: Kombination von mehr als neun verschiedenen Medikamenten mit einem instabilen Gesundheitszustand."
 * #cENVIR_0 "Niet geactiveerd: geen combinatie van een zwakke fysieke of mentale toestand met een problematische woonomgeving."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cENVIR
   * ^property[2].code = #low
@@ -2387,7 +2387,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Kombination einer physischen oder mentalen Situation mit einer problematischen Wohnumgebung."
 * #cENVIR_1 "Geactiveerd wegens een zwakke fysieke of mentale toestand gecombineerd met een problematische woonomgeving."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cENVIR
   * ^property[2].code = #low
@@ -2400,7 +2400,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Kombination einer physischen oder mentalen Situation mit einer problematischen Wohnumgebung."
 * #cFALLS_0 "Niet geactiveerd: geen valincidenten in de laatste 90 dagen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cFALLS
   * ^property[2].code = #low
@@ -2413,7 +2413,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: kein Sturz in den letzten 90 Tagen."
 * #cFALLS_1 "Geactiveerd wegens een gemiddeld risico op valincidenten, gebaseerd op één gerapporteerd valincident in de laatste 90 dagen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cFALLS
   * ^property[2].code = #low
@@ -2426,7 +2426,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: mittleres Sturzrisiko, aufgrund eines Sturzes innerhalb der letzten 90 Tage."
 * #cFALLS_2 "Geactiveerd wegens een hoog risico op valincidenten, gebaseerd op veel gerapporteerde valincidenten in de laatste 30 dagen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cFALLS
   * ^property[2].code = #low
@@ -2439,7 +2439,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: hohes Sturzrisiko, aufgrund mehrerer Stürze innerhalb der letzten 30 Tage."
 * #cFEEDTB_0 "Niet geactiveerd."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cFEEDTB
   * ^property[2].code = #low
@@ -2452,7 +2452,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert."
 * #cFEEDTB_1 "Geactiveerd wegens laag risico: de persoon heeft geen cognitieve capaciteiten meer."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cFEEDTB
   * ^property[2].code = #low
@@ -2465,7 +2465,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von leichtem Risiko: die Person hat keine kognitiven Fähigkeiten mehr."
 * #cFEEDTB_2 "Geactiveerd wegens hoog risico: de persoon heeft nog enkele cognitieve capaciteiten."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cFEEDTB
   * ^property[2].code = #low
@@ -2478,7 +2478,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von hohem Risiko: die Person hat noch einige kognitive Fähigkeiten."
 * #cHSBEHAV_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSBEHAV
   * ^property[2].code = #low
@@ -2491,7 +2491,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSBEHAV_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSBEHAV
   * ^property[2].code = #low
@@ -2504,7 +2504,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #cHSCOGNIT_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSCOGNIT
   * ^property[2].code = #low
@@ -2517,7 +2517,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSCOGNIT_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSCOGNIT
   * ^property[2].code = #low
@@ -2530,7 +2530,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #cHSCOMMUN_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSCOMMUN
   * ^property[2].code = #low
@@ -2543,7 +2543,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSCOMMUN_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSCOMMUN
   * ^property[2].code = #low
@@ -2556,7 +2556,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #cHSDEPRESS_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSDEPRESS
   * ^property[2].code = #low
@@ -2569,7 +2569,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSDEPRESS_1 "Geactiveerd wegens een matig verbeteringspotentieel."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSDEPRESS
   * ^property[2].code = #low
@@ -2582,7 +2582,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines mittleren Verbesserungspotenzial."
 * #cHSDEPRESS_2 "Geactiveerd wegens een hoog verbeteringspotentieel."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSDEPRESS
   * ^property[2].code = #low
@@ -2595,7 +2595,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Verbesserungspotenzial."
 * #cHSFALLS_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSFALLS
   * ^property[2].code = #low
@@ -2608,7 +2608,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSFALLS_1 "Geactiveerd wegens een matig risico op valincidenten."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSFALLS
   * ^property[2].code = #low
@@ -2621,7 +2621,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von einem moderaten Sturzrisiko."
 * #cHSFALLS_2 "Geactiveerd wegens een hoog risico op valincidenten."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSFALLS
   * ^property[2].code = #low
@@ -2634,7 +2634,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von einem hohen Sturzrisiko."
 * #cHSINSTITUTION_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSINSTITUTION
   * ^property[2].code = #low
@@ -2647,7 +2647,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSINSTITUTION_1 "Matig risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSINSTITUTION
   * ^property[2].code = #low
@@ -2660,7 +2660,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderates Risiko"
 * #cHSINSTITUTION_2 "Hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSINSTITUTION
   * ^property[2].code = #low
@@ -2673,7 +2673,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohes Risiko"
 * #cHSINSTITUTION_8 "In voorziening vóór de opname"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSINSTITUTION
   * ^property[2].code = #low
@@ -2686,7 +2686,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "In der Einrichtung vor der Aufnahme"
 * #cHSPAIN_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSPAIN
   * ^property[2].code = #low
@@ -2699,7 +2699,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSPAIN_1 "Geactiveerd wegens een matig verbeteringspotentieel."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSPAIN
   * ^property[2].code = #low
@@ -2712,7 +2712,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines mittleren Verbesserungspotenzials."
 * #cHSPAIN_2 "Geactiveerd wegens een hoog verbeteringspotentieel."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSPAIN
   * ^property[2].code = #low
@@ -2725,7 +2725,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Verbesserungspotenzials."
 * #cHSREADMISSION_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSREADMISSION
   * ^property[2].code = #low
@@ -2738,7 +2738,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSREADMISSION_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSREADMISSION
   * ^property[2].code = #low
@@ -2751,7 +2751,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #cHSUNDERNUTRITION_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSUNDERNUTRITION
   * ^property[2].code = #low
@@ -2764,7 +2764,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cHSUNDERNUTRITION_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cHSUNDERNUTRITION
   * ^property[2].code = #low
@@ -2777,7 +2777,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #cIADL_0 "Niet geactiveerd: geen mogelijkheid tot verbetering."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cIADL
   * ^property[2].code = #low
@@ -2790,7 +2790,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Möglichkeit der Verbesserung."
 * #cIADL_1 "Geactiveerd op de mogelijkheid tot verbetering."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cIADL
   * ^property[2].code = #low
@@ -2803,7 +2803,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Möglichkeit der Verbesserung."
 * #cMHCRIM_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHCRIM
   * ^property[2].code = #low
@@ -2816,7 +2816,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHCRIM_1 "Geactiveerd om het risico op al dan niet gewelddadig crimineel gedrag te beperken."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHCRIM
   * ^property[2].code = #low
@@ -2829,7 +2829,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um das Risiko von kriminellem und gewalttätigem Verhalten zu begrenzen."
 * #cMHCTRLINT_0 "Niet geactiveerd: afwezigheid van fixatie, afzonderingskamer of acute control medication."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHCTRLINT
   * ^property[2].code = #low
@@ -2842,7 +2842,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Fixierung, Isolationszimmer oder akute Kontrolle der Medikation."
 * #cMHCTRLINT_1 "Geactiveerd om vrijheidsbeperkende maatregelen te elimineren - personen die niet in een psychiatrische noodsituatie verkeren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHCTRLINT
   * ^property[2].code = #low
@@ -2855,7 +2855,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um die Freiheitsbeschränkenden Maßnahmen aufzuheben - Personen die sich nicht in einer akuten psychiatrischen Situation befinden."
 * #cMHCTRLINT_2 "Geactiveerd om de behoefte aan vrijheidsbeperkende maatregelen te elimineren - personen in een psychiatrische noodsituatie."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHCTRLINT
   * ^property[2].code = #low
@@ -2868,7 +2868,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um die Freiheitsbeschränkenden Maßnahmen aufzuheben - Personen die sich in einer akuten psychiatrischen Situation befinden."
 * #cMHEDEMP_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHEDEMP
   * ^property[2].code = #low
@@ -2881,7 +2881,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHEDEMP_1 "Geactiveerd op hulp om een job te vinden of aan een opleidingsprogramma deel te nemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHEDEMP
   * ^property[2].code = #low
@@ -2894,7 +2894,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Braucht Unterstützung um eine Arbeitsstelle zu finden oder einem Weiterbildungsprogramm zu folgen."
 * #cMHEDEMP_2 "Geactiveerd om het risico op werkloosheid of schoolmoeheid te verminderen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHEDEMP
   * ^property[2].code = #low
@@ -2907,7 +2907,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um das Risiko einer Arbeitslosigkeit oder Schuldermüdung zu verringern."
 * #cMHEXER_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHEXER
   * ^property[2].code = #low
@@ -2920,7 +2920,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHEXER_1 "Geactiveerd om de fysieke activiteit te verhogen, maar met nood aan extra aandacht wegens een medische aandoening."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHEXER
   * ^property[2].code = #low
@@ -2933,7 +2933,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um die physische Aktivität zu steigern, aufgrund einer Erkrankung jedoch eine zusätzliche Beobachtung benötigt."
 * #cMHEXER_2 "Geactiveerd om de fysieke activiteit te verhogen bij personen die tot fysieke activiteit in staat zijn."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHEXER
   * ^property[2].code = #low
@@ -2946,7 +2946,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um die physische Aktivität zu steigern bei Personen die dazu in der Lage sind;"
 * #cMHFINAN_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHFINAN
   * ^property[2].code = #low
@@ -2959,7 +2959,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHFINAN_1 "Geactiveerd wegens het onvermogen om de persoonlijke financiën te beheren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHFINAN
   * ^property[2].code = #low
@@ -2972,7 +2972,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen der Unfähigkeit die eigenen finanziellen Angelegenheiten zu regeln."
 * #cMHFINAN_2 "Geactiveerd wegens financiële moeilijkheden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHFINAN
   * ^property[2].code = #low
@@ -2985,7 +2985,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von finanziellen Schwierigkeiten."
 * #cMHHARMOTH_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHHARMOTH
   * ^property[2].code = #low
@@ -2998,7 +2998,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHHARMOTH_1 "Geactiveerd wegens een matig risico op schade aan anderen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHHARMOTH
   * ^property[2].code = #low
@@ -3011,7 +3011,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines moderaten Risikos der Fremdgefährdung."
 * #cMHHARMOTH_2 "Geactiveerd wegens een hoog risico op schade aan anderen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHHARMOTH
   * ^property[2].code = #low
@@ -3024,7 +3024,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Risikos der Fremdgefährdung."
 * #cMHINFSUPP_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHINFSUPP
   * ^property[2].code = #low
@@ -3037,7 +3037,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHINFSUPP_1 "Geactiveerd wegens de behoefte aan ondersteuning naar aanleiding van psychische symptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHINFSUPP
   * ^property[2].code = #low
@@ -3050,7 +3050,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund der Notwendigkeit nach Unterstützung aufgrund von psychischen Symptomen."
 * #cMHINFSUPP_2 "Geactiveerd wegens de behoefte aan functionele ondersteuning naar aanleiding van een fysieke beperking of een cognitief onvermogen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHINFSUPP
   * ^property[2].code = #low
@@ -3063,7 +3063,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund der Notwendigkeit nach einer funktionellen Unterstützung aufgrund einer physischen oder kognitiven Einschränkung."
 * #cMHIPCON_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHIPCON
   * ^property[2].code = #low
@@ -3076,7 +3076,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHIPCON_1 "Geactiveerd om conflicten binnen specifieke relaties te beperken."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHIPCON
   * ^property[2].code = #low
@@ -3089,7 +3089,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um Konflikte in spezifischen Beziehungen zu begrenzen."
 * #cMHIPCON_2 "Geactiveerd om wijdverspreide conflicten te beperken."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHIPCON
   * ^property[2].code = #low
@@ -3102,7 +3102,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um Konflikte generell zu begrenzen."
 * #cMHMEDMGT_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHMEDMGT
   * ^property[2].code = #low
@@ -3115,7 +3115,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHMEDMGT_1 "Geactiveerd wegens het vroegtijdig stoppen van geneesmiddelen ten gevolge van bijwerkingen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHMEDMGT
   * ^property[2].code = #low
@@ -3128,7 +3128,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines frühzeitigen Absetzens von Medikamenten aufgrund von Nebenwirkungen."
 * #cMHMEDMGT_2 "Geactiveerd wegens problemen met geneesmiddelenbeheer en therapietrouw in verband met cognitieve stoornissen en positieve symptomen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHMEDMGT
   * ^property[2].code = #low
@@ -3141,7 +3141,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von Problem verbunden mit der Medikation im Zusammenhang mit kognitiven Einschränkungen und positiven Symptomen."
 * #cMHPAIN_0 "Niet geactiveerd: geen pijn of minder dan dagelijks milde tot matige pijn."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHPAIN
   * ^property[2].code = #low
@@ -3154,7 +3154,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Schmerzen oder weniger als leichte und moderate tägliche Schmerzen."
 * #cMHPAIN_1 "Geactiveerd met middelhoge prioriteit: dagelijkse pijn die omschreven wordt als mild of matig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHPAIN
   * ^property[2].code = #low
@@ -3167,7 +3167,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert mit mittlerer Priorität: tägliche Schmerzen, die als leicht oder moderat beschrieben werden."
 * #cMHPAIN_2 "Geactiveerd met hoge prioriteit: pijn die omschreven wordt als ernstig, afschuwelijk of ondraaglijk (ongeacht of de pijn dagelijks of minder vaak voorkomt)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHPAIN
   * ^property[2].code = #low
@@ -3180,7 +3180,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert mit hoher Priorität: Schmerzen, die als ernst, schrecklich und unerträglich beschrieben werden (unabhängig davon ob der Schmerz täglich oder weniger häufig auftritt)."
 * #cMHREHOSP_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHREHOSP
   * ^property[2].code = #low
@@ -3193,7 +3193,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHREHOSP_1 "Geactiveerd wegens een matig risico op heropname."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHREHOSP
   * ^property[2].code = #low
@@ -3206,7 +3206,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines moderaten Rezidivrisikos."
 * #cMHREHOSP_2 "Geactiveerd wegens een hoog risico op heropname."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHREHOSP
   * ^property[2].code = #low
@@ -3219,7 +3219,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Rezidivrisikos."
 * #cMHSELFCR_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSELFCR
   * ^property[2].code = #low
@@ -3232,7 +3232,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHSELFCR_1 "Geactiveerd wegens een matig risico op onvermogen tot zelfzorg."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSELFCR
   * ^property[2].code = #low
@@ -3245,7 +3245,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines moderaten Risikos der Unfähigkeit zur Selbstversorgung."
 * #cMHSELFCR_2 "Geactiveerd wegens een hoog risico op onvermogen tot zelfzorg."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSELFCR
   * ^property[2].code = #low
@@ -3258,7 +3258,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Risikos der Unfähigkeit zur Selbstversorgung."
 * #cMHSELFHA_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSELFHA
   * ^property[2].code = #low
@@ -3271,7 +3271,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHSELFHA_1 "Geactiveerd wegens een matig risico op zelfverwonding."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSELFHA
   * ^property[2].code = #low
@@ -3284,7 +3284,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines moderaten Risikos der Selbstverletzung."
 * #cMHSELFHA_2 "Geactiveerd wegens een hoog risico op zelfverwonding."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSELFHA
   * ^property[2].code = #low
@@ -3297,7 +3297,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Risikos der Selbstverletzung."
 * #cMHSLEEP_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSLEEP
   * ^property[2].code = #low
@@ -3310,7 +3310,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHSLEEP_1 "Geactiveerd wegens slaapstoornissen en een matige cognitieve stoornis."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSLEEP
   * ^property[2].code = #low
@@ -3323,7 +3323,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von Schlafstörungen und moderaten kognitiven Störungen."
 * #cMHSLEEP_2 "Geactiveerd wegens slaapstoornissen en een ernstige cognitieve stoornis."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSLEEP
   * ^property[2].code = #low
@@ -3336,7 +3336,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von Schlafstörungen und ernsten kognitiven Störungen."
 * #cMHSMOKE_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSMOKE
   * ^property[2].code = #low
@@ -3349,7 +3349,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHSMOKE_1 "Geactiveerd om het stoppen of verminderen met roken aan te moedigen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSMOKE
   * ^property[2].code = #low
@@ -3362,7 +3362,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert zur Rauchentwöhnung oder Reduzierung des Rauchens."
 * #cMHSMOKE_2 "Geactiveerd voor het aanpakken van ontwenningsverschijnselen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSMOKE
   * ^property[2].code = #low
@@ -3375,7 +3375,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert zur Behandlung der Entzugssymptome."
 * #cMHSOCREL_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSOCREL
   * ^property[2].code = #low
@@ -3388,7 +3388,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHSOCREL_1 "Geactiveerd om nauwe vriendschappen en het familiale functioneren te verbeteren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSOCREL
   * ^property[2].code = #low
@@ -3401,7 +3401,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert zur Verbesserung von engen Beziehungen und der Familienfunktion."
 * #cMHSOCREL_2 "Geactiveerd om sociaal isolement en verstoorde familierelaties te reduceren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSOCREL
   * ^property[2].code = #low
@@ -3414,7 +3414,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert zur Verringerung sozialer Isolierung und Störungen der familiären Beziehungen."
 * #cMHSSDIS_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSSDIS
   * ^property[2].code = #low
@@ -3427,7 +3427,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHSSDIS_1 "Geactiveerd wegens de behoefte aan ondersteuning bij ontslag."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSSDIS
   * ^property[2].code = #low
@@ -3440,7 +3440,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund des Bedarfs einer Begleitung nach der Entlassung."
 * #cMHSUBUSE_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSUBUSE
   * ^property[2].code = #low
@@ -3453,7 +3453,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHSUBUSE_1 "Geactiveerd wegens een voorgeschiedenis van problematisch middelengebruik."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSUBUSE
   * ^property[2].code = #low
@@ -3466,7 +3466,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von vergangenem Missbrauch von Substanzen."
 * #cMHSUBUSE_2 "Geactiveerd wegens het huidige problematisch middelengebruik."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHSUBUSE
   * ^property[2].code = #low
@@ -3479,7 +3479,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von aktuellem Missbrauch von Substanzen."
 * #cMHTRAUMA_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHTRAUMA
   * ^property[2].code = #low
@@ -3492,7 +3492,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHTRAUMA_1 "Geactiveerd om de impact van eerdere traumatische levensgebeurtenissen te beperken."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHTRAUMA
   * ^property[2].code = #low
@@ -3505,7 +3505,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um Einflüsse von früheren traumatischen Erlebnissen einzuschränken."
 * #cMHTRAUMA_2 "Geactiveerd om een pertinente veiligheidsbekommernis aan te pakken."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHTRAUMA
   * ^property[2].code = #low
@@ -3518,7 +3518,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um ein hohes Sicherheitsrisiko zu behandeln."
 * #cMHWTMGT_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHWTMGT
   * ^property[2].code = #low
@@ -3531,7 +3531,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cMHWTMGT_1 "Geactiveerd wegens een problematisch eetgedrag."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHWTMGT
   * ^property[2].code = #low
@@ -3544,7 +3544,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von problematischem Essensverhalten."
 * #cMHWTMGT_2 "Geactiveerd wegens een afwijkende lichaamsbouw."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMHWTMGT
   * ^property[2].code = #low
@@ -3557,7 +3557,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund einer anderen Morphologie."
 * #cMOOD_0 "Niet geactiveerd: DRS-score = nul."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMOOD
   * ^property[2].code = #low
@@ -3570,7 +3570,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: DRS-score = 0."
 * #cMOOD_1 "Geactiveerd wegens laag risico: DRS-score = één of twee."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMOOD
   * ^property[2].code = #low
@@ -3583,7 +3583,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen leichtem Risiko: DRS-score = 1 oder 2."
 * #cMOOD_2 "Geactiveerd wegens hoog risico: DRS-score = drie of hoger."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cMOOD
   * ^property[2].code = #low
@@ -3596,7 +3596,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen hohem Risiko: DRS-score = 3 oder mehr."
 * #cNUTR_0 "Niet geactiveerd: BMI-score = 22 of meer, geen gevaar voor ondervoeding."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cNUTR
   * ^property[2].code = #low
@@ -3609,7 +3609,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: BMI-Score = 22 oder mehr, keine Gefahr von Mangelernährung."
 * #cNUTR_1 "Geactiveerd wegens matig risico (BMI-score = 19 tot 21) zonder gevaar voor plots overlijden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cNUTR
   * ^property[2].code = #low
@@ -3622,7 +3622,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines mittleren Risikos(BMI - Score = 19 bis 21) ohne Gefahr eines plötzlichen Todes."
 * #cNUTR_2 "Geactiveerd wegens hoog risico (BMI-score = lager dan 19) zonder gevaar voor plots overlijden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cNUTR
   * ^property[2].code = #low
@@ -3635,7 +3635,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Risikos (BMI-Score = kleiner als 19) ohne Gefahr eines plötzlichen Todes."
 * #cORALHYG_0 "Niet geactiveerd, geen plaque en tandsteen zichtbaar."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cORALHYG
   * ^property[2].code = #low
@@ -3648,7 +3648,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert, keine sichtbaren Plaque-oder Kalkablagerungen"
 * #cORALHYG_1 "Geactiveerd om dagelijkse mondhygiëne te verbeteren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cORALHYG
   * ^property[2].code = #low
@@ -3661,7 +3661,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um die tägliche Mundhygiene zu verbessern"
 * #cPACTIV_0 "Niet geactiveerd: geen mogelijkheid tot verbetering."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPACTIV
   * ^property[2].code = #low
@@ -3674,7 +3674,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Möglichkeit der Verbesserung."
 * #cPACTIV_1 "Geactiveerd op de mogelijkheid tot verbetering."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPACTIV
   * ^property[2].code = #low
@@ -3687,7 +3687,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Möglichkeit der Verbesserung."
 * #cPAIN_0 "Niet geactiveerd: geen lichte of hevige pijn."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPAIN
   * ^property[2].code = #low
@@ -3700,7 +3700,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine leichten oder starken Schmerzen."
 * #cPAIN_1 "Geactiveerd als matige prioriteit wegens dagelijks lichte pijn."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPAIN
   * ^property[2].code = #low
@@ -3713,7 +3713,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert mit mittlerer Priorität aufgrund von leichten täglichen Schmerzen."
 * #cPAIN_2 "Geactiveerd als hoge prioriteit wegens hevige, vreselijke of ondraaglijke pijn ongeacht de frequentie."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPAIN
   * ^property[2].code = #low
@@ -3726,7 +3726,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert mit hoher Priorität aufgrund von starken, heftigen oder nichtaushaltbaren Schmerzen unabhängig von der Frequenz."
 * #cPCDYS_0 "Niet geactiveerd: geen dyspneu of geen dyspneu in rust maar wel tijdens zware activiteiten."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCDYS
   * ^property[2].code = #low
@@ -3739,7 +3739,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Keine Dyspnoe oder keine Dyspnoe im Ruhezustand, wohl aber während anstrengenden Aktivitäten."
 * #cPCDYS_1 "Geactiveerd: dyspneu in rust of geen dyspneu in rust maar wel tijdens normale dagelijkse activiteiten."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCDYS
   * ^property[2].code = #low
@@ -3752,7 +3752,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Keine Dyspnoe oder Dyspnoe im Ruhezustand, wohl aber während normalen alltäglichen Aktivitäten."
 * #cPCFATIG_0 "Niet geactiveerd: geen vermoeidheid."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCFATIG
   * ^property[2].code = #low
@@ -3765,7 +3765,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Müdigkeit."
 * #cPCFATIG_1 "Geactiveerd wegens een matig risico op vermoeidheid."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCFATIG
   * ^property[2].code = #low
@@ -3778,7 +3778,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von einem mittleren Risiko von Ermüdung."
 * #cPCFATIG_2 "Geactiveerd wegens een ernstig risico op vermoeidheid."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCFATIG
   * ^property[2].code = #low
@@ -3791,7 +3791,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund von einem ernsten Risiko von Ermüdung."
 * #cPCMOOD_0 "Niet geactiveerd: er zijn geen symptomen van stemmingsstoornissen aanwezig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCMOOD
   * ^property[2].code = #low
@@ -3804,7 +3804,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Es treten keine Symptome einer affektiven Störung auf."
 * #cPCMOOD_1 "Geactiveerd: slechts 1 symptoom van stemmingsstoornissen aanwezig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCMOOD
   * ^property[2].code = #low
@@ -3817,7 +3817,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Es tritt ein einziges Symptome einer affektiven Störung auf."
 * #cPCMOOD_2 "Geactiveerd: meerdere symptomen van stemmingsstoornissen aanwezig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCMOOD
   * ^property[2].code = #low
@@ -3830,7 +3830,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: Es treten mehrere Symptome einer affektiven Störung auf."
 * #cPCNUTR_0 "Niet geactiveerd: geen gevaar voor ondervoeding."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCNUTR
   * ^property[2].code = #low
@@ -3843,7 +3843,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Gefahr von Mangelernährung."
 * #cPCNUTR_1 "Geactiveerd wegens een laag risico: BMI-score is lager dan 21 maar geen recent gewichtsverlies."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCNUTR
   * ^property[2].code = #low
@@ -3856,7 +3856,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen geringem Risiko: BMI kleiner als 21, aber ohne kürzlichen Gewichtsverlust."
 * #cPCNUTR_2 "Geactiveerd wegens een hoog risico: BMI-score is lager dan 21 en gaat gepaard met recent gewichtsverlies."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCNUTR
   * ^property[2].code = #low
@@ -3869,7 +3869,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen erhöhtem Risiko: BMI kleiner als 21 begleitet von kürzlichem Gewichtsverlust."
 * #cPCPAIN_0 "Niet geactiveerd: de persoon ervaart geen of matige pijn zonder doorbraakpijn."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCPAIN
   * ^property[2].code = #low
@@ -3882,7 +3882,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: die Person erlebt keine oder moderater Schmerzen ohne paroxysmale Schmerzen."
 * #cPCPAIN_1 "Geactiveerd: de persoon ervaart milde of matige pijn en doorbraakpijn (Pijnschaal code 2)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCPAIN
   * ^property[2].code = #low
@@ -3895,7 +3895,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: die Person erlebt leichte oder moderate Schmerzen und paroxysmale Schmerzen."
 * #cPCPAIN_2 "Geactiveerd: de persoon ervaart ernstige of intense pijn en de pijn is al of niet constant aanwezig (Pijnschaal code 3 en 4)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCPAIN
   * ^property[2].code = #low
@@ -3908,7 +3908,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: die Person erlebt starke oder intensive Schmerzen und die Schmerzen sind nicht konstant anwesend (Schmerzskala 3 oder 4)."
 * #cPCSLEEP_0 "Niet geactiveerd: geen slaapstoornissen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCSLEEP
   * ^property[2].code = #low
@@ -3921,7 +3921,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: keine Schlafstörungen."
 * #cPCSLEEP_1 "Geactiveerd wegens minder kans op verbetering."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCSLEEP
   * ^property[2].code = #low
@@ -3934,7 +3934,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund einer geringen Chance auf Besserung."
 * #cPCSLEEP_2 "Geactiveerd wegens een grote kans op verbetering."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPCSLEEP
   * ^property[2].code = #low
@@ -3947,7 +3947,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund einer großen Chance auf Besserung."
 * #cPULCER_0 "Niet geactiveerd: geen decubitus en/of risicofactoren aanwezig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPULCER
   * ^property[2].code = #low
@@ -3960,7 +3960,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: kein Dekubitus und/oder Risiko für einen Dekubitus."
 * #cPULCER_1 "Geactiveerd wegens de aanwezigheid van een decubitus stadium II of hoger waarbij genezing het zorgdoel is."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPULCER
   * ^property[2].code = #low
@@ -3973,7 +3973,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen eines Dekubitus Stadium II oder mehr und bei dem es das Ziel der Pflege ist diesen zu heilen."
 * #cPULCER_2 "Geactiveerd wegens de aanwezigheid van een decubitus stadium I met risico om een decubitus stadium II of hoger te ontwikkelen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPULCER
   * ^property[2].code = #low
@@ -3986,7 +3986,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen eines Dekubitus Stadium I und bei dem die Gefahr eines Dekubitus Stadium II oder mehr besteht."
 * #cPULCER_3 "Geactiveerd wegens de aanwezigheid van risicofactoren om decubitus te ontwikkelen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cPULCER
   * ^property[2].code = #low
@@ -3999,7 +3999,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert wegen einem Risiko eines Dekubitus."
 * #cRESTR_0 "Niet geactiveerd: de bewegingsvrijheid van de persoon wordt niet beperkt door fixatiemateriaal."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cRESTR
   * ^property[2].code = #low
@@ -4012,7 +4012,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Die Bewegungsfreiheit der Person ist nicht durch freiheitsbeschränkende Maßnahmen eingeschränkt."
 * #cRESTR_1 "Geactiveerd om fixatiemateriaal te verwijderen waarbij de persoon zelf (bijna) niet meer in staat is ‘middle loss’ of ‘early loss’ ADL-activiteiten uit te voeren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cRESTR
   * ^property[2].code = #low
@@ -4025,7 +4025,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um eine freiheitsbeschränkende Maßnahme aufzuheben, wobei die Person nicht mehr oder kaum in der Lage ist ADLs auszuführen."
 * #cRESTR_2 "Geactiveerd om fixatiemateriaal te verwijderen waarbij de persoon zelf nog enkele ‘middle loss’ of ‘early loss’ ADL-activiteiten kan uitvoeren."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cRESTR
   * ^property[2].code = #low
@@ -4038,7 +4038,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um eine freiheitsbeschränkende Maßnahme aufzuheben, wobei die Person kaum oder teilweise noch in der Lage ist ADLs auszuführen."
 * #cRISK_0 "Niet geactiveerd: geen functionele achteruitgang met een verhoogd risico op opname in een voorziening tijdens de komende maanden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cRISK
   * ^property[2].code = #low
@@ -4051,7 +4051,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: Kein funktioneller Rückfall mit dem Risiko einer stationären Aufnahme in den nächsten Monaten."
 * #cRISK_1 "Geactiveerd wegens functionele achteruitgang met een verhoogd risico op opname in een voorziening tijdens de komende maanden."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cRISK
   * ^property[2].code = #low
@@ -4064,7 +4064,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert: funktioneller Rückfall mit dem Risiko einer möglichen stationären Aufnahme in den nächsten Monaten."
 * #cSOCFUNC_0 "Niet geactiveerd: normale sociale relaties of de persoon heeft geen redelijk cognitief niveau en is niet in staat anderen te begrijpen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cSOCFUNC
   * ^property[2].code = #low
@@ -4077,7 +4077,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: normale soziale Beziehungen oder die Person hat kein rationales kognitives Niveau und ist nicht in der Lage andere zu verstehen."
 * #cSOCFUNC_1 "Geactiveerd voor follow-up van het zorgplan: de persoon heeft een redelijk cognitief niveau en voelt zich eenzaam of verontrust."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cSOCFUNC
   * ^property[2].code = #low
@@ -4090,7 +4090,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert für eine Pflegeplanung: die Person hat ein rationales kognitives Niveau und fühlt sich einsam oder beunruhigt."
 * #cURIN_0 "Niet geactiveerd : zwakke besluitvorming en/of beperkte cognitieve vaardigheden bij het begin van het onderzoek."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cURIN
   * ^property[2].code = #low
@@ -4103,7 +4103,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: schwache Entscheidungsfindung und oder Einschränkungen der kognitiven Fähigkeiten bei dem Beginn einer Recherche."
 * #cURIN_1 "Niet geactiveerd: continent bij het begin van het onderzoek."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cURIN
   * ^property[2].code = #low
@@ -4116,7 +4116,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: kontinent bei dem Beginn einer Recherche."
 * #cURIN_2 "Geactiveerd om achteruitgang te voorkomen: hogere mate van achteruitgang verwacht."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cURIN
   * ^property[2].code = #low
@@ -4129,7 +4129,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert um einen Rückfall vorzubeugen: starker Rückfall erwartet."
 * #cURIN_3 "Geactiveerd om de blaasfunctie te bevorderen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cURIN
   * ^property[2].code = #low
@@ -4142,7 +4142,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert zur Verbesserung der Blasenfunktionen."
 * #cpHSADL_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpHSADL
   * ^property[2].code = #low
@@ -4155,7 +4155,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cpHSADL_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpHSADL
   * ^property[2].code = #low
@@ -4168,7 +4168,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #cpHSDELIRIUM_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpHSDELIRIUM
   * ^property[2].code = #low
@@ -4181,7 +4181,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cpHSDELIRIUM_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpHSDELIRIUM
   * ^property[2].code = #low
@@ -4194,7 +4194,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #cpHSPULCER_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpHSPULCER
   * ^property[2].code = #low
@@ -4207,7 +4207,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #cpHSPULCER_1 "Geactiveerd wegens een matig risico op decubitus."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpHSPULCER
   * ^property[2].code = #low
@@ -4220,7 +4220,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines moderaten Risikos auf einen Dekubitus."
 * #cpHSPULCER_2 "Geactiveerd wegens een hoog risico op decubitus."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpHSPULCER
   * ^property[2].code = #low
@@ -4233,7 +4233,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund eines hohen Risikos auf einen Dekubitus."
 * #cpcPUIMP_0 "Niet geactiveerd: geen decubitus en/of risicofactoren aanwezig."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpcPUIMP
   * ^property[2].code = #low
@@ -4246,7 +4246,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert: kein Dekubitus und/oder Risiko für einen Dekubitus."
 * #cpcPUIMP_1 "Geactiveerd wegens een moeilijke verbetering van decubitus."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpcPUIMP
   * ^property[2].code = #low
@@ -4259,7 +4259,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund einer geringen Chance auf Besserung des Dekubitus."
 * #cpcPUIMP_2 "Geactiveerd wegens meer kans op verbetering van decubitus."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #cpcPUIMP
   * ^property[2].code = #low
@@ -4272,7 +4272,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert aufgrund einer guten Chance auf Besserung des Dekubitus."
 * #ctHSADL_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #ctHSADL
   * ^property[2].code = #low
@@ -4285,7 +4285,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #ctHSADL_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #ctHSADL
   * ^property[2].code = #low
@@ -4298,7 +4298,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #ctHSDELIRIUM_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #ctHSDELIRIUM
   * ^property[2].code = #low
@@ -4311,7 +4311,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #ctHSDELIRIUM_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #ctHSDELIRIUM
   * ^property[2].code = #low
@@ -4324,7 +4324,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #ctHSPULCER_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #ctHSPULCER
   * ^property[2].code = #low
@@ -4337,7 +4337,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #ctHSPULCER_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #ctHSPULCER
   * ^property[2].code = #low
@@ -4350,7 +4350,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #rHSADL_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSADL
   * ^property[2].code = #low
@@ -4363,7 +4363,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #rHSADL_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSADL
   * ^property[2].code = #low
@@ -4376,7 +4376,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #rHSDELIRIUM_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSDELIRIUM
   * ^property[2].code = #low
@@ -4389,7 +4389,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #rHSDELIRIUM_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSDELIRIUM
   * ^property[2].code = #low
@@ -4402,7 +4402,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #rHSFALLS_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSFALLS
   * ^property[2].code = #low
@@ -4415,7 +4415,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #rHSFALLS_1 "Matig risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSFALLS
   * ^property[2].code = #low
@@ -4428,7 +4428,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderates Risiko"
 * #rHSFALLS_2 "Hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSFALLS
   * ^property[2].code = #low
@@ -4441,7 +4441,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohes Risiko"
 * #rHSPULCER_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSPULCER
   * ^property[2].code = #low
@@ -4454,7 +4454,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #rHSPULCER_1 "Matig risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSPULCER
   * ^property[2].code = #low
@@ -4467,7 +4467,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderates Risiko"
 * #rHSPULCER_2 "Hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSPULCER
   * ^property[2].code = #low
@@ -4480,7 +4480,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohes Risiko"
 * #rHSREADMISSION_0 "Niet geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSREADMISSION
   * ^property[2].code = #low
@@ -4493,7 +4493,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Nicht aktiviert"
 * #rHSREADMISSION_1 "Geactiveerd"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #rHSREADMISSION
   * ^property[2].code = #low
@@ -4506,7 +4506,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Aktiviert"
 * #sABS_0 "Geen tekenen van agressie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sABS
   * ^property[2].code = #low
@@ -4519,7 +4519,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Keine Anzeichen von Aggressionen"
 * #sABS_range_1_4 "Lichte tot matige agressie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sABS
   * ^property[2].code = #low
@@ -4532,7 +4532,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Leichte oder moderate Aggressionen"
 * #sABS_range_5_12 "Ernstige agressie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sABS
   * ^property[2].code = #low
@@ -4545,7 +4545,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ernste Aggressionen"
 * #sADLH_0 "Zelfstandig bij de 4 ADL-functies."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sADLH
   * ^property[2].code = #low
@@ -4558,7 +4558,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Selbständig für die 4 ADL-Funktionen."
 * #sADLH_1 "Tenminste toezicht bij één ADL-functie (en minder dan beperkte hulp bij alle 4 ADL-functies)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sADLH
   * ^property[2].code = #low
@@ -4571,7 +4571,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Begleitung bei mindestens einer ADL-Funktion (und mindestens eine leichte Unterstützung bei den 4 ADL-Funktionen)."
 * #sADLH_2 "Beperkte hulp vereist bij 1 of meer van de 4 ADL-functies (en minder dan uitgebreide hulp bij alle 4 ADL-functies)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sADLH
   * ^property[2].code = #low
@@ -4584,7 +4584,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Leichte Unterstützung bei mindestens einer ADL-Funktion (und mindestens eine erweiterte Unterstützung bei den 4 ADL-Funktionen)."
 * #sADLH_3 "Tenminste uitgebreide hulp vereist bij de persoonlijke hygiëne en/of het toiletgebruik (en minder dan uitgebreide hulp vereist bij het eten en het zich verplaatsen)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sADLH
   * ^property[2].code = #low
@@ -4597,7 +4597,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Unterstützung mindestens bei der Körpertoilette und/oder dem Toilettengang (und mindestens eine erweiterte Unterstützung zur Nahrungsaufnahme und Fortbewegung)."
 * #sADLH_4 "Uitgebreide hulp vereist bij het eten en/of het zich verplaatsen (geen totale afhankelijkheid bij het eten en het zich verplaatsen)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sADLH
   * ^property[2].code = #low
@@ -4610,7 +4610,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Unterstützung mindestens bei der Nahrungsaufnahme und/oder der Fortbewegung (keine vollständige Unterstützung zur Nahrungsaufnahme und/oder Fortbewegung)."
 * #sADLH_5 "Totale afhankelijkheid bij het eten en/of het zich verplaatsen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sADLH
   * ^property[2].code = #low
@@ -4623,7 +4623,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Vollständige Abhängigkeit bei der Nahrungsaufnahme und/oder der Fortbewegung."
 * #sADLH_6 "Totale afhankelijkheid bij de 4 ADL-functies."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sADLH
   * ^property[2].code = #low
@@ -4636,7 +4636,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Vollständige Abhängigkeit für die 4 ADL-Funktionen."
 * #sBMI_interval_0_18.5 "0-18.5"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sBMI
   * ^property[2].code = #low
@@ -4645,7 +4645,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 18.5
 * #sBMI_interval_18.5_25 "18.5-25"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sBMI
   * ^property[2].code = #low
@@ -4654,7 +4654,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 25
 * #sBMI_interval_25_27 "25-27"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sBMI
   * ^property[2].code = #low
@@ -4663,7 +4663,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 27
 * #sBMI_interval_27_30 "27-30"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sBMI
   * ^property[2].code = #low
@@ -4672,7 +4672,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 30
 * #sBMI_interval_30_40 "30-40"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sBMI
   * ^property[2].code = #low
@@ -4681,7 +4681,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 40
 * #sBMI_interval_40_99 "40-99"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sBMI
   * ^property[2].code = #low
@@ -4690,7 +4690,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 99
 * #sCAGE_interval_0_2 "0-2"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCAGE
   * ^property[2].code = #low
@@ -4699,7 +4699,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 2
 * #sCAGE_interval_2_5 "2-5"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCAGE
   * ^property[2].code = #low
@@ -4708,7 +4708,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^property[3].valueDecimal = 5
 * #sCHESS_0 "Stabiele gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCHESS
   * ^property[2].code = #low
@@ -4721,7 +4721,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Stabile Gesundheit"
 * #sCHESS_1 "Minimale instabiliteit van de gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCHESS
   * ^property[2].code = #low
@@ -4734,7 +4734,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Minimale Instabilität der Gesundheit"
 * #sCHESS_2 "Lage instabiliteit van de gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCHESS
   * ^property[2].code = #low
@@ -4747,7 +4747,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Geringe Instabilität der Gesundheit"
 * #sCHESS_3 "Matige instabiliteit van de gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCHESS
   * ^property[2].code = #low
@@ -4760,7 +4760,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderate Instabilität der Gesundheit"
 * #sCHESS_4 "Hoge instabiliteit van de gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCHESS
   * ^property[2].code = #low
@@ -4773,7 +4773,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohe Instabilität der Gesundheit"
 * #sCHESS_5 "Zeer hoge instabiliteit van de gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCHESS
   * ^property[2].code = #low
@@ -4786,7 +4786,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr hohe Instabilität der Gesundheit"
 * #sCOMM_0 "Intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4799,7 +4799,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Intakt"
 * #sCOMM_1 "Zo goed als intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4812,7 +4812,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Fast intakt"
 * #sCOMM_2 "Licht verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4825,7 +4825,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Leichter Rückgang"
 * #sCOMM_3 "Licht tot matig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4838,7 +4838,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Leichter bis moderater Rückgang"
 * #sCOMM_4 "Matig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4851,7 +4851,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderater Rückgang"
 * #sCOMM_5 "Matig tot ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4864,7 +4864,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderater bis ernster Rückgang"
 * #sCOMM_6 "Ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4877,7 +4877,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ernster Rückgang"
 * #sCOMM_7 "Ernstig tot zeer ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4890,7 +4890,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ernst bis sehr ernster Rückgang"
 * #sCOMM_8 "Zeer ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCOMM
   * ^property[2].code = #low
@@ -4903,7 +4903,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr ernster Rückgang"
 * #sCPS_0 "Intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS
   * ^property[2].code = #low
@@ -4916,7 +4916,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Intakt"
 * #sCPS_1 "Zo goed als intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS
   * ^property[2].code = #low
@@ -4929,7 +4929,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Fast intakt"
 * #sCPS_2 "Licht verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS
   * ^property[2].code = #low
@@ -4942,7 +4942,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Leichter Rückgang"
 * #sCPS_3 "Matig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS
   * ^property[2].code = #low
@@ -4955,7 +4955,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderater Rückgang"
 * #sCPS_4 "Matig ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS
   * ^property[2].code = #low
@@ -4968,7 +4968,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderater bis ernster Rückgang"
 * #sCPS_5 "Ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS
   * ^property[2].code = #low
@@ -4981,7 +4981,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ernster Rückgang"
 * #sCPS_6 "Zeer ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS
   * ^property[2].code = #low
@@ -4994,7 +4994,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr ernster Rückgang"
 * #sCPS2_0 "Intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5007,7 +5007,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Intakt"
 * #sCPS2_1 "Intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5020,7 +5020,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Intakt"
 * #sCPS2_2 "Zo goed als intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5033,7 +5033,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Fast intakt"
 * #sCPS2_3 "Zo goed als intact"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5046,7 +5046,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Fast intakt"
 * #sCPS2_4 "Matig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5059,7 +5059,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderater Rückgang"
 * #sCPS2_5 "Matig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5072,7 +5072,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderater Rückgang"
 * #sCPS2_6 "Ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5085,7 +5085,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ernster Rückgang"
 * #sCPS2_7 "Ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5098,7 +5098,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ernster Rückgang"
 * #sCPS2_8 "Zeer ernstig verstoord"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sCPS2
   * ^property[2].code = #low
@@ -5111,7 +5111,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr ernster Rückgang"
 * #sDRS_range_0_14 "Hoe hoger de score (op een schaal van 0-14) hoe waarschijnlijker de aanwezigheid van een depressiestoornis."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sDRS
   * ^property[2].code = #low
@@ -5124,7 +5124,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Je höher der Score ist (auf der Skala 0-14), desto höher ist die Wahrscheinlichkeit einer Depression oder einer depressiven Verstimmung."
 * #sDbSI_0 "Beide zintuigen zijn intact."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sDbSI
   * ^property[2].code = #low
@@ -5137,7 +5137,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Beide Sinne sind intakt."
 * #sDbSI_1 "Eén zintuig is intact en het andere zintuig is licht tot matig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sDbSI
   * ^property[2].code = #low
@@ -5150,7 +5150,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ein Sinn ist intakt ein anderer Sinn ist leicht oder moderat beeinträchtigt."
 * #sDbSI_2 "Eén zintuig is intact en het andere zintuig is ernstig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sDbSI
   * ^property[2].code = #low
@@ -5163,7 +5163,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ein Sinn ist intakt ein anderer Sinn ist ernsthaft beeinträchtigt."
 * #sDbSI_3 "Beide zintuigen zijn licht tot matig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sDbSI
   * ^property[2].code = #low
@@ -5176,7 +5176,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Beide Sinne sind leicht oder moderat beeinträchtigt."
 * #sDbSI_4 "Eén zintuig is licht tot matig verstoord en het andere zintuig is ernstig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sDbSI
   * ^property[2].code = #low
@@ -5189,7 +5189,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ein Sinn ist leicht oder moderat beeinträchtigt und ein anderer Sinn ist ernsthaft beeinträchtigt."
 * #sDbSI_5 "Beide zintuigen zijn ernstig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sDbSI
   * ^property[2].code = #low
@@ -5202,7 +5202,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Beide Sinne sind ernsthaft beeinträchtigt."
 * #sFRAILTY_0 "Persoon is niet kwetsbaar"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sFRAILTY
   * ^property[2].code = #low
@@ -5215,7 +5215,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Die Person ist nicht schutzbedürftig"
 * #sFRAILTY_range_0_1_0_9 "Hoe hoger de score (op een schaal van 0-1) hoe meer tekenen van kwetsbaarheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sFRAILTY
   * ^property[2].code = #low
@@ -5228,7 +5228,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Je höher die Punktzahl (auf einer Skala von 0 bis 1), desto mehr Zeichen der Anfälligkeit sind vorhanden"
 * #sFRAILTY_1 "Persoon is kwetsbaar"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sFRAILTY
   * ^property[2].code = #low
@@ -5241,7 +5241,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Die Person ist schutzbedürftig"
 * #sHSADLH_0 "Zelfstandig"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSADLH
   * ^property[2].code = #low
@@ -5254,7 +5254,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Selbstständig"
 * #sHSADLH_1 "Toezicht vereist"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSADLH
   * ^property[2].code = #low
@@ -5267,7 +5267,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Begleitung"
 * #sHSADLH_2 "Beperkte hulp vereist"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSADLH
   * ^property[2].code = #low
@@ -5280,7 +5280,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Begrenzte Unterstützung"
 * #sHSADLH_3 "Uitgebreide hulp vereist - 1"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSADLH
   * ^property[2].code = #low
@@ -5293,7 +5293,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Verstärkte Unterstützung -1"
 * #sHSADLH_4 "Uitgebreide hulp vereist - 2"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSADLH
   * ^property[2].code = #low
@@ -5306,7 +5306,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Maximale Unterstützung"
 * #sHSADLH_5 "Afhankelijk"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSADLH
   * ^property[2].code = #low
@@ -5319,7 +5319,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Abhängigkeit"
 * #sHSADLH_6 "Volledig afhankelijk"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSADLH
   * ^property[2].code = #low
@@ -5332,7 +5332,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Vollständige Abhängigkeit"
 * #sHSPAIN_0 "Geen pijn"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPAIN
   * ^property[2].code = #low
@@ -5345,7 +5345,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Keine Schmerzen"
 * #sHSPAIN_1 "Pijn aanwezig maar niet in de laatste 3 dagen vertoond."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPAIN
   * ^property[2].code = #low
@@ -5358,7 +5358,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Schmerzen vorhanden aber nicht innerhalb der letzten 3 Tage."
 * #sHSPAIN_2 "Matige pijn in de laatste 3 dagen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPAIN
   * ^property[2].code = #low
@@ -5371,7 +5371,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderate Schmerzen innerhalb der letzten 3 Tage."
 * #sHSPAIN_3 "Ernstige pijn in de laatste 3 dagen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPAIN
   * ^property[2].code = #low
@@ -5384,7 +5384,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ernsthafte Schmerzen innerhalb der letzten 3 Tage."
 * #sHSPAIN_4 "Vreselijke of ondraaglijke pijn in de laatste 3 dagen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPAIN
   * ^property[2].code = #low
@@ -5397,7 +5397,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Starke nicht aushaltbare Schmerzen innerhalb der letzten 3 Tage."
 * #sHSPURS_0 "Zeer laag risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5410,7 +5410,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr geringes Risiko"
 * #sHSPURS_1 "Laag risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5423,7 +5423,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Geringes Risiko"
 * #sHSPURS_2 "Laag risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5436,7 +5436,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Geringes Risiko"
 * #sHSPURS_3 "Matig risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5449,7 +5449,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderates Risiko"
 * #sHSPURS_4 "Hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5462,7 +5462,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohes Risiko"
 * #sHSPURS_5 "Hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5475,7 +5475,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohes Risiko"
 * #sHSPURS_6 "Zeer hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5488,7 +5488,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr hohes Risiko"
 * #sHSPURS_7 "Zeer hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5501,7 +5501,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr hohes Risiko"
 * #sHSPURS_8 "Zeer hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sHSPURS
   * ^property[2].code = #low
@@ -5514,7 +5514,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr hohes Risiko"
 * #sIADLCH_0 "Geen problemen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sIADLCH
   * ^property[2].code = #low
@@ -5527,7 +5527,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Keine Probleme"
 * #sIADLCH_1 "Een enkel probleem"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sIADLCH
   * ^property[2].code = #low
@@ -5540,7 +5540,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Ein einziges Problem"
 * #sIADLCH_2 "Twee of drie problemen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sIADLCH
   * ^property[2].code = #low
@@ -5553,7 +5553,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "2 oder 3 Probleme"
 * #sIADLCH_3 "Vier of meer problemen"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sIADLCH
   * ^property[2].code = #low
@@ -5566,7 +5566,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "4 oder mehr Probleme"
 * #sIADLCH_4 "Soms afhankelijk"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sIADLCH
   * ^property[2].code = #low
@@ -5579,7 +5579,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Manchmal abhängig"
 * #sIADLCH_5 "Meestal afhankelijk"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sIADLCH
   * ^property[2].code = #low
@@ -5592,7 +5592,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Meistens abhängig"
 * #sIADLCH_6 "Altijd afhankelijk"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sIADLCH
   * ^property[2].code = #low
@@ -5605,7 +5605,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Immer abhängig"
 * #sPAIN_0 "Geen pijn"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPAIN
   * ^property[2].code = #low
@@ -5618,7 +5618,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Keine Schmerzen"
 * #sPAIN_1 "Minder dan dagelijks pijn"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPAIN
   * ^property[2].code = #low
@@ -5631,7 +5631,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Schmerzen (nicht täglich)"
 * #sPAIN_2 "Dagelijks matige pijn"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPAIN
   * ^property[2].code = #low
@@ -5644,7 +5644,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Tägliche mittlere Schmerzen"
 * #sPAIN_3 "Dagelijks ernstige pijn"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPAIN
   * ^property[2].code = #low
@@ -5657,7 +5657,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Tägliche starke Schmerzen"
 * #sPAIN_4 "Dagelijks vreselijke of ondraaglijke pijn"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPAIN
   * ^property[2].code = #low
@@ -5670,7 +5670,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Tägliche nichtaushaltbare Schmerzen"
 * #sPURS_0 "Zeer laag risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPURS
   * ^property[2].code = #low
@@ -5683,7 +5683,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr geringes Risiko"
 * #sPURS_1_2 "Laag risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPURS
   * ^property[2].code = #low
@@ -5696,7 +5696,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Geringes Risiko"
 * #sPURS_3 "Matig risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPURS
   * ^property[2].code = #low
@@ -5709,7 +5709,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Moderates Risiko"
 * #sPURS_4_5 "Hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPURS
   * ^property[2].code = #low
@@ -5722,7 +5722,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Hohes Risiko"
 * #sPURS_6_7_8 "Zeer hoog risico"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sPURS
   * ^property[2].code = #low
@@ -5735,7 +5735,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Sehr hohes Risiko"
 * #sSRMOOD_0 "Geen verstoring van de gemoedstoestand"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sSRMOOD
   * ^property[2].code = #low
@@ -5748,7 +5748,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "keine"
 * #sSRMOOD_range_1_2 "Milde verstoring van de gemoedstoestand"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sSRMOOD
   * ^property[2].code = #low
@@ -5763,7 +5763,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "mild"
 * #sSRMOOD_range_3_4 "Matige verstoring van de gemoedstoestand"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sSRMOOD
   * ^property[2].code = #low
@@ -5778,7 +5778,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Moderate"
 * #sSRMOOD_range_5_9 "Ernstige verstoring van de gemoedstoestand"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #sSRMOOD
   * ^property[2].code = #low
@@ -5793,7 +5793,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "severe"
 * #scr_02_range_0_0.49 "Deze persoon heeft geen IADL-problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_02
   * ^property[2].code = #low
@@ -5806,7 +5806,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat keine IATL-Probleme."
 * #scr_02_range_0.50_1.49 "Deze persoon heeft zeer beperkte IADL-problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_02
   * ^property[2].code = #low
@@ -5819,7 +5819,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat sehr beschränkte IATL-Probleme."
 * #scr_02_range_1.50_2.49 "Deze persoon heeft beperkte IADL-problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_02
   * ^property[2].code = #low
@@ -5832,7 +5832,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat beschränkte IATL-Probleme."
 * #scr_02_range_2.50_3.49 "Deze persoon heeft matige IADL-problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_02
   * ^property[2].code = #low
@@ -5845,7 +5845,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat mäßige IATL-Probleme."
 * #scr_02_range_3.50_4.49 "Deze persoon heeft matig ernstige IADL-problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_02
   * ^property[2].code = #low
@@ -5858,7 +5858,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat mäßig ernsthafte IATL-Probleme."
 * #scr_02_range_4.50_5.49 "Deze persoon heeft ernstige IADL-problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_02
   * ^property[2].code = #low
@@ -5871,7 +5871,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat ernsthafte IATL-Probleme."
 * #scr_02_range_5.50_6 "Deze persoon heeft zeer ernstige IADL-problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_02
   * ^property[2].code = #low
@@ -5884,7 +5884,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat sehr ernsthafte IATL-Probleme."
 * #scr_03_0 "Zelfstandig bij de 4 ADL-functies."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_03
   * ^property[2].code = #low
@@ -5897,7 +5897,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Selbstständig bei allen 4 ATL-Funktionen."
 * #scr_03_1 "Tenminste toezicht bij één ADL-functie (en minder dan beperkte hulp bij alle 4 ADL-functies)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_03
   * ^property[2].code = #low
@@ -5910,7 +5910,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Mindestens Aufsicht bei einer ATL-Funktion (und weniger als beschränkte Hilfe bei allen 4 ATL-Funktionen)."
 * #scr_03_2 "Beperkte hulp vereist bij 1 of meer van de 4 ADL-functies ( en minder dan uitgebreide hulp bij alle 4 ADL-functies)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_03
   * ^property[2].code = #low
@@ -5923,7 +5923,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Beschränkte Hilfe erforderlich bei 1 oder mehr ATL-Funktionen (und weniger als umfangreiche Hilfe bei allen 4 ATL-Funktionen)."
 * #scr_03_3 "Tenminste uitgebreide hulp vereist bij de persoonlijke hygiëne en het toiletgebruik (en minder dan uitgebreide hulp vereist bij het eten en het zich verplaatsen)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_03
   * ^property[2].code = #low
@@ -5936,7 +5936,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Mindestens umfangreiche Hilfe erforderlich bei der persönlichen Hygiene und dem Verrichten der Notdurft (und weniger als umfangreiche Hilfe erforderlich beim Essen und der Fortbewegung)."
 * #scr_03_4 "Uitgebreide hulp vereist bij het eten of het zich verplaatsen (geen totale afhankelijkheid bij het eten en het zich verplaatsen)."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_03
   * ^property[2].code = #low
@@ -5949,7 +5949,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Umfangreiche Hilfe erforderlich beim Essen und der Fortbewegung (keine absolute Abhängigkeit beim Essen und der Fortbewegung)."
 * #scr_03_5 "Totale afhankelijkheid bij het eten en/of het zich verplaatsen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_03
   * ^property[2].code = #low
@@ -5962,7 +5962,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Absolute Abhängigkeit beim Essen und/oder der Fortbewegung."
 * #scr_03_6 "Totale afhankelijkheid bij de 4 ADL-functies."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_03
   * ^property[2].code = #low
@@ -5975,7 +5975,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Absolute Abhängigkeit bei allen 4 ATL-Funktionen."
 * #scr_04_0 "De cognitieve status van deze persoon is intact."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_04
   * ^property[2].code = #low
@@ -5988,7 +5988,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Der kognitive Status dieser Person ist intakt."
 * #scr_04_1 "De cognitieve status van deze persoon is borderline intact."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_04
   * ^property[2].code = #low
@@ -6001,7 +6001,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Der kognitive Status dieser Person ist gerade noch intakt."
 * #scr_04_2 "De cognitieve status van deze persoon is licht verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_04
   * ^property[2].code = #low
@@ -6014,7 +6014,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Der kognitive Status dieser Person ist leicht beeinträchtigt."
 * #scr_04_3 "De cognitieve status van deze persoon is matig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_04
   * ^property[2].code = #low
@@ -6027,7 +6027,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Der kognitive Status dieser Person ist mäßig beeinträchtigt."
 * #scr_04_4 "De cognitieve status van deze persoon is matig ernstig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_04
   * ^property[2].code = #low
@@ -6040,7 +6040,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Der kognitive Status dieser Person ist mäßig ernsthaft beeinträchtigt."
 * #scr_04_5 "De cognitieve status van deze persoon is ernstig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_04
   * ^property[2].code = #low
@@ -6053,7 +6053,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Der kognitive Status dieser Person ist ernsthaft beeinträchtigt."
 * #scr_04_6 "De cognitieve status van deze persoon is zeer ernstig verstoord."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_04
   * ^property[2].code = #low
@@ -6066,7 +6066,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Der kognitive Status dieser Person ist sehr ernsthaft beeinträchtigt."
 * #scr_05_0 "Deze persoon heeft geen van de genoemde psychische problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_05
   * ^property[2].code = #low
@@ -6079,7 +6079,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat keines der genannten psychischen Probleme."
 * #scr_05_1.5 "Deze persoon heeft één van de genoemde psychische problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_05
   * ^property[2].code = #low
@@ -6092,7 +6092,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat eines der genannten psychischen Probleme."
 * #scr_05_3 "Deze persoon heeft twee van de genoemde psychische problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_05
   * ^property[2].code = #low
@@ -6105,7 +6105,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat zwei der genannten psychischen Probleme."
 * #scr_05_4.5 "Deze persoon heeft drie van de genoemde psychische problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_05
   * ^property[2].code = #low
@@ -6118,7 +6118,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat drei der genannten psychischen Probleme."
 * #scr_05_6 "Deze persoon heeft vier of vijf van de genoemde psychische problemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_05
   * ^property[2].code = #low
@@ -6131,7 +6131,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat vier oder fünf der genannten psychischen Probleme."
 * #scr_06_0 "Deze persoon heeft geen gedragsproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_06
   * ^property[2].code = #low
@@ -6144,7 +6144,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat kein Verhaltensproblem."
 * #scr_06_1 "Deze persoon heeft zeer beperkte gedragsproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_06
   * ^property[2].code = #low
@@ -6157,7 +6157,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat ein sehr beschränktes Verhaltensproblem."
 * #scr_06_2 "Deze persoon heeft beperkte gedragsproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_06
   * ^property[2].code = #low
@@ -6170,7 +6170,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat beschränkte Verhaltensprobleme."
 * #scr_06_3 "Deze persoon heeft matige gedragsproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_06
   * ^property[2].code = #low
@@ -6183,7 +6183,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat mäßige Verhaltensprobleme."
 * #scr_06_4 "Deze persoon heeft matig ernstige gedragsproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_06
   * ^property[2].code = #low
@@ -6196,7 +6196,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat mäßig ernsthafte Verhaltensprobleme."
 * #scr_06_5 "Deze persoon heeft ernstige gedragsproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_06
   * ^property[2].code = #low
@@ -6209,7 +6209,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat ernsthafte Verhaltensprobleme."
 * #scr_06_6 "Deze persoon heeft zeer ernstige gedragsproblemen."
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #result
+  * ^property[0].valueString = "result"
   * ^property[1].code = #score
   * ^property[1].valueCode = #section_06
   * ^property[2].code = #low
@@ -6222,7 +6222,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Diese Person hat sehr ernsthafte Verhaltensprobleme."
 * #MH "Mental Health"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6231,7 +6231,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Mental Health"
 * #CMH "Community mental Health"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6240,7 +6240,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Community mental Health"
 * #HC "Home Care"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6249,7 +6249,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Home Care"
 * #AC-DA "Acute Care - Discharge Assessment"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6258,7 +6258,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Acute Care - Discharge Assessment"
 * #AC-CGAP "Acute Care - Comprehensive Geriatric Assessment Pre-morbid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6267,7 +6267,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Acute Care - Comprehensive Geriatric Assessment Pre-morbid"
 * #AC-CGAA "Acute Care - Comprehensive Geriatric Assessment Admission"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6276,7 +6276,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Acute Care - Comprehensive Geriatric Assessment Admission"
 * #AC-CGAR "Acute Care – Comprehensive Geriatric Assessment Review"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6285,7 +6285,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Acute Care – Comprehensive Geriatric Assessment Review"
 * #AC-CGAD "Acute Care – Comprehensive Geriatric Discharge"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6294,7 +6294,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Acute Care – Comprehensive Geriatric Discharge"
 * #AC-AA "Acute care – Admission Assessment"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6303,7 +6303,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Acute care – Admission Assessment"
 * #AC-RA "Acute care – Review Assessment"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6312,7 +6312,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Acute care – Review Assessment"
 * #LTFC "Long term Care facilities"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6321,7 +6321,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Long term Care facilities"
 * #PC "Palliative Care"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6330,7 +6330,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Palliative Care"
 * #"BelRAI Screener" "BelRAI Screener"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6339,7 +6339,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "BelRAI Screener"
 * #"Palliative Screener" "Palliative Screener"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #instrument
+  * ^property[0].valueString = "instrument"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6348,7 +6348,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[1].value = "Palliative Screener"
 * #FunctionalPerformance "Functioneel presteren"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6359,7 +6359,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Functional Performance"
 * #CognitionMentalHealth "Cognitie en geestelijke gezondheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6370,7 +6370,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Cognition MentalHealth"
 * #SocialLife "Sociaal leven"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6381,7 +6381,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Social Life"
 * #ClinicalProblems "Klinische complicaties"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6392,7 +6392,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Clinical Problems"
 * #Safety "Veiligheid"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6403,7 +6403,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Safety"
 * #EconomicFactors "Economische factoren"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6414,7 +6414,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Economic Factors"
 * #Autonomy "Autonomie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6425,7 +6425,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Autonomy"
 * #HealthPromotion "Gezondheidspromotie"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #cap-domain
+  * ^property[0].valueString = "cap-domain"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr
@@ -6436,7 +6436,7 @@ Description: "BelRAI codes: scales, CAPs and screener modules, their coded resul
   * ^designation[2].value = "Health Promotion"
 * #BelRAI "BelRAI"
   * ^property[0].code = #kind
-  * ^property[0].valueCode = #category
+  * ^property[0].valueString = "category"
   * ^property[1].code = #inCareSet
   * ^property[1].valueBoolean = true
   * ^designation[0].language = #fr

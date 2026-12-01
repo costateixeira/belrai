@@ -72,7 +72,8 @@ VALUESETS = [  # name suffix, id suffix, title, description, kinds
 ]
 
 PROPERTIES = [
-    ("kind", "code", "What the code is: scale, cap, screener, result, instrument, cap-domain or category."),
+    # string, not code: in R4 a property of type code must hold a code of this code system, and "scale" is not one.
+    ("kind", "string", "What the code is: scale, cap, screener, result, instrument, cap-domain or category."),
     ("score", "code", "For a result, the scale, CAP or screener module it is a result of."),
     ("low", "decimal", "Lowest value: of the scale, or of the range a result stands for."),
     ("high", "decimal", "Highest value: of the scale, or of the range a result stands for."),
@@ -105,7 +106,7 @@ class Concept:
 
     def fsh(self):
         out = [f"* {code_token(self.code)} {q(self.labels['nl'])}" + (f" {q(self.definition)}" if self.definition else "")]
-        props = [("kind", "valueCode", f"#{self.kind}")]
+        props = [("kind", "valueString", q(self.kind))]
         if self.score:
             props.append(("score", "valueCode", code_token(self.score)))
         for name in ("low", "high"):
