@@ -16,6 +16,8 @@ services:
       SPRING_CONFIG_ADDITIONAL_LOCATION: "file:///configs/belrai.yaml"
     volumes:
       - ./hapi:/configs:ro
+      - ./hapi-web/custom:/custom-content/custom:ro
+      - ./hapi-web/apps:/web-content/apps:ro
       - hapi-data:/data/hapi
 
 volumes:

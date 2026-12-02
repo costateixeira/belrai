@@ -23,6 +23,8 @@ node tools/upload.mjs --wait 300                       # waits for the server, t
 
 - FHIR base: `http://localhost:8080/fhir`
 - Web UI (HAPI tester): `http://localhost:8080/` - browse resources, run searches, see `_history`.
+- Home page: `http://localhost:8080/web/apps/index.html`; validator: `http://localhost:8080/web/apps/validator/index.html` (drop a JSON resource, pick a profile, see the OperationOutcome).
+- Branding and pages come from `docker/hapi-web/` (from https://github.com/hl7-be/sandbox): `custom/` has the logo, favicon and `welcome.html` of the HAPI web UI, `apps/` the static pages. To change the logo, replace `custom/logo.jpg` and restart (`docker compose -f docker/docker-compose.yml restart`). See `docker/hapi/belrai.yaml` for why each folder is mounted one level down.
 - Upload in parts: `node tools/upload.mjs --only conformance|examples|api`.
 - Other server: `node tools/upload.mjs --server https://host/fhir` or `FHIR_BASE=... node tools/upload.mjs`.
 

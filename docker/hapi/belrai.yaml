@@ -21,6 +21,13 @@ hapi:
   fhir:
     fhir_version: R4
     server_address: http://localhost:8080/fhir
+    # Web content from docker/hapi-web (as in https://github.com/hl7-be/sandbox):
+    # The starter serves /content/** from custom_content_path and /web/** from app_content_path,
+    # and its pages ask for content/custom/..., so each folder is mounted one level down:
+    #   custom/  logo, favicon and welcome.html of the HAPI web interface, at /content/custom/
+    #   apps/    static pages (home page, validator), at /web/apps/
+    custom_content_path: /custom-content
+    app_content_path: /web-content
     # The BelRAI API uses numeric ids (Observation/292): allow clients to assign them.
     client_id_strategy: ANY
     # No reuse of cached search results: a search right after a write must see it.
