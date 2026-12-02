@@ -1,0 +1,247 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://www.ehealth.fgov.be/standards/fhir/core-clinical/ConceptMap/map-be-scoreresult-belrai> a fhir:ConceptMap ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "map-be-scoreresult-belrai"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConceptMap map-be-scoreresult-belrai</b></p><a name=\"map-be-scoreresult-belrai\"> </a><a name=\"hcmap-be-scoreresult-belrai\"> </a><p>This mapping does not specify any particular context of use.</p><br/><p>Mapping from <a href=\"StructureDefinition-BeModelScoreResultBelrai.html\">BeScoreResultBelRAI model</a> to <a href=\"StructureDefinition-be-scoreresult-belrai.html\">BeScoreResultBelRAI</a></p><table class=\"grid\"><tr><td><b>Source Code</b></td><td><b>Card.</b></td><td><b>Type</b></td><td><b>Relationship</b></td><td><b>Target Code</b></td><td><b>Card.</b></td><td><b>Type</b></td><td><b>Comment</b></td></tr><tr><td colspan=\"3\">identifier</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">identifier</td><td>1..* as in the CareSet. The API's contained scores carry no identifier.</td></tr><tr><td colspan=\"3\">patient</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">subject</td><td/></tr><tr><td colspan=\"3\">evaluator</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">performer</td><td>0..*. Business rule: the recorder is the same person as the performer.</td></tr><tr><td colspan=\"3\">recorder</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">extension:recorder</td><td>BeExtRecorder 1..1 in the draft (chosen 25/11/2026, for WG review). OPEN: the CareSet allows the software itself, BeExtRecorder does not. The API sends no recorder.</td></tr><tr><td colspan=\"3\">recordedDate</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">extension:recordedDate</td><td>BeExtRecordedDate 1..1 in the draft (chosen 25/11/2026, for WG review). The API sends the upload date in issued.</td></tr><tr><td colspan=\"3\">observationDate</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">effective[x]</td><td>effectivePeriod with start = end, because the profile derives from BeScoreResult, which requires a period (chosen 01/12/2026, TODO); an open start breaks date search. The CareSet and the API use a dateTime.</td></tr><tr><td colspan=\"3\">instrumentType</td><td colspan=\"5\" style=\"background-color: #efefef\">(not mapped)</td><td style=\"background-color: #efefef\">OPEN: category in the CareSet; code and method of the parent in the API, and not on the score.</td></tr><tr><td colspan=\"3\">hasMember</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">hasMember</td><td>OPEN: the CareSet groups regular evaluations with a FHIR document, the API with a parent Observation (BeBelraiAssessment).</td></tr><tr><td colspan=\"3\">belraiCategory</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">category:belrai</td><td>Fixed BelRAI. The API sends survey, without a system.</td></tr><tr><td colspan=\"3\">code</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">code</td><td>Required binding to BeVSBelraiScore, because BeScoreResult binds code required. OPEN: the code of the screener total is a placeholder in the CareSet.</td></tr><tr><td colspan=\"3\">minMax</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">referenceRange</td><td>0..1. The API does not send it.</td></tr><tr><td colspan=\"3\">value[x]</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">value[x]</td><td>The CareSet says Observation.ValueCode, which does not exist. Number for a CAP, with the coded result in interpretation (chosen 25/11/2026, for WG review). All data types stay open.</td></tr><tr><td colspan=\"3\">status</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">status</td><td>ASSUMED: required binding to final and entered-in-error.</td></tr><tr><td colspan=\"3\">domain</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">category:capDomain</td><td>ASSUMED: required binding on the slice. OPEN: neither source says which domain a CAP belongs to.</td></tr><tr><td colspan=\"3\">method</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">method</td><td>Not bound: the CareSet gives no content for VS_ClinicalAssessmentScales_method. The API puts the instrument here.</td></tr><tr><td colspan=\"3\">codeDisplay</td><td colspan=\"5\" style=\"background-color: #efefef\">(not mapped)</td><td style=\"background-color: #efefef\">display is 0..1 and describes the code. The description of a value goes in interpretation. A change of the CareSet is needed.</td></tr><tr><td colspan=\"3\">interpretation</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">interpretation</td><td>ASSUMED: extensible binding to BeVSBelraiResult, replacing the base value set.</td></tr><tr><td colspan=\"3\">note</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">note</td><td/></tr></table></div>"
+  ] ;
+  fhir:ConceptMap.url [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/ConceptMap/map-be-scoreresult-belrai"] ;
+  fhir:ConceptMap.version [ fhir:value "0.1.0"] ;
+  fhir:ConceptMap.name [ fhir:value "MapBeScoreresultBelrai"] ;
+  fhir:ConceptMap.title [ fhir:value "BeModelScoreResultBelrai to be-scoreresult-belrai mapping"] ;
+  fhir:ConceptMap.status [ fhir:value "draft"] ;
+  fhir:ConceptMap.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ConceptMap.date [ fhir:value "2026-12-02T09:43:50+00:00"^^xsd:dateTime] ;
+  fhir:ConceptMap.publisher [ fhir:value "HL7 Belgium"] ;
+  fhir:ConceptMap.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "HL7 Belgium" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hl7belgium.org" ]
+     ]
+  ] ;
+  fhir:ConceptMap.description [ fhir:value "Mapping from the BeModelScoreResultBelrai logical model to the be-scoreresult-belrai profile"] ;
+  fhir:ConceptMap.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "BE" ] ;
+       fhir:Coding.display [ fhir:value "Belgium" ]
+     ]
+  ] ;
+  fhir:ConceptMap.group [
+     fhir:index 0 ;
+     fhir:ConceptMap.group.source [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai" ] ;
+     fhir:ConceptMap.group.target [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai" ] ;
+     fhir:ConceptMap.group.element [
+       fhir:index 0 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "identifier" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Identifier" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "identifier" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "identifier" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "1..* as in the CareSet. The API's contained scores carry no identifier." ]
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "patient" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Patient" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "subject" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "subject" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ]
+       ]
+     ], [
+       fhir:index 2 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "evaluator" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Evaluator" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "performer" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "performer" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "0..*. Business rule: the recorder is the same person as the performer." ]
+       ]
+     ], [
+       fhir:index 3 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "recorder" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Recorder" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "extension:recorder" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "recorder" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "BeExtRecorder 1..1 in the draft (chosen 25/11/2026, for WG review). OPEN: the CareSet allows the software itself, BeExtRecorder does not. The API sends no recorder." ]
+       ]
+     ], [
+       fhir:index 4 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "recordedDate" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Recorded Date" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "extension:recordedDate" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "recordedDate" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "BeExtRecordedDate 1..1 in the draft (chosen 25/11/2026, for WG review). The API sends the upload date in issued." ]
+       ]
+     ], [
+       fhir:index 5 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "observationDate" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Observation Date" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "effective[x]" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "effective[x]" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "effectivePeriod with start = end, because the profile derives from BeScoreResult, which requires a period (chosen 01/12/2026, TODO); an open start breaks date search. The CareSet and the API use a dateTime." ]
+       ]
+     ], [
+       fhir:index 6 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "instrumentType" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Instrumenttype" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "unmatched" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "OPEN: category in the CareSet; code and method of the parent in the API, and not on the score." ]
+       ]
+     ], [
+       fhir:index 7 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "hasMember" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "hasMember" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "hasMember" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "hasMember" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "OPEN: the CareSet groups regular evaluations with a FHIR document, the API with a parent Observation (BeBelraiAssessment)." ]
+       ]
+     ], [
+       fhir:index 8 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "belraiCategory" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "BelRAI Category" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "category:belrai" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "category" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "Fixed BelRAI. The API sends survey, without a system." ]
+       ]
+     ], [
+       fhir:index 9 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "code" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Code van de Zorgschaal, CAP, BelRAI Screener of evaluatieschaal" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "code" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "code" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "Required binding to BeVSBelraiScore, because BeScoreResult binds code required. OPEN: the code of the screener total is a placeholder in the CareSet." ]
+       ]
+     ], [
+       fhir:index 10 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "minMax" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Min-Max" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "referenceRange" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "referenceRange" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "0..1. The API does not send it." ]
+       ]
+     ], [
+       fhir:index 11 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "value[x]" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Value/Score" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "value[x]" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "value[x]" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "The CareSet says Observation.ValueCode, which does not exist. Number for a CAP, with the coded result in interpretation (chosen 25/11/2026, for WG review). All data types stay open." ]
+       ]
+     ], [
+       fhir:index 12 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "status" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Status" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "status" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "status" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "ASSUMED: required binding to final and entered-in-error." ]
+       ]
+     ], [
+       fhir:index 13 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "domain" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Domein" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "category:capDomain" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "category" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "ASSUMED: required binding on the slice. OPEN: neither source says which domain a CAP belongs to." ]
+       ]
+     ], [
+       fhir:index 14 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "method" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Method" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "method" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "method" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "Not bound: the CareSet gives no content for VS_ClinicalAssessmentScales_method. The API puts the instrument here." ]
+       ]
+     ], [
+       fhir:index 15 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "codeDisplay" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Observation.Code.Display" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "unmatched" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "display is 0..1 and describes the code. The description of a value goes in interpretation. A change of the CareSet is needed." ]
+       ]
+     ], [
+       fhir:index 16 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "interpretation" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Observation.Interpretation" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "interpretation" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "interpretation" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ] ;
+         fhir:ConceptMap.group.element.target.comment [ fhir:value "ASSUMED: extensible binding to BeVSBelraiResult, replacing the base value set." ]
+       ]
+     ], [
+       fhir:index 17 ;
+       fhir:ConceptMap.group.element.code [ fhir:value "note" ] ;
+       fhir:ConceptMap.group.element.display [ fhir:value "Note" ] ;
+       fhir:ConceptMap.group.element.target [
+         fhir:index 0 ;
+         fhir:ConceptMap.group.element.target.code [ fhir:value "note" ] ;
+         fhir:ConceptMap.group.element.target.display [ fhir:value "note" ] ;
+         fhir:ConceptMap.group.element.target.equivalence [ fhir:value "equivalent" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://www.ehealth.fgov.be/standards/fhir/core-clinical/ConceptMap/map-be-scoreresult-belrai.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

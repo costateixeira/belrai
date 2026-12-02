@@ -1,0 +1,209 @@
+{
+  "resourceType" : "ConceptMap",
+  "id" : "map-be-scoreresult-belrai",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConceptMap map-be-scoreresult-belrai</b></p><a name=\"map-be-scoreresult-belrai\"> </a><a name=\"hcmap-be-scoreresult-belrai\"> </a><p>This mapping does not specify any particular context of use.</p><br/><p>Mapping from <a href=\"StructureDefinition-BeModelScoreResultBelrai.html\">BeScoreResultBelRAI model</a> to <a href=\"StructureDefinition-be-scoreresult-belrai.html\">BeScoreResultBelRAI</a></p><table class=\"grid\"><tr><td><b>Source Code</b></td><td><b>Card.</b></td><td><b>Type</b></td><td><b>Relationship</b></td><td><b>Target Code</b></td><td><b>Card.</b></td><td><b>Type</b></td><td><b>Comment</b></td></tr><tr><td colspan=\"3\">identifier</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">identifier</td><td>1..* as in the CareSet. The API's contained scores carry no identifier.</td></tr><tr><td colspan=\"3\">patient</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">subject</td><td/></tr><tr><td colspan=\"3\">evaluator</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">performer</td><td>0..*. Business rule: the recorder is the same person as the performer.</td></tr><tr><td colspan=\"3\">recorder</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">extension:recorder</td><td>BeExtRecorder 1..1 in the draft (chosen 25/11/2026, for WG review). OPEN: the CareSet allows the software itself, BeExtRecorder does not. The API sends no recorder.</td></tr><tr><td colspan=\"3\">recordedDate</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">extension:recordedDate</td><td>BeExtRecordedDate 1..1 in the draft (chosen 25/11/2026, for WG review). The API sends the upload date in issued.</td></tr><tr><td colspan=\"3\">observationDate</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">effective[x]</td><td>effectivePeriod with start = end, because the profile derives from BeScoreResult, which requires a period (chosen 01/12/2026, TODO); an open start breaks date search. The CareSet and the API use a dateTime.</td></tr><tr><td colspan=\"3\">instrumentType</td><td colspan=\"5\" style=\"background-color: #efefef\">(not mapped)</td><td style=\"background-color: #efefef\">OPEN: category in the CareSet; code and method of the parent in the API, and not on the score.</td></tr><tr><td colspan=\"3\">hasMember</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">hasMember</td><td>OPEN: the CareSet groups regular evaluations with a FHIR document, the API with a parent Observation (BeBelraiAssessment).</td></tr><tr><td colspan=\"3\">belraiCategory</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">category:belrai</td><td>Fixed BelRAI. The API sends survey, without a system.</td></tr><tr><td colspan=\"3\">code</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">code</td><td>Required binding to BeVSBelraiScore, because BeScoreResult binds code required. OPEN: the code of the screener total is a placeholder in the CareSet.</td></tr><tr><td colspan=\"3\">minMax</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">referenceRange</td><td>0..1. The API does not send it.</td></tr><tr><td colspan=\"3\">value[x]</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">value[x]</td><td>The CareSet says Observation.ValueCode, which does not exist. Number for a CAP, with the coded result in interpretation (chosen 25/11/2026, for WG review). All data types stay open.</td></tr><tr><td colspan=\"3\">status</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">status</td><td>ASSUMED: required binding to final and entered-in-error.</td></tr><tr><td colspan=\"3\">domain</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">category:capDomain</td><td>ASSUMED: required binding on the slice. OPEN: neither source says which domain a CAP belongs to.</td></tr><tr><td colspan=\"3\">method</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">method</td><td>Not bound: the CareSet gives no content for VS_ClinicalAssessmentScales_method. The API puts the instrument here.</td></tr><tr><td colspan=\"3\">codeDisplay</td><td colspan=\"5\" style=\"background-color: #efefef\">(not mapped)</td><td style=\"background-color: #efefef\">display is 0..1 and describes the code. The description of a value goes in interpretation. A change of the CareSet is needed.</td></tr><tr><td colspan=\"3\">interpretation</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">interpretation</td><td>ASSUMED: extensible binding to BeVSBelraiResult, replacing the base value set.</td></tr><tr><td colspan=\"3\">note</td><td><a href=\"http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent\" title=\"equivalent\">is equivalent to</a></td><td colspan=\"3\">note</td><td/></tr></table></div>"
+  },
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/ConceptMap/map-be-scoreresult-belrai",
+  "version" : "0.1.0",
+  "name" : "MapBeScoreresultBelrai",
+  "title" : "BeModelScoreResultBelrai to be-scoreresult-belrai mapping",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-02T09:43:50+00:00",
+  "publisher" : "HL7 Belgium",
+  "contact" : [{
+    "name" : "HL7 Belgium",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hl7belgium.org"
+    }]
+  }],
+  "description" : "Mapping from the BeModelScoreResultBelrai logical model to the be-scoreresult-belrai profile",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BE",
+      "display" : "Belgium"
+    }]
+  }],
+  "group" : [{
+    "source" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai",
+    "target" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai",
+    "element" : [{
+      "code" : "identifier",
+      "display" : "Identifier",
+      "target" : [{
+        "code" : "identifier",
+        "display" : "identifier",
+        "equivalence" : "equivalent",
+        "comment" : "1..* as in the CareSet. The API's contained scores carry no identifier."
+      }]
+    },
+    {
+      "code" : "patient",
+      "display" : "Patient",
+      "target" : [{
+        "code" : "subject",
+        "display" : "subject",
+        "equivalence" : "equivalent"
+      }]
+    },
+    {
+      "code" : "evaluator",
+      "display" : "Evaluator",
+      "target" : [{
+        "code" : "performer",
+        "display" : "performer",
+        "equivalence" : "equivalent",
+        "comment" : "0..*. Business rule: the recorder is the same person as the performer."
+      }]
+    },
+    {
+      "code" : "recorder",
+      "display" : "Recorder",
+      "target" : [{
+        "code" : "extension:recorder",
+        "display" : "recorder",
+        "equivalence" : "equivalent",
+        "comment" : "BeExtRecorder 1..1 in the draft (chosen 25/11/2026, for WG review). OPEN: the CareSet allows the software itself, BeExtRecorder does not. The API sends no recorder."
+      }]
+    },
+    {
+      "code" : "recordedDate",
+      "display" : "Recorded Date",
+      "target" : [{
+        "code" : "extension:recordedDate",
+        "display" : "recordedDate",
+        "equivalence" : "equivalent",
+        "comment" : "BeExtRecordedDate 1..1 in the draft (chosen 25/11/2026, for WG review). The API sends the upload date in issued."
+      }]
+    },
+    {
+      "code" : "observationDate",
+      "display" : "Observation Date",
+      "target" : [{
+        "code" : "effective[x]",
+        "display" : "effective[x]",
+        "equivalence" : "equivalent",
+        "comment" : "effectivePeriod with start = end, because the profile derives from BeScoreResult, which requires a period (chosen 01/12/2026, TODO); an open start breaks date search. The CareSet and the API use a dateTime."
+      }]
+    },
+    {
+      "code" : "instrumentType",
+      "display" : "Instrumenttype",
+      "target" : [{
+        "equivalence" : "unmatched",
+        "comment" : "OPEN: category in the CareSet; code and method of the parent in the API, and not on the score."
+      }]
+    },
+    {
+      "code" : "hasMember",
+      "display" : "hasMember",
+      "target" : [{
+        "code" : "hasMember",
+        "display" : "hasMember",
+        "equivalence" : "equivalent",
+        "comment" : "OPEN: the CareSet groups regular evaluations with a FHIR document, the API with a parent Observation (BeBelraiAssessment)."
+      }]
+    },
+    {
+      "code" : "belraiCategory",
+      "display" : "BelRAI Category",
+      "target" : [{
+        "code" : "category:belrai",
+        "display" : "category",
+        "equivalence" : "equivalent",
+        "comment" : "Fixed BelRAI. The API sends survey, without a system."
+      }]
+    },
+    {
+      "code" : "code",
+      "display" : "Code van de Zorgschaal, CAP, BelRAI Screener of evaluatieschaal",
+      "target" : [{
+        "code" : "code",
+        "display" : "code",
+        "equivalence" : "equivalent",
+        "comment" : "Required binding to BeVSBelraiScore, because BeScoreResult binds code required. OPEN: the code of the screener total is a placeholder in the CareSet."
+      }]
+    },
+    {
+      "code" : "minMax",
+      "display" : "Min-Max",
+      "target" : [{
+        "code" : "referenceRange",
+        "display" : "referenceRange",
+        "equivalence" : "equivalent",
+        "comment" : "0..1. The API does not send it."
+      }]
+    },
+    {
+      "code" : "value[x]",
+      "display" : "Value/Score",
+      "target" : [{
+        "code" : "value[x]",
+        "display" : "value[x]",
+        "equivalence" : "equivalent",
+        "comment" : "The CareSet says Observation.ValueCode, which does not exist. Number for a CAP, with the coded result in interpretation (chosen 25/11/2026, for WG review). All data types stay open."
+      }]
+    },
+    {
+      "code" : "status",
+      "display" : "Status",
+      "target" : [{
+        "code" : "status",
+        "display" : "status",
+        "equivalence" : "equivalent",
+        "comment" : "ASSUMED: required binding to final and entered-in-error."
+      }]
+    },
+    {
+      "code" : "domain",
+      "display" : "Domein",
+      "target" : [{
+        "code" : "category:capDomain",
+        "display" : "category",
+        "equivalence" : "equivalent",
+        "comment" : "ASSUMED: required binding on the slice. OPEN: neither source says which domain a CAP belongs to."
+      }]
+    },
+    {
+      "code" : "method",
+      "display" : "Method",
+      "target" : [{
+        "code" : "method",
+        "display" : "method",
+        "equivalence" : "equivalent",
+        "comment" : "Not bound: the CareSet gives no content for VS_ClinicalAssessmentScales_method. The API puts the instrument here."
+      }]
+    },
+    {
+      "code" : "codeDisplay",
+      "display" : "Observation.Code.Display",
+      "target" : [{
+        "equivalence" : "unmatched",
+        "comment" : "display is 0..1 and describes the code. The description of a value goes in interpretation. A change of the CareSet is needed."
+      }]
+    },
+    {
+      "code" : "interpretation",
+      "display" : "Observation.Interpretation",
+      "target" : [{
+        "code" : "interpretation",
+        "display" : "interpretation",
+        "equivalence" : "equivalent",
+        "comment" : "ASSUMED: extensible binding to BeVSBelraiResult, replacing the base value set."
+      }]
+    },
+    {
+      "code" : "note",
+      "display" : "Note",
+      "target" : [{
+        "code" : "note",
+        "display" : "note",
+        "equivalence" : "equivalent"
+      }]
+    }]
+  }]
+}

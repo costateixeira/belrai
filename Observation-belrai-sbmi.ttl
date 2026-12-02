@@ -1,0 +1,89 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://www.ehealth.fgov.be/standards/fhir/core-clinical/Observation/belrai-sbmi> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "belrai-sbmi"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai" ;
+       fhir:index 0 ;
+       fhir:link <https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation belrai-sbmi</b></p><a name=\"belrai-sbmi\"> </a><a name=\"hcbelrai-sbmi\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-be-scoreresult-belrai.html\">BeScoreResultBelRAI</a></p></div><p><b>BeExtRecordedDate</b>: 2026-04-02 10:15:00+0200</p><p><b>BeExtRecorder</b>: Jan Janssens, Nurse - Sint-Maria Hospital</p><p><b>identifier</b>: <code>https://api.ehealth.fgov.be/belrai/v1/evaluations</code>/155</p><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score BelRAI}\">BelRAI</span></p><p><b>code</b>: <span title=\"Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score sBMI}\">Body Mass Index (sBMI)</span></p><p><b>subject</b>: Marie Peeters (Identifier: <a href=\"https://www.ehealth.fgov.be/standards/fhir/core/2.2.0/NamingSystem-be-ssin.html\" title=\"NISS/INSZ\">BeSSINNamingSystem</a>/92030412345)</p><p><b>effective</b>: 2026-04-01 09:00:00+0200 --&gt; 2026-04-01 09:00:00+0200</p><p><b>performer</b>: Jan Janssens, Nurse - Sint-Maria Hospital</p><p><b>value</b>: 28.5 kg/m2<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codekg/m2 = 'kg/m2')</span></p><p><b>interpretation</b>: <span title=\"Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score sBMI_interval_27_30}\">27-30</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorded-date" ] ;
+     fhir:Extension.valueDateTime [ fhir:value "2026-04-02T10:15:00+02:00"^^xsd:dateTime ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorder" ] ;
+     fhir:Extension.valueReference [
+       fhir:Reference.display [ fhir:value "Jan Janssens, Nurse - Sint-Maria Hospital" ]
+     ]
+  ] ;
+  fhir:Observation.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://api.ehealth.fgov.be/belrai/v1/evaluations" ] ;
+     fhir:Identifier.value [ fhir:value "155" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score" ] ;
+       fhir:Coding.code [ fhir:value "BelRAI" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score" ] ;
+       fhir:Coding.code [ fhir:value "sBMI" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin" ] ;
+       fhir:Identifier.value [ fhir:value "92030412345" ]
+     ] ;
+     fhir:Reference.display [ fhir:value "Marie Peeters" ]
+  ] ;
+  fhir:Observation.effectivePeriod [
+     fhir:Period.start [ fhir:value "2026-04-01T09:00:00+02:00"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2026-04-01T09:00:00+02:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:Reference.display [ fhir:value "Jan Janssens, Nurse - Sint-Maria Hospital" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "28.5"^^xsd:decimal ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "kg/m2" ]
+  ] ;
+  fhir:Observation.interpretation [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score" ] ;
+       fhir:Coding.code [ fhir:value "sBMI_interval_27_30" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://www.ehealth.fgov.be/standards/fhir/core-clinical/Observation/belrai-sbmi.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

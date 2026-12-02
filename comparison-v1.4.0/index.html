@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <title>Comparison of v1.4.0 with this version</title>
+ <link rel="stylesheet" href="fhir.css"/>
+</head>
+<body>
+
+<p>Comparison of v1.4.0 with this version</p>
+
+<table class="grid">
+ <tr>
+  <td width="260"><b>Version 1.4.0</b></td>
+  <td width="260"><b>Current Build</b></td>
+  <td width="100"><b>Difference</b></td>
+  <td width="100"><b>Union</b></td>
+  <td width="100"><b>Intersection</b></td>
+  <td width="260"><b>Notes</b></td>
+ </tr>
+<tr><td colspan="6"><b>CodeSystems</b></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../CodeSystem-be-cs-belrai-score.html">BelRAI Score Code System</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/CodeSystem-be-cs-bodysite.html">Body Site CodeSystem</td><td><a href="../CodeSystem-be-cs-bodysite.html">Body Site CodeSystem</td><td><a href="cs-1-be-cs-bodysite-be-cs-bodysite.html">Comparison</a></td><td><a href="cs-1-be-cs-bodysite-be-cs-bodysite-union.html">Union</a></td><td><a href="cs-1-be-cs-bodysite-be-cs-bodysite-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 2 Notes</td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/CodeSystem-be-cs-problem-category.html">Problem Category</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/CodeSystem-be-cs-problem-origin-type.html">Problem Origin Type</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/CodeSystem-be-cs-score-category.html">Score Category</td><td><a href="../CodeSystem-be-cs-score-category.html">Score Category</td><td><a href="cs-4-be-cs-score-category-be-cs-score-category.html">Comparison</a></td><td><a href="cs-4-be-cs-score-category-be-cs-score-category-union.html">Union</a></td><td><a href="cs-4-be-cs-score-category-be-cs-score-category-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 1 Note</td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/CodeSystem-be-cs-score.html">Score Code System</td><td><a href="../CodeSystem-be-cs-score.html">Score Code System</td><td><a href="cs-5-be-cs-score-be-cs-score.html">Comparison</a></td><td><a href="cs-5-be-cs-score-be-cs-score-union.html">Union</a></td><td><a href="cs-5-be-cs-score-be-cs-score-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 1 Note</td></tr>
+<tr><td colspan="6"><b>ValueSets</b></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="http://build.fhir.org/valueset-body-site.html">SNOMED CT Body Structures</td><td><a href="../ValueSet-be-vs-bodysite.html">Body Site ValueSet</td><td><a href="vs-24-body-site-be-vs-bodysite.html">Comparison</a></td><td><a href="vs-24-body-site-be-vs-bodysite-union.html">Union</a></td><td><a href="vs-24-body-site-be-vs-bodysite-intersection.html">Intersection</a></td><td>2 Breaking Changes, 0 Changes, 8 Notes</td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-ProblemDiseaseCourseVS.html">Condition Disease Course Value Set</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-belrai-cap-domain.html">BelRAI CAP Domain Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-belrai-cap.html">BelRAI CAP Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-belrai-instrument.html">BelRAI Instrument Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-belrai-result.html">BelRAI Result Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-belrai-scale.html">BelRAI Scale Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-belrai-score.html">BelRAI Score Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-belrai-screener.html">BelRAI Screener Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-body-topography.html">Body Topography ValueSet</td><td><a href="../ValueSet-be-vs-body-topography.html">Body Topography ValueSet</td><td><a href="vs-27-be-vs-body-topography-be-vs-body-topography.html">Comparison</a></td><td><a href="vs-27-be-vs-body-topography-be-vs-body-topography-union.html">Union</a></td><td><a href="vs-27-be-vs-body-topography-be-vs-body-topography-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 2 Notes</td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-bodysite.html">Body Site ValueSet</td><td><a href="../ValueSet-be-vs-bodysite.html">Body Site ValueSet</td><td><a href="vs-28-be-vs-bodysite-be-vs-bodysite.html">Comparison</a></td><td><a href="vs-28-be-vs-bodysite-be-vs-bodysite-union.html">Union</a></td><td><a href="vs-28-be-vs-bodysite-be-vs-bodysite-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 2 Notes</td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-device-status-reason.html">Device Status Reason Value Set</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-device-status.html">Device Status Value Set</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-device-type.html">Device Type Value Set</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-laterality.html">Laterality ValueSet</td><td><a href="../ValueSet-be-vs-laterality.html">Laterality ValueSet</td><td><a href="vs-32-be-vs-laterality-be-vs-laterality.html">Comparison</a></td><td><a href="vs-32-be-vs-laterality-be-vs-laterality-union.html">Union</a></td><td><a href="vs-32-be-vs-laterality-be-vs-laterality-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 5 Notes</td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../ValueSet-be-vs-observation-status-belrai.html">BelRAI Observation Status Value Set</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-problem-category.html">Problem Category ValueSet</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-problem-code.html">Problem Code ValueSet</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-problem-origin-type.html">Problem Origin Type ValueSet</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-reaction-manifestation-code.html">Reaction Manifestation Code ValueSet</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-scorecategory.html">Score Category ValueSet</td><td><a href="../ValueSet-be-vs-scorecategory.html">Score Category ValueSet</td><td><a href="vs-38-be-vs-scorecategory-be-vs-scorecategory.html">Comparison</a></td><td><a href="vs-38-be-vs-scorecategory-be-vs-scorecategory-union.html">Union</a></td><td><a href="vs-38-be-vs-scorecategory-be-vs-scorecategory-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 1 Note</td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-score.html">Score ValueSet</td><td><a href="../ValueSet-be-vs-score.html">Score ValueSet</td><td><a href="vs-37-be-vs-score-be-vs-score.html">Comparison</a></td><td><a href="vs-37-be-vs-score-be-vs-score-union.html">Union</a></td><td><a href="vs-37-be-vs-score-be-vs-score-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 5 Notes</td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/ValueSet-be-vs-severity.html">Severity ValueSet</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr><td colspan="6"><b>StructureDefinitions</b></td></tr>
+<tr style="background-color: #ffffff"><td><a href="http://build.fhir.org/datatypes.html#SimpleQuantity">SimpleQuantity</td><td><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity">SimpleQuantity</td><td><a href="sd-25-SimpleQuantity-SimpleQuantity.html">Comparison</a></td><td><a href="sd-25-SimpleQuantity-SimpleQuantity-union.html">Union</a></td><td><a href="sd-25-SimpleQuantity-SimpleQuantity-intersection.html">Intersection</a></td><td>0 Breaking Changes, 0 Changes, 0 Notes</td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-BeModelBodySite.html">BodySite Model</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-BeModelClinicalObservation.html">BeClinicalObservation Model</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-BeModelDeviceUseStatement.html">DeviceUseStatement Logical Model</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-BeModelDevice.html">Device Logical Model</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-BeModelProblem.html">Problem Logical Model</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-BeModelProcedure.html">BeProcedure Model</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../StructureDefinition-BeModelScoreResultBelrai.html">BeScoreResultBelRAI model</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../StructureDefinition-be-belrai-assessment.html">BeBelraiAssessment</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-clinical-observation.html">BeClinicalObservation</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-device-use-statement.html">BeDeviceUseStatement</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-device.html">BeDevice</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-ext-body-topography.html">BeExtBodyTopography</td><td><a href="../StructureDefinition-be-ext-body-topography.html">BeExtBodyTopography</td><td><a href="sd-15-be-ext-body-topography-be-ext-body-topography.html">Comparison</a></td><td><a href="sd-15-be-ext-body-topography-be-ext-body-topography-union.html">Union</a></td><td><a href="sd-15-be-ext-body-topography-be-ext-body-topography-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 3 Notes</td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-ext-laterality.html">BeExtLaterality</td><td><a href="../StructureDefinition-be-ext-laterality.html">BeExtLaterality</td><td><a href="sd-16-be-ext-laterality-be-ext-laterality.html">Comparison</a></td><td><a href="sd-16-be-ext-laterality-be-ext-laterality-union.html">Union</a></td><td><a href="sd-16-be-ext-laterality-be-ext-laterality-intersection.html">Intersection</a></td><td>1 Breaking Change, 0 Changes, 3 Notes</td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-ext-problem-origin-type.html">BeExtProblemOriginType</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-ext-surgical-approach.html">Surgical Approach</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-observationcodeableconcept.html">BeObservationCodeableConcept</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-observation.html">BeObservation</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-problem.html">BeProblem</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffecb3"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-procedure.html">BeProcedure</td><td></td><td>Removed</td><td colspan="3"></td></tr>
+<tr style="background-color: #ffffb3"><td></td><td><a href="../StructureDefinition-be-scoreresult-belrai.html">BeScoreResultBelRAI</td><td>Added</td><td colspan="3"></td></tr>
+<tr style="background-color: #f0b3ff"><td><a href="https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0/StructureDefinition-be-scoreresult.html">BeScoreResult</td><td><a href="../StructureDefinition-be-scoreresult.html">BeScoreResult</td><td><a href="sd-23-be-scoreresult-be-scoreresult.html">Comparison</a></td><td><a href="sd-23-be-scoreresult-be-scoreresult-union.html">Union</a></td><td><a href="sd-23-be-scoreresult-be-scoreresult-intersection.html">Intersection</a></td><td>1 Breaking Change, 8 Changes, 9 Notes</td></tr>
+</table>
+
+
+</body>
+</html>
+
+<ul>
+</ul>

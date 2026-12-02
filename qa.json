@@ -1,0 +1,20 @@
+{
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/ImplementationGuide/hl7.fhir.be.belrai-sandbox",
+  "name" : "BelRAISandbox",
+  "title" : "BelRAI sandbox (core-clinical BelRAI artifacts)",
+  "description" : "Draft BelRAI profiles, terminology and examples for core-clinical, for testing on a FHIR server.",
+  "status" : "draft",
+  "package-id" : "hl7.fhir.be.belrai-sandbox",
+  "ig-ver" : "0.1.0",
+  "date" : "Wed, 02 Dec, 2026 09:43:50 +0000",
+  "dateISO8601" : "2026-12-02T09:43:50+00:00",
+  "errs" : 40,
+  "warnings" : 33,
+  "hints" : 21,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 2367684608
+}

@@ -1,0 +1,34 @@
+{
+  "codeSystems" : [{
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeCSBelraiScore",
+    "title" : "BelRAI Score Code System",
+    "description" : "BelRAI codes: scales, CAPs and screener modules, their coded results, and the instruments and CAP domains. The `kind` property tells them apart."
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-bodysite",
+    "version" : "0.1.0",
+    "status" : "retired",
+    "name" : "BeCSBodySite",
+    "title" : "Body Site CodeSystem",
+    "description" : "Body Site CodeSystem"
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeCSScore",
+    "title" : "Score Code System",
+    "description" : "Codes as defined initially by the NIHDI. Dutch translations were not yet defined but are planned   for a next release."
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score-category",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeCSScoreCategory",
+    "title" : "Score Category",
+    "description" : "Score Category"
+  }]
+}

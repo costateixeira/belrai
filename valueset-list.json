@@ -1,0 +1,119 @@
+{
+  "codeSystems" : [{
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-cap",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBelraiCAP",
+    "title" : "BelRAI CAP Value Set",
+    "description" : "BelRAI Collaborative Action Plans (CAPs), used as `Observation.code`.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-cap-domain",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBelraiCAPDomain",
+    "title" : "BelRAI CAP Domain Value Set",
+    "description" : "BelRAI CAP domains.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-instrument",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBelraiInstrument",
+    "title" : "BelRAI Instrument Value Set",
+    "description" : "BelRAI instruments, for example Home Care.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-result",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBelraiResult",
+    "title" : "BelRAI Result Value Set",
+    "description" : "Coded results of the BelRAI scales, CAPs and screeners, for example `cADL_2`.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-scale",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBelraiScale",
+    "title" : "BelRAI Scale Value Set",
+    "description" : "BelRAI scales, used as `Observation.code`.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-score",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBelraiScore",
+    "title" : "BelRAI Score Value Set",
+    "description" : "All BelRAI scales, CAPs and screener modules, used as `Observation.code`.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-screener",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBelraiScreener",
+    "title" : "BelRAI Screener Value Set",
+    "description" : "BelRAI Screener modules and the Palliative Screener, used as `Observation.code`.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-body-topography",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "BeVSBodyTopography",
+    "title" : "Body Topography ValueSet",
+    "description" : "Body topography value set - describes the location or relative position on the body (e.g., superior/inferior, medial/lateral, internal/external). Placeholder valueset - the normative definition will be published in the Belgian terminology IG.",
+    "systems" : ["http://snomed.info/sct"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-bodysite",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSBodySite",
+    "title" : "Body Site ValueSet",
+    "description" : "Body Site - placeholder valueset - the normative definition will be published in the Belgian terminology IG.",
+    "systems" : ["http://snomed.info/sct"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-laterality",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSLaterality",
+    "title" : "Laterality ValueSet",
+    "description" : "Laterality - placeholder valueset - the normative definition will be published in the Belgian terminology IG.",
+    "systems" : ["http://snomed.info/sct"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-observation-status-belrai",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSObservationStatusBelrai",
+    "title" : "BelRAI Observation Status Value Set",
+    "description" : "Only final BelRAI evaluations are exchanged; entered-in-error is a fallback.",
+    "systems" : ["http://hl7.org/fhir/observation-status"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-score",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSScore",
+    "title" : "Score ValueSet",
+    "description" : "Codes as defined by the NIHDI. Dutch translations are expected for a next release.",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"]
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-scorecategory",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "BeVSScoreCategory",
+    "title" : "Score Category ValueSet",
+    "description" : "Score Category ValueSet",
+    "systems" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score-category"]
+  }]
+}

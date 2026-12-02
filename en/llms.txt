@@ -1,0 +1,64 @@
+# hl7.fhir.be.belrai-sandbox#0.1.0: BelRAI sandbox (core-clinical BelRAI artifacts)(en)
+
+## Pages
+
+* [BelRAI workbench](index.md)
+* [Artifacts Summary](artifacts.md)
+
+## Resources
+
+### CodeSystems
+
+* [BelRAI Score Code System](CodeSystem-be-cs-belrai-score.md)
+* [Body Site CodeSystem](CodeSystem-be-cs-bodysite.md)
+* [Score Category](CodeSystem-be-cs-score-category.md)
+* [Score Code System](CodeSystem-be-cs-score.md)
+
+### ValueSets
+
+* [BelRAI CAP Domain Value Set](ValueSet-be-vs-belrai-cap-domain.md)
+* [BelRAI CAP Value Set](ValueSet-be-vs-belrai-cap.md)
+* [BelRAI Instrument Value Set](ValueSet-be-vs-belrai-instrument.md)
+* [BelRAI Result Value Set](ValueSet-be-vs-belrai-result.md)
+* [BelRAI Scale Value Set](ValueSet-be-vs-belrai-scale.md)
+* [BelRAI Score Value Set](ValueSet-be-vs-belrai-score.md)
+* [BelRAI Screener Value Set](ValueSet-be-vs-belrai-screener.md)
+* [Body Topography ValueSet](ValueSet-be-vs-body-topography.md)
+* [Body Site ValueSet](ValueSet-be-vs-bodysite.md)
+* [Laterality ValueSet](ValueSet-be-vs-laterality.md)
+* [BelRAI Observation Status Value Set](ValueSet-be-vs-observation-status-belrai.md)
+* [Score ValueSet](ValueSet-be-vs-score.md)
+* [Score Category ValueSet](ValueSet-be-vs-scorecategory.md)
+
+### Logicals
+
+* [BeScoreResultBelRAI model](StructureDefinition-BeModelScoreResultBelrai.md)
+
+### Resource Profiles
+
+* [BeBelraiAssessment](StructureDefinition-be-belrai-assessment.md)
+* [BeScoreResultBelRAI](StructureDefinition-be-scoreresult-belrai.md)
+* [BeScoreResult](StructureDefinition-be-scoreresult.md)
+
+### Extensions
+
+* [BeExtBodyTopography](StructureDefinition-be-ext-body-topography.md)
+* [BeExtLaterality](StructureDefinition-be-ext-laterality.md)
+
+### ConceptMaps
+
+* [BeModelScoreResultBelrai to be-scoreresult-belrai mapping](ConceptMap-map-be-scoreresult-belrai.md)
+
+### ImplementationGuides
+
+* [BelRAI sandbox (core-clinical BelRAI artifacts)](ImplementationGuide-hl7.fhir.be.belrai-sandbox.md)
+
+### SearchParameters
+
+* [BeSPObservationSubjectIdentifier](SearchParameter-be-sp-observation-subject-identifier.md)
+
+### Examples
+
+* [belrai-assessment (Observation)](Observation-belrai-assessment.md)
+* [belrai-cadl (Observation)](Observation-belrai-cadl.md)
+* [belrai-sbmi (Observation)](Observation-belrai-sbmi.md)

@@ -1,0 +1,222 @@
+BelRAISandbox : Validation Results
+=========================================
+
+err = 40, warn = 33, info = 21, broken links = 0
+$--
+Generated $--. FHIR version $-- for hl7.fhir.be.belrai-sandbox#$-- (canonical = https://www.ehealth.fgov.be/standards/fhir/core-clinical)
+ Build Errors : 2 / 10 / 0
+ /work/fsh-generated/resources/CodeSystem-be-cs-belrai-score : 0 / 1 / 8
+ /work/fsh-generated/resources/CodeSystem-be-cs-bodysite : 0 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-score : 0 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-score-category : 0 / 1 / 1
+ /work/fsh-generated/resources/ConceptMap-map-be-scoreresult-belrai : 34 / 0 / 2
+ /work/fsh-generated/resources/ImplementationGuide-hl7.fhir.be.belrai-sandbox : 4 / 0 / 2
+ /work/fsh-generated/resources/Observation-belrai-assessment : 0 / 1 / 2
+ /work/fsh-generated/resources/Observation-belrai-cadl : 0 / 1 / 3
+ /work/fsh-generated/resources/Observation-belrai-sbmi : 0 / 1 / 2
+ /work/fsh-generated/resources/SearchParameter-be-sp-observation-subject-identifier : 0 / 0 / 2
+ /work/fsh-generated/resources/StructureDefinition-BeModelScoreResultBelrai : 0 / 0 / 2
+ /work/fsh-generated/resources/StructureDefinition-be-belrai-assessment : 0 / 0 / 3
+ /work/fsh-generated/resources/StructureDefinition-be-ext-body-topography : 0 / 1 / 2
+ /work/fsh-generated/resources/StructureDefinition-be-ext-laterality : 0 / 1 / 2
+ /work/fsh-generated/resources/StructureDefinition-be-scoreresult : 0 / 1 / 2
+ /work/fsh-generated/resources/StructureDefinition-be-scoreresult-belrai : 0 / 0 / 2
+ /work/fsh-generated/resources/ValueSet-be-vs-belrai-cap : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-belrai-cap-domain : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-belrai-instrument : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-belrai-result : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-belrai-scale : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-belrai-score : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-belrai-screener : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-body-topography : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-bodysite : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-laterality : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-observation-status-belrai : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-score : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-scorecategory : 0 / 1 / 1
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has 3 scripts or programs in sub-folders: tools/capture.mjs, tools/pack.mjs, tools/upload.mjs. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+ERROR: ImplementationGuide: The IG's repository has 2 scripts or programs in its root folder (/work): extract_careset.py, generate_codesystems.py. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these
+ERROR: ImplementationGuide.definition.parameter[30].value: Supressed messages file not found
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/belrai-cadl.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/belrai-assessment.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/belrai-sbmi.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: en/index.html#/html/body/div/div/div/div/div/p/a at Line 217, column 194: The link 'https://www.ehealth.fgov.be/standards/fhir/core-clinical' for "HL7 Belgium core-clinical" is a canonical link and is therefore unsafe with regard to versions
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+WARNING: IG: The IG is not for the international realm, and it uses SNOMED CT, so it should fix the SCT edition in the expansion parameters
+
+
+== fsh-generated/resources/CodeSystem-be-cs-belrai-score.json ==
+INFORMATION: CodeSystem/be-cs-belrai-score: CodeSystem.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#BE for language(s) 'nl'. The display is 'Belgium' which is a valid display for the default language
+INFORMATION: CodeSystem/be-cs-belrai-score: CodeSystem.property[0]: This property has only a code ('kind') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/be-cs-belrai-score: CodeSystem.property[1]: The type of property 'code' is 'code', but no ValueSet information was found, so the codes will be validated as internal codes
+INFORMATION: CodeSystem/be-cs-belrai-score: CodeSystem.property[1]: This property has only a code ('score') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/be-cs-belrai-score: CodeSystem.property[2]: This property has only a code ('low') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/be-cs-belrai-score: CodeSystem.property[3]: This property has only a code ('high') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/be-cs-belrai-score: CodeSystem.property[4]: This property has only a code ('inCareSet') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/be-cs-belrai-score should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-be-cs-bodysite.json ==
+WARNING: Resource: The resource CodeSystem/be-cs-bodysite should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-be-cs-score.json ==
+WARNING: Resource: The resource CodeSystem/be-cs-score should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-be-cs-score-category.json ==
+WARNING: Resource: The resource CodeSystem/be-cs-score-category should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ConceptMap-map-be-scoreresult-belrai.json ==
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[0].code: The source code 'identifier' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[0].target[0].code: The target code 'identifier' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[1].code: The source code 'patient' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[1].target[0].code: The target code 'subject' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[2].code: The source code 'evaluator' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[2].target[0].code: The target code 'performer' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[3].code: The source code 'recorder' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[3].target[0].code: The target code 'extension:recorder' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[4].code: The source code 'recordedDate' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[4].target[0].code: The target code 'extension:recordedDate' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[5].code: The source code 'observationDate' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[5].target[0].code: The target code 'effective[x]' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[6].code: The source code 'instrumentType' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[7].code: The source code 'hasMember' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[7].target[0].code: The target code 'hasMember' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[8].code: The source code 'belraiCategory' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[8].target[0].code: The target code 'category:belrai' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[9].code: The source code 'code' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[9].target[0].code: The target code 'code' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[10].code: The source code 'minMax' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[10].target[0].code: The target code 'referenceRange' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[11].code: The source code 'value[x]' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[11].target[0].code: The target code 'value[x]' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[12].code: The source code 'status' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[12].target[0].code: The target code 'status' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[13].code: The source code 'domain' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[13].target[0].code: The target code 'category:capDomain' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[14].code: The source code 'method' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[14].target[0].code: The target code 'method' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[15].code: The source code 'codeDisplay' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[16].code: The source code 'interpretation' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[16].target[0].code: The target code 'interpretation' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[17].code: The source code 'note' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/BeModelScoreResultBelrai|0.1.0
+ERROR: ConceptMap/map-be-scoreresult-belrai: ConceptMap.group[0].element[17].target[0].code: The target code 'note' is not valid in the code system https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai|0.1.0
+INFORMATION: Resource: The resource ConceptMap/map-be-scoreresult-belrai could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ImplementationGuide-hl7.fhir.be.belrai-sandbox.json ==
+ERROR: ImplementationGuide/hl7.fhir.be.belrai-sandbox: ImplementationGuide.definition.extension[10].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/hl7.fhir.be.belrai-sandbox: ImplementationGuide.definition.extension[10].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+ERROR: ImplementationGuide/hl7.fhir.be.belrai-sandbox: ImplementationGuide.definition.extension[11].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/hl7.fhir.be.belrai-sandbox: ImplementationGuide.definition.extension[11].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+INFORMATION: Resource: The resource ImplementationGuide/hl7.fhir.be.belrai-sandbox could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Observation-belrai-assessment.json ==
+WARNING: Observation/belrai-assessment: Observation.identifier[0].system: No definition could be found for URL value 'https://api.ehealth.fgov.be/belrai/v1/evaluations'
+INFORMATION: Observation/belrai-assessment: Observation.category[0]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score#BelRAI)
+
+
+== fsh-generated/resources/Observation-belrai-cadl.json ==
+WARNING: Observation/belrai-cadl: Observation.identifier[0].system: No definition could be found for URL value 'https://api.ehealth.fgov.be/belrai/v1/evaluations'
+INFORMATION: Observation/belrai-cadl: Observation.category[0]: None of the codings provided are in the value set 'Score Category ValueSet' (https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-scorecategory|0.1.0), and a coding is recommended to come from this value set (codes = https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score#BelRAI)
+INFORMATION: Observation/belrai-cadl: Observation.category[1]: None of the codings provided are in the value set 'Score Category ValueSet' (https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-scorecategory|0.1.0), and a coding is recommended to come from this value set (codes = https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score#FunctionalPerformance)
+
+
+== fsh-generated/resources/Observation-belrai-sbmi.json ==
+WARNING: Observation/belrai-sbmi: Observation.identifier[0].system: No definition could be found for URL value 'https://api.ehealth.fgov.be/belrai/v1/evaluations'
+INFORMATION: Observation/belrai-sbmi: Observation.category[0]: None of the codings provided are in the value set 'Score Category ValueSet' (https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-scorecategory|0.1.0), and a coding is recommended to come from this value set (codes = https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score#BelRAI)
+
+
+== fsh-generated/resources/SearchParameter-be-sp-observation-subject-identifier.json ==
+INFORMATION: Resource: The resource SearchParameter/be-sp-observation-subject-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-BeModelScoreResultBelrai.json ==
+INFORMATION: Resource: The resource StructureDefinition/BeModelScoreResultBelrai could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-be-belrai-assessment.json ==
+INFORMATION: StructureDefinition/be-belrai-assessment: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: Resource: The resource StructureDefinition/be-belrai-assessment could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-be-ext-body-topography.json ==
+INFORMATION: Resource: The resource StructureDefinition/be-ext-body-topography could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-ext-body-topography'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-be-ext-laterality.json ==
+INFORMATION: Resource: The resource StructureDefinition/be-ext-laterality could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-ext-laterality'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-be-scoreresult.json ==
+INFORMATION: Resource: The resource StructureDefinition/be-scoreresult could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult'): The Implementation Guide contains no examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-be-scoreresult-belrai.json ==
+INFORMATION: Resource: The resource StructureDefinition/be-scoreresult-belrai could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-belrai-cap.json ==
+WARNING: Resource: The resource ValueSet/be-vs-belrai-cap should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-belrai-cap-domain.json ==
+WARNING: Resource: The resource ValueSet/be-vs-belrai-cap-domain should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-belrai-instrument.json ==
+WARNING: Resource: The resource ValueSet/be-vs-belrai-instrument should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-belrai-result.json ==
+WARNING: Resource: The resource ValueSet/be-vs-belrai-result should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-belrai-scale.json ==
+WARNING: Resource: The resource ValueSet/be-vs-belrai-scale should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-belrai-score.json ==
+WARNING: Resource: The resource ValueSet/be-vs-belrai-score should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-belrai-screener.json ==
+WARNING: Resource: The resource ValueSet/be-vs-belrai-screener should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-body-topography.json ==
+WARNING: Resource: The resource ValueSet/be-vs-body-topography should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-bodysite.json ==
+WARNING: Resource: The resource ValueSet/be-vs-bodysite should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-laterality.json ==
+WARNING: Resource: The resource ValueSet/be-vs-laterality should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-observation-status-belrai.json ==
+WARNING: Resource: The resource ValueSet/be-vs-observation-status-belrai should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-score.json ==
+WARNING: Resource: The resource ValueSet/be-vs-score should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-be-vs-scorecategory.json ==
+WARNING: Resource: The resource ValueSet/be-vs-scorecategory should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="belrai-assessment"/>
+  <meta>
+    <profile value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-belrai-assessment"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Observation belrai-assessment</b></p><a name="belrai-assessment"> </a><a name="hcbelrai-assessment"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-be-belrai-assessment.html">BeBelraiAssessment</a></p></div><p><b>BeExtRecorder</b>: Jan Janssens, Nurse - Sint-Maria Hospital</p><p><b>BeExtRecordedDate</b>: 2026-04-02 10:15:00+0200</p><p><b>identifier</b>: <code>https://api.ehealth.fgov.be/belrai/v1/evaluations</code>/155</p><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score BelRAI}">BelRAI</span></p><p><b>code</b>: <span title="Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score HC}">Home Care</span></p><p><b>subject</b>: Marie Peeters (Identifier: <a href="https://www.ehealth.fgov.be/standards/fhir/core/2.2.0/NamingSystem-be-ssin.html" title="NISS/INSZ">BeSSINNamingSystem</a>/92030412345)</p><p><b>effective</b>: 2026-04-01 09:00:00+0200 --&gt; 2026-04-01 09:00:00+0200</p><p><b>performer</b>: Jan Janssens, Nurse - Sint-Maria Hospital</p><p><b>hasMember</b>: </p><ul><li><a href="Observation-belrai-sbmi.html">Observation Body Mass Index (sBMI)</a></li><li><a href="Observation-belrai-cadl.html">Observation Activities of Daily Living</a></li></ul></div>
+  </text>
+  <extension url="https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorder">
+    <valueReference>
+      <display value="Jan Janssens, Nurse - Sint-Maria Hospital"/>
+    </valueReference>
+  </extension>
+  <extension url="https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorded-date">
+    <valueDateTime value="2026-04-02T10:15:00+02:00"/>
+  </extension>
+  <identifier>
+    <system value="https://api.ehealth.fgov.be/belrai/v1/evaluations"/>
+    <value value="155"/>
+  </identifier>
+  <status value="final"/>
+  <category>
+    <coding>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"/>
+      <code value="BelRAI"/>
+    </coding>
+  </category>
+  <code>
+    <coding>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"/>
+      <code value="HC"/>
+    </coding>
+  </code>
+  <subject>
+    <identifier>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin"/>
+      <value value="92030412345"/>
+    </identifier>
+    <display value="Marie Peeters"/>
+  </subject>
+  <effectivePeriod>
+    <start value="2026-04-01T09:00:00+02:00"/>
+    <end value="2026-04-01T09:00:00+02:00"/>
+  </effectivePeriod>
+  <performer>
+    <display value="Jan Janssens, Nurse - Sint-Maria Hospital"/>
+  </performer>
+  <hasMember>
+    <reference value="Observation/belrai-sbmi"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/belrai-cadl"/>
+  </hasMember>
+</Observation>

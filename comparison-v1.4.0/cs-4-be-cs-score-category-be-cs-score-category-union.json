@@ -1,0 +1,71 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "99960bc1-f433-4a42-b19f-004e10444c85-5",
+  "url" : "http://hl7.org/fhir/comparison/CodeSystem/99960bc1-f433-4a42-b19f-004e10444c85-5",
+  "name" : "UnionBeCSScoreCategoryAndBeCSScoreCategory",
+  "title" : "Union of Score Category And Score Category",
+  "status" : "active",
+  "date" : "2026-12-02T09:44:50+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BE",
+      "display" : "Belgium"
+    }]
+  }],
+  "concept" : [{
+    "code" : "risk",
+    "display" : "Risk score",
+    "definition" : "Risk score",
+    "designation" : [{
+      "language" : "fr-BE",
+      "value" : "Risk score"
+    },
+    {
+      "language" : "nl-BE",
+      "value" : "Risk score"
+    }]
+  },
+  {
+    "code" : "pain",
+    "display" : "Pain score",
+    "definition" : "Pain score",
+    "designation" : [{
+      "language" : "fr-BE",
+      "value" : "Pain Score"
+    },
+    {
+      "language" : "nl-BE",
+      "value" : "Pain Score"
+    }]
+  },
+  {
+    "code" : "other",
+    "display" : "Other",
+    "definition" : "Other",
+    "designation" : [{
+      "language" : "fr-BE",
+      "value" : "Autre"
+    },
+    {
+      "language" : "nl-BE",
+      "value" : "andere"
+    },
+    {
+      "language" : "fr-BE",
+      "value" : "Autre"
+    },
+    {
+      "language" : "nl-BE",
+      "value" : "andere"
+    },
+    {
+      "language" : "fr-BE",
+      "value" : "Autre"
+    },
+    {
+      "language" : "nl-BE",
+      "value" : "andere"
+    }]
+  }]
+}

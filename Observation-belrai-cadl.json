@@ -1,0 +1,65 @@
+{
+  "resourceType" : "Observation",
+  "id" : "belrai-cadl",
+  "meta" : {
+    "profile" : ["https://www.ehealth.fgov.be/standards/fhir/core-clinical/StructureDefinition/be-scoreresult-belrai"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation belrai-cadl</b></p><a name=\"belrai-cadl\"> </a><a name=\"hcbelrai-cadl\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-be-scoreresult-belrai.html\">BeScoreResultBelRAI</a></p></div><p><b>BeExtRecordedDate</b>: 2026-04-02 10:15:00+0200</p><p><b>BeExtRecorder</b>: Jan Janssens, Nurse - Sint-Maria Hospital</p><p><b>identifier</b>: <code>https://api.ehealth.fgov.be/belrai/v1/evaluations</code>/155</p><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score BelRAI}\">BelRAI</span>, <span title=\"Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score FunctionalPerformance}\">Functional Performance</span></p><p><b>code</b>: <span title=\"Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score cADL}\">Activities of Daily Living</span></p><p><b>subject</b>: Marie Peeters (Identifier: <a href=\"https://www.ehealth.fgov.be/standards/fhir/core/2.2.0/NamingSystem-be-ssin.html\" title=\"NISS/INSZ\">BeSSINNamingSystem</a>/92030412345)</p><p><b>effective</b>: 2026-04-01 09:00:00+0200 --&gt; 2026-04-01 09:00:00+0200</p><p><b>performer</b>: Jan Janssens, Nurse - Sint-Maria Hospital</p><p><b>value</b>: 2</p><p><b>interpretation</b>: <span title=\"Codes:{https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score cADL_2}\">Geactiveerd op de mogelijkheid tot verbetering.</span></p></div>"
+  },
+  "extension" : [{
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorded-date",
+    "valueDateTime" : "2026-04-02T10:15:00+02:00"
+  },
+  {
+    "url" : "https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-ext-recorder",
+    "valueReference" : {
+      "display" : "Jan Janssens, Nurse - Sint-Maria Hospital"
+    }
+  }],
+  "identifier" : [{
+    "system" : "https://api.ehealth.fgov.be/belrai/v1/evaluations",
+    "value" : "155"
+  }],
+  "status" : "final",
+  "category" : [{
+    "coding" : [{
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+      "code" : "BelRAI"
+    }]
+  },
+  {
+    "coding" : [{
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+      "code" : "FunctionalPerformance"
+    }]
+  }],
+  "code" : {
+    "coding" : [{
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+      "code" : "cADL"
+    }]
+  },
+  "subject" : {
+    "identifier" : {
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ssin",
+      "value" : "92030412345"
+    },
+    "display" : "Marie Peeters"
+  },
+  "effectivePeriod" : {
+    "start" : "2026-04-01T09:00:00+02:00",
+    "end" : "2026-04-01T09:00:00+02:00"
+  },
+  "performer" : [{
+    "display" : "Jan Janssens, Nurse - Sint-Maria Hospital"
+  }],
+  "valueInteger" : 2,
+  "interpretation" : [{
+    "coding" : [{
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+      "code" : "cADL_2"
+    }]
+  }]
+}

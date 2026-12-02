@@ -1,0 +1,16 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "99960bc1-f433-4a42-b19f-004e10444c85-36",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/99960bc1-f433-4a42-b19f-004e10444c85-36",
+  "name" : "IntersectionBeVSScoreAndBeVSScore",
+  "title" : "Intersection of Score ValueSet And Score ValueSet",
+  "status" : "active",
+  "date" : "2026-12-02T09:44:50+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BE",
+      "display" : "Belgium"
+    }]
+  }]
+}

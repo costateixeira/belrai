@@ -1,0 +1,48 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "be-vs-belrai-screener",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet be-vs-belrai-screener</b></p><a name=\"be-vs-belrai-screener\"> </a><a name=\"hcbe-vs-belrai-screener\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href=\"CodeSystem-be-cs-belrai-score.html\"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span> where kind  = screener</li><li>Include these codes as defined in <a href=\"CodeSystem-be-cs-belrai-score.html\"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-be-cs-belrai-score.html#be-cs-belrai-score-PalliativeScreener\">Palliative Screener</a></td><td style=\"color: #cccccc\">Palliative Screener</td></tr></table></li></ul></div>"
+  },
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-screener",
+  "version" : "0.1.0",
+  "name" : "BeVSBelraiScreener",
+  "title" : "BelRAI Screener Value Set",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-02T09:43:50+00:00",
+  "publisher" : "HL7 Belgium",
+  "contact" : [{
+    "name" : "HL7 Belgium",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hl7belgium.org"
+    }]
+  }],
+  "description" : "BelRAI Screener modules and the Palliative Screener, used as `Observation.code`.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BE",
+      "display" : "Belgium"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+      "filter" : [{
+        "property" : "kind",
+        "op" : "=",
+        "value" : "screener"
+      }]
+    },
+    {
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+      "concept" : [{
+        "code" : "Palliative Screener"
+      }]
+    }]
+  }
+}

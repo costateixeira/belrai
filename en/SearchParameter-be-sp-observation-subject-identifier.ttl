@@ -1,0 +1,56 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://www.ehealth.fgov.be/standards/fhir/core-clinical/SearchParameter/be-sp-observation-subject-identifier> a fhir:SearchParameter ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "be-sp-observation-subject-identifier"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: SearchParameter be-sp-observation-subject-identifier</b></p><a name=\"be-sp-observation-subject-identifier\"> </a><a name=\"hcbe-sp-observation-subject-identifier\"> </a><h2>BeSPObservationSubjectIdentifier</h2><div><p>Sandbox only: searches the identifier in Observation.subject (the SSIN). Standard FHIR uses subject:identifier, which HAPI FHIR does not support.</p>\n</div><table class=\"grid\"><tr><td>Name</td><td><code>subject-identifier</code></td></tr><tr><td>Type</td><td><a href=\"https://hl7.org/fhir/R4/search.html#token\"><code>token</code></a></td></tr><tr><td>Resource</td><td><a href=\"http://hl7.org/fhir/R4/observation.html\">Observation</a></td></tr><tr><td>Expression</td><td><code>Observation.subject.identifier</code></td></tr><tr><td>Multiples</td><td><ul><li>multipleAnd: It's up to the server whether the parameter may repeat in order to specify multiple values that must all be true</li><li>multipleOr: It's up to the server whether the parameter can have multiple values (separated by comma) where at least one must be true</li></ul></td></tr></table></div>"
+  ] ;
+  fhir:SearchParameter.url [ fhir:value "https://www.ehealth.fgov.be/standards/fhir/core-clinical/SearchParameter/be-sp-observation-subject-identifier"] ;
+  fhir:SearchParameter.version [ fhir:value "0.1.0"] ;
+  fhir:SearchParameter.name [ fhir:value "BeSPObservationSubjectIdentifier"] ;
+  fhir:SearchParameter.status [ fhir:value "active"] ;
+  fhir:SearchParameter.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:SearchParameter.date [ fhir:value "2026-12-02T09:43:50+00:00"^^xsd:dateTime] ;
+  fhir:SearchParameter.publisher [ fhir:value "HL7 Belgium"] ;
+  fhir:SearchParameter.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "HL7 Belgium" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hl7belgium.org" ]
+     ]
+  ] ;
+  fhir:SearchParameter.description [ fhir:value "Sandbox only: searches the identifier in Observation.subject (the SSIN). Standard FHIR uses subject:identifier, which HAPI FHIR does not support."] ;
+  fhir:SearchParameter.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "BE" ] ;
+       fhir:Coding.display [ fhir:value "Belgium" ]
+     ]
+  ] ;
+  fhir:SearchParameter.code [ fhir:value "subject-identifier"] ;
+  fhir:SearchParameter.base [
+     fhir:value "Observation" ;
+     fhir:index -1
+  ] ;
+  fhir:SearchParameter.type [ fhir:value "token"] ;
+  fhir:SearchParameter.expression [ fhir:value "Observation.subject.identifier"] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://www.ehealth.fgov.be/standards/fhir/core-clinical/SearchParameter/be-sp-observation-subject-identifier.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

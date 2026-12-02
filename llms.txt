@@ -1,0 +1,64 @@
+# hl7.fhir.be.belrai-sandbox#0.1.0: BelRAI sandbox (core-clinical BelRAI artifacts)(en)
+
+## Pages
+
+* [BelRAI workbench](en/index.md)
+* [Artifacts Summary](en/artifacts.md)
+
+## Resources
+
+### CodeSystems
+
+* [BelRAI Score Code System](en/CodeSystem-be-cs-belrai-score.md)
+* [Body Site CodeSystem](en/CodeSystem-be-cs-bodysite.md)
+* [Score Category](en/CodeSystem-be-cs-score-category.md)
+* [Score Code System](en/CodeSystem-be-cs-score.md)
+
+### ValueSets
+
+* [BelRAI CAP Domain Value Set](en/ValueSet-be-vs-belrai-cap-domain.md)
+* [BelRAI CAP Value Set](en/ValueSet-be-vs-belrai-cap.md)
+* [BelRAI Instrument Value Set](en/ValueSet-be-vs-belrai-instrument.md)
+* [BelRAI Result Value Set](en/ValueSet-be-vs-belrai-result.md)
+* [BelRAI Scale Value Set](en/ValueSet-be-vs-belrai-scale.md)
+* [BelRAI Score Value Set](en/ValueSet-be-vs-belrai-score.md)
+* [BelRAI Screener Value Set](en/ValueSet-be-vs-belrai-screener.md)
+* [Body Topography ValueSet](en/ValueSet-be-vs-body-topography.md)
+* [Body Site ValueSet](en/ValueSet-be-vs-bodysite.md)
+* [Laterality ValueSet](en/ValueSet-be-vs-laterality.md)
+* [BelRAI Observation Status Value Set](en/ValueSet-be-vs-observation-status-belrai.md)
+* [Score ValueSet](en/ValueSet-be-vs-score.md)
+* [Score Category ValueSet](en/ValueSet-be-vs-scorecategory.md)
+
+### Logicals
+
+* [BeScoreResultBelRAI model](en/StructureDefinition-BeModelScoreResultBelrai.md)
+
+### Resource Profiles
+
+* [BeBelraiAssessment](en/StructureDefinition-be-belrai-assessment.md)
+* [BeScoreResultBelRAI](en/StructureDefinition-be-scoreresult-belrai.md)
+* [BeScoreResult](en/StructureDefinition-be-scoreresult.md)
+
+### Extensions
+
+* [BeExtBodyTopography](en/StructureDefinition-be-ext-body-topography.md)
+* [BeExtLaterality](en/StructureDefinition-be-ext-laterality.md)
+
+### ConceptMaps
+
+* [BeModelScoreResultBelrai to be-scoreresult-belrai mapping](en/ConceptMap-map-be-scoreresult-belrai.md)
+
+### ImplementationGuides
+
+* [BelRAI sandbox (core-clinical BelRAI artifacts)](en/ImplementationGuide-hl7.fhir.be.belrai-sandbox.md)
+
+### SearchParameters
+
+* [BeSPObservationSubjectIdentifier](en/SearchParameter-be-sp-observation-subject-identifier.md)
+
+### Examples
+
+* [belrai-assessment (Observation)](en/Observation-belrai-assessment.md)
+* [belrai-cadl (Observation)](en/Observation-belrai-cadl.md)
+* [belrai-sbmi (Observation)](en/Observation-belrai-sbmi.md)

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="be-vs-belrai-score"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet be-vs-belrai-score</b></p><a name="be-vs-belrai-score"> </a><a name="hcbe-vs-belrai-score"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href="CodeSystem-be-cs-belrai-score.html"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span> where kind  = scale</li><li>Include codes from<a href="CodeSystem-be-cs-belrai-score.html"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span> where kind  = cap</li><li>Include codes from<a href="CodeSystem-be-cs-belrai-score.html"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span> where kind  = screener</li><li>Include these codes as defined in <a href="CodeSystem-be-cs-belrai-score.html"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-be-cs-belrai-score.html#be-cs-belrai-score-PalliativeScreener">Palliative Screener</a></td><td style="color: #cccccc">Palliative Screener</td></tr></table></li></ul></div>
+  </text>
+  <url value="https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-score"/>
+  <version value="0.1.0"/>
+  <name value="BeVSBelraiScore"/>
+  <title value="BelRAI Score Value Set"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T09:43:50+00:00"/>
+  <publisher value="HL7 Belgium"/>
+  <contact>
+    <name value="HL7 Belgium"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hl7belgium.org"/>
+    </telecom>
+  </contact>
+  <description value="All BelRAI scales, CAPs and screener modules, used as `Observation.code`."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="BE"/>
+      <display value="Belgium"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"/>
+      <filter>
+        <property value="kind"/>
+        <op value="="/>
+        <value value="scale"/>
+      </filter>
+    </include>
+    <include>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"/>
+      <filter>
+        <property value="kind"/>
+        <op value="="/>
+        <value value="cap"/>
+      </filter>
+    </include>
+    <include>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"/>
+      <filter>
+        <property value="kind"/>
+        <op value="="/>
+        <value value="screener"/>
+      </filter>
+    </include>
+    <include>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"/>
+      <concept>
+        <code value="Palliative Screener"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

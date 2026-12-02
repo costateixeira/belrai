@@ -1,0 +1,41 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "be-vs-belrai-result",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet be-vs-belrai-result</b></p><a name=\"be-vs-belrai-result\"> </a><a name=\"hcbe-vs-belrai-result\"> </a><ul><li>Include codes from<a href=\"CodeSystem-be-cs-belrai-score.html\"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span> where kind  = result</li></ul></div>"
+  },
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-result",
+  "version" : "0.1.0",
+  "name" : "BeVSBelraiResult",
+  "title" : "BelRAI Result Value Set",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-02T09:43:50+00:00",
+  "publisher" : "HL7 Belgium",
+  "contact" : [{
+    "name" : "HL7 Belgium",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hl7belgium.org"
+    }]
+  }],
+  "description" : "Coded results of the BelRAI scales, CAPs and screeners, for example `cADL_2`.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BE",
+      "display" : "Belgium"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score",
+      "filter" : [{
+        "property" : "kind",
+        "op" : "=",
+        "value" : "result"
+      }]
+    }]
+  }
+}

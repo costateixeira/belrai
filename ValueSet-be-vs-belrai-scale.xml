@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="be-vs-belrai-scale"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet be-vs-belrai-scale</b></p><a name="be-vs-belrai-scale"> </a><a name="hcbe-vs-belrai-scale"> </a><ul><li>Include codes from<a href="CodeSystem-be-cs-belrai-score.html"><code>https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span> where kind  = scale</li></ul></div>
+  </text>
+  <url value="https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-belrai-scale"/>
+  <version value="0.1.0"/>
+  <name value="BeVSBelraiScale"/>
+  <title value="BelRAI Scale Value Set"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T09:43:50+00:00"/>
+  <publisher value="HL7 Belgium"/>
+  <contact>
+    <name value="HL7 Belgium"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hl7belgium.org"/>
+    </telecom>
+  </contact>
+  <description value="BelRAI scales, used as `Observation.code`."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="BE"/>
+      <display value="Belgium"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-belrai-score"/>
+      <filter>
+        <property value="kind"/>
+        <op value="="/>
+        <value value="scale"/>
+      </filter>
+    </include>
+  </compose>
+</ValueSet>

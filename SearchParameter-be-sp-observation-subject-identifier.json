@@ -1,0 +1,34 @@
+{
+  "resourceType" : "SearchParameter",
+  "id" : "be-sp-observation-subject-identifier",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: SearchParameter be-sp-observation-subject-identifier</b></p><a name=\"be-sp-observation-subject-identifier\"> </a><a name=\"hcbe-sp-observation-subject-identifier\"> </a><h2>BeSPObservationSubjectIdentifier</h2><div><p>Sandbox only: searches the identifier in Observation.subject (the SSIN). Standard FHIR uses subject:identifier, which HAPI FHIR does not support.</p>\n</div><table class=\"grid\"><tr><td>Name</td><td><code>subject-identifier</code></td></tr><tr><td>Type</td><td><a href=\"https://hl7.org/fhir/R4/search.html#token\"><code>token</code></a></td></tr><tr><td>Resource</td><td><a href=\"http://hl7.org/fhir/R4/observation.html\">Observation</a></td></tr><tr><td>Expression</td><td><code>Observation.subject.identifier</code></td></tr><tr><td>Multiples</td><td><ul><li>multipleAnd: It's up to the server whether the parameter may repeat in order to specify multiple values that must all be true</li><li>multipleOr: It's up to the server whether the parameter can have multiple values (separated by comma) where at least one must be true</li></ul></td></tr></table></div>"
+  },
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/SearchParameter/be-sp-observation-subject-identifier",
+  "version" : "0.1.0",
+  "name" : "BeSPObservationSubjectIdentifier",
+  "status" : "active",
+  "experimental" : true,
+  "date" : "2026-12-02T09:43:50+00:00",
+  "publisher" : "HL7 Belgium",
+  "contact" : [{
+    "name" : "HL7 Belgium",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hl7belgium.org"
+    }]
+  }],
+  "description" : "Sandbox only: searches the identifier in Observation.subject (the SSIN). Standard FHIR uses subject:identifier, which HAPI FHIR does not support.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BE",
+      "display" : "Belgium"
+    }]
+  }],
+  "code" : "subject-identifier",
+  "base" : ["Observation"],
+  "type" : "token",
+  "expression" : "Observation.subject.identifier"
+}
